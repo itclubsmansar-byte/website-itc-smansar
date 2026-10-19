@@ -3,6 +3,7 @@
     {
       "site": "itc-sman1-rengasdengklok",
       "public": "dist",
+      "cleanUrls": true,
       "ignore": [
         "firebase.json",
         "**/.*",
@@ -37,7 +38,7 @@
           ]
         },
         {
-          "source": "/@(index.html|)",
+          "source": "**/*.@(html|)",
           "headers": [
             {
               "key": "Cache-Control",
