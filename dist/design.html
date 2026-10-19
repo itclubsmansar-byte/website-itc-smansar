@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2d006b">
+
+    <!-- SEO Title & Metadata -->
+    <title>Divisi Desain Grafis & UI/UX - ITC SMAN 1 Rengasdengklok | Belajar Figma Pelajar</title>
+    <meta name="description" content="Divisi Desain Grafis ITC SMAN 1 Rengasdengklok. Pelajari prinsip desain visual, belajar Figma pemula, mockup UI/UX, dan kreativitas multimedia di Karawang.">
+    <meta name="keywords" content="belajar figma pemula, belajar desain grafis untuk pelajar, workshop figma pelajar, komunitas desain pelajar karawang, ui ux pelajar, it club sman 1 rengasdengklok">
+    <meta name="author" content="Divisi Desain Grafis ITC SMAN 1 Rengasdengklok">
+    <meta name="robots" content="index, follow">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://itc-sman1-rengasdengklok.web.app/design.html">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+
+    <!-- Open Graph & Twitter Cards -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://itc-sman1-rengasdengklok.web.app/design.html">
+    <meta property="og:title" content="Divisi Desain Grafis & UI/UX - ITC SMAN 1 Rengasdengklok | Belajar Figma">
+    <meta property="og:description" content="Kembangkan estetika visual, tata letak, branding, dan desain antarmuka aplikasi bersama komunitas desain pelajar Karawang.">
+    <meta property="og:image" content="https://itc-sman1-rengasdengklok.web.app/LOGO%20ITC.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Divisi Desain Grafis - ITC SMAN 1 Rengasdengklok">
+    <meta name="twitter:description" content="Belajar desain grafis untuk pelajar dan eksplorasi Figma UI/UX di SMAN 1 Rengasdengklok.">
+    <meta name="twitter:image" content="https://itc-sman1-rengasdengklok.web.app/LOGO%20ITC.jpeg">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Course",
+      "name": "Divisi Desain Grafis & UI/UX ITC SMAN 1 Rengasdengklok",
+      "description": "Program eksplorasi desain grafis, teori warna, tipografi, dan antarmuka aplikasi menggunakan Figma untuk siswa SMA Negeri 1 Rengasdengklok.",
+      "provider": {
+        "@type": "EducationalOrganization",
+        "name": "ITC SMAN 1 Rengasdengklok",
+        "url": "https://itc-sman1-rengasdengklok.web.app/"
+      }
+    }
+    </script>
+
+    <!-- Google Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"></noscript>
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+
+    <!-- Shared Design System CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigasi -->
+    <header id="header">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo" aria-label="Beranda ITC">
+                <div class="logo-img-wrapper">
+                    <img src="assets/itc_official_logo.svg" alt="Logo Resmi IT Club" width="44" height="44">
+                </div>
+                <span>ITC <span style="color: var(--primary-accent)">SMAN 1 Rengasdengklok</span></span>
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html#beranda">Beranda</a></li>
+                <li><a href="index.html#tentang">Tentang Kami</a></li>
+                <li><a href="index.html#pengurus">Kepengurusan</a></li>
+                <li><a href="index.html#program" class="active">Divisi</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="index.html#faq">FAQ</a></li>
+                <li><a href="index.html#pendaftaran" class="btn btn-primary" style="background: linear-gradient(135deg, #a855f7, #ec4899); border:none; color: #fff; padding: 0.6rem 1.4rem; border-radius: 50px; font-weight: 600;">Daftar Online 🚀</a></li>
+                <li>
+                    <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Mode Gelap/Terang">
+                        <span id="themeIcon">🌙</span>
+                    </button>
+                </li>
+            </ul>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu Navigasi">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Subpage Hero -->
+    <section class="subpage-hero">
+        <div class="breadcrumb">
+            <a href="index.html">Beranda</a>
+            <span>&rsaquo;</span>
+            <a href="index.html#program">Divisi</a>
+            <span>&rsaquo;</span>
+            <span>Desain Grafis & UI/UX</span>
+        </div>
+        <h1><span class="gradient-text">Divisi Desain Grafis & UI/UX</span></h1>
+        <p class="lead">
+            Ubah imajinasi kreatif menjadi karya visual yang memikat. Pelajari prinsip komposisi, desain media sosial, dan antarmuka aplikasi digital bersama komunitas desain pelajar Karawang.
+        </p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+            <a href="index.html#pendaftaran" class="btn btn-primary">Daftar Divisi Desain 🚀</a>
+            <a href="index.html#program" class="btn btn-secondary">Lihat Semua Divisi &rarr;</a>
+        </div>
+    </section>
+
+    <!-- Konten Utama Divisi -->
+    <main class="section-container" style="padding-top: 3.5rem; padding-bottom: 4rem;">
+        
+        <!-- 1. Pengantar Divisi -->
+        <div style="max-width: 850px; margin: 0 auto 3.5rem;">
+            <div class="section-header" style="text-align: left; margin-bottom: 1.5rem;">
+                <h2>1. Mengenal Divisi Desain Grafis & UI/UX</h2>
+            </div>
+            <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-main); margin-bottom: 1rem;">
+                Di dunia yang serba visual, pesan yang kuat sering kali berawal dari desain yang menarik dan mudah dipahami. Divisi Desain Grafis & UI/UX di Information Technology Club (ITC) SMAN 1 Rengasdengklok adalah wadah bagi siswa yang ingin mengekspresikan bakat seni rupa dan kreativitas ke ranah digital modern.
+            </p>
+            <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-muted);">
+                Kami tidak hanya mengajarkan cara mengoperasikan software desain, melainkan melatih kepekaan rasa terhadap estetika, perpaduan warna yang harmonis, keseimbangan tata letak, dan kemudahan pengguna saat berinteraksi dengan antarmuka digital.
+            </p>
+        </div>
+
+        <!-- 2. Apa yang Akan Dipelajari -->
+        <div style="margin-bottom: 4.5rem;">
+            <div class="section-header">
+                <h2>2. Apa yang Akan Anda Pelajari?</h2>
+                <p>Fondasi teori desain visual dan keterampilan praktis menggunakan software modern.</p>
+            </div>
+
+            <div class="feature-grid-3">
+                <div class="feature-box">
+                    <span class="feature-box-icon">🎨</span>
+                    <h3>Prinsip Dasar Desain Visual</h3>
+                    <p>Mempelajari hierarki visual (visual hierarchy), kontras warna (color contrast), teori roda warna, perpaduan font tipografi, dan pemanfaatan ruang kosong (white space) agar karya tampak profesional.</p>
+                </div>
+                <div class="feature-box">
+                    <span class="feature-box-icon">📐</span>
+                    <h3>UI/UX Design dengan Figma</h3>
+                    <p>Belajar Figma pemula untuk membuat rancangan antarmuka aplikasi smartphone dan website. Memahami pembuatan frame, auto-layout, komponen reusable, dan prototyping interaktif yang dapat diklik.</p>
+                </div>
+                <div class="feature-box">
+                    <span class="feature-box-icon">📱</span>
+                    <h3>Desain Konten & Identitas Visual</h3>
+                    <p>Merancang grafis publikasi sosial media (feed Instagram, story), poster acara sekolah, banner, dan logo vektor yang memiliki karakter visual konsisten.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. Kenapa Harus Ikut Divisi Ini -->
+        <div style="max-width: 850px; margin: 0 auto 4.5rem;">
+            <div class="section-header" style="text-align: left; margin-bottom: 1.5rem;">
+                <h2>3. Mengapa Harus Ikut Divisi Desain?</h2>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 1.2rem;">
+                <div style="display: flex; gap: 1rem; align-items: flex-start; background: var(--bg-card); padding: 1.4rem; border-radius: 12px; border: 1px solid var(--border-color);">
+                    <span style="font-size: 1.5rem;">✨</span>
+                    <div>
+                        <h4 style="margin-bottom: 0.3rem;">Menyalurkan Hobi Menjadi Skill Nyata</h4>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Jika Anda gemar menggambar, menyukai fotografi, atau tertarik dengan estetika visual, divisi ini akan membantu Anda meningkatkan kemampuan tersebut menjadi keahlian digital yang aplikatif.</p>
+                    </div>
+                </div>
+                <div style="display: flex; gap: 1rem; align-items: flex-start; background: var(--bg-card); padding: 1.4rem; border-radius: 12px; border: 1px solid var(--border-color);">
+                    <span style="font-size: 1.5rem;">🚀</span>
+                    <div>
+                        <h4 style="margin-bottom: 0.3rem;">Keahlian UI/UX yang Sangat Diminati</h4>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Profesi UI/UX Designer saat ini merupakan salah satu karir digital paling menjanjikan di industri kreatif. Memulai pemahaman dasar sejak SMA memberikan bekal awal yang sangat berharga.</p>
+                    </div>
+                </div>
+                <div style="display: flex; gap: 1rem; align-items: flex-start; background: var(--bg-card); padding: 1.4rem; border-radius: 12px; border: 1px solid var(--border-color);">
+                    <span style="font-size: 1.5rem;">👥</span>
+                    <div>
+                        <h4 style="margin-bottom: 0.3rem;">Kolaborasi Lintas Divisi yang Asik</h4>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Anggota Divisi Desain bekerja sama erat dengan Divisi Programming. Desain antarmuka yang Anda buat di Figma nantinya akan diwujudkan menjadi website hidup oleh rekan programmer.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. Dasar Desain Visual dan UI/UX -->
+        <div style="margin-bottom: 4.5rem;">
+            <div class="section-header">
+                <h2>4. Dasar Desain Visual & UI/UX untuk Pelajar</h2>
+                <p>Konsep inti yang membentuk pola pikir seorang desainer antarmuka.</p>
+            </div>
+
+            <div class="feature-grid-3">
+                <div class="feature-box" style="border-top: 3px solid #ec4899;">
+                    <span class="feature-box-icon">👁️</span>
+                    <h3>User Interface (UI)</h3>
+                    <p>Fokus pada tampilan visual yang dilihat oleh mata: tombol, ikon, palet warna, tipografi, dan tata letak grafis yang rapi dan konsisten pada layar perangkat.</p>
+                </div>
+                <div class="feature-box" style="border-top: 3px solid #a855f7;">
+                    <span class="feature-box-icon">🧠</span>
+                    <h3>User Experience (UX)</h3>
+                    <p>Fokus pada kenyamanan dan kemudahan pengguna saat memakai aplikasi: alur navigasi yang tidak membingungkan, penempatan tombol yang mudah dijangkau, dan kejelasan informasi.</p>
+                </div>
+                <div class="feature-box" style="border-top: 3px solid #00f0ff;">
+                    <span class="feature-box-icon">🎯</span>
+                    <h3>Wireframing & Prototyping</h3>
+                    <p>Mengubah sketsa ide di kertas menjadi rancangan digital hitam-putih (wireframe), lalu menyempurnakannya menjadi prototipe interaktif yang bisa disimulasikan seperti aplikasi sungguhan.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. Contoh Proyek Desain yang Dapat Dibuat Siswa -->
+        <div style="margin-bottom: 4.5rem;">
+            <div class="section-header">
+                <h2>5. Contoh Karya Desain yang Dihasilkan Siswa</h2>
+                <p>Portofolio visual karya anggota selama bimbingan mingguan.</p>
+            </div>
+
+            <div class="roadmap-container">
+                <div class="roadmap-step">
+                    <div class="step-num">1</div>
+                    <div class="step-body">
+                        <h4>Proyek 1: Redesain Mockup Aplikasi Media Sekolah</h4>
+                        <p>Merancang antarmuka aplikasi mobile berita sekolah yang bersih, modern, dan intuitif menggunakan Figma dengan sistem grid dan tata letak ramah layar sentuh.</p>
+                    </div>
+                </div>
+                <div class="roadmap-step">
+                    <div class="step-num">2</div>
+                    <div class="step-body">
+                        <h4>Proyek 2: Paket Visual Feed Instagram Edukasi Karawang</h4>
+                        <p>Membuat carousel 3-5 slide informatif dengan tema teknologi menggunakan palet warna senada, tipografi terstruktur, dan elemen ilustrasi vektor.</p>
+                    </div>
+                </div>
+                <div class="roadmap-step">
+                    <div class="step-num">3</div>
+                    <div class="step-body">
+                        <h4>Proyek 3: Desain Poster & Identitas Acara Sekolah</h4>
+                        <p>Menciptakan poster digital promosi kegiatan ekstrakurikuler dengan hierarki judul, tanggal, dan lokasi yang jelas dan menarik perhatian pembaca.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Internal Links ke Divisi Lain & Blog -->
+        <div style="background: var(--bg-card); padding: 2rem; border-radius: 16px; border: 1px solid var(--border-color); margin-bottom: 4rem;">
+            <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Jelajahi Divisi Lain & Edukasi:</h3>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                <a href="programming.html" class="btn-div-detail">💻 Divisi Programming &rarr;</a>
+                <a href="office.html" class="btn-div-detail">📊 Divisi Office Professional &rarr;</a>
+                <a href="blog.html" class="btn-div-detail">📚 Kunjungi Blog ITC &rarr;</a>
+            </div>
+        </div>
+
+        <!-- CTA Menuju Pendaftaran -->
+        <div class="subpage-cta">
+            <h2>Wujudkan Ide Kreatif Visualmu Sekarang!</h2>
+            <p>Bergabunglah dengan Divisi Desain Grafis ITC SMAN 1 Rengasdengklok. Bersama-sama kita eksplorasi tools digital dan ciptakan karya yang menginspirasi.</p>
+            <a href="index.html#pendaftaran" class="btn btn-primary" style="background: linear-gradient(135deg, #a855f7, #ec4899); border: none; font-weight: 700;">Daftar Divisi Desain Sekarang 🚀</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="kontak">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3><img src="assets/itc_official_logo.svg" alt="Logo ITC Footer" width="40" height="40" style="vertical-align:middle; border-radius:8px;"> IT CLUB</h3>
+                <p>Information Technology Club (ITC) SMA Negeri 1 Rengasdengklok. Wadah bakat seni visual dan antarmuka digital pelajar.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="index.html#beranda">Beranda</a></li>
+                    <li><a href="index.html#tentang">Tentang Kami</a></li>
+                    <li><a href="programming.html">Divisi Programming</a></li>
+                    <li><a href="office.html">Divisi Office</a></li>
+                    <li><a href="design.html">Divisi Desain</a></li>
+                    <li><a href="blog.html">Blog Edukasi</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Kontak Resmi</h4>
+                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 0.5rem;">📍 Jl. Raya Kutagandok, Kutawaluya, Karawang 41358</p>
+                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 0.5rem;">✉️ itclub.sman1rdk@gmail.com</p>
+                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem;">🌐 <a href="http://sman1rengasdengklok.sch.id" target="_blank" rel="noopener noreferrer" style="color: var(--cyan-accent);">sman1rengasdengklok.sch.id</a></p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Information Technology Club - SMAN 1 Rengasdengklok. All rights reserved. &bull; <a href="index.html#admin" style="color: rgba(255,255,255,0.4); text-decoration: none; font-size: 0.8rem;">Portal Pengurus 🔒</a></p>
+        </div>
+    </footer>
+
+    <!-- Script Navigasi & Theme Toggle -->
+    <script>
+        const themeToggleBtn = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const currentTheme = localStorage.getItem('theme') || 
+            (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', currentTheme);
+        themeIcon.innerText = currentTheme === 'dark' ? '☀️' : '🌙';
+
+        themeToggleBtn.addEventListener('click', () => {
+            let theme = document.documentElement.getAttribute('data-theme');
+            let nextTheme = theme === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', nextTheme);
+            localStorage.setItem('theme', nextTheme);
+            themeIcon.innerText = nextTheme === 'dark' ? '☀️' : '🌙';
+        });
+
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        if (menuToggle) {
+            menuToggle.addEventListener('click', () => {
+                menuToggle.classList.toggle('active');
+                navLinks.classList.toggle('active');
+            });
+        }
+    </script>
+</body>
+</html>

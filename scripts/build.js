@@ -21,23 +21,15 @@ if (fs.existsSync(distDir)) {
 }
 fs.mkdirSync(distDir, { recursive: true });
 
-// 3. Salin berkas statis utama ke dist/
-const filesToCopy = [
-  'index.html',
-  'favicon.png',
-  'favicon.ico',
-  'LOGO ITC.jpeg',
-  'sitemap.xml',
-  'robots.txt',
-  'styles.css',
-  'script.js'
-];
-
-filesToCopy.forEach(file => {
-  const src = path.join(rootDir, file);
-  const dest = path.join(distDir, file);
-  if (fs.existsSync(src)) {
-    fs.copyFileSync(src, dest);
+// 3. Salin berkas statis dan seluruh halaman HTML ke dist/
+const rootFiles = fs.readdirSync(rootDir);
+rootFiles.forEach(file => {
+  if (file.endsWith('.html') || file.endsWith('.xml') || file.endsWith('.txt') || file.endsWith('.css') || file.endsWith('.js') || file.endsWith('.ico') || file.endsWith('.png') || file.endsWith('.jpeg')) {
+    const src = path.join(rootDir, file);
+    const dest = path.join(distDir, file);
+    if (fs.statSync(src).isFile()) {
+      fs.copyFileSync(src, dest);
+    }
   }
 });
 
