@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+    <!-- Dark Purple Background -->
+    <rect width="600" height="600" fill="#2d006b"/>
+    
+    <!-- Outer Rounded Squircle Frame -->
+    <rect x="135" y="65" width="330" height="330" rx="70" ry="70" fill="none" stroke="#ffffff" stroke-width="18"/>
+    
+    <!-- Inner Square Box Frame -->
+    <rect x="200" y="130" width="200" height="200" rx="4" ry="4" fill="none" stroke="#ffffff" stroke-width="10"/>
+    
+    <!-- Circuit Traces Inside Square Box -->
+    <!-- Trace 1: Top-Left Horizontal to Vertical Up -->
+    <path d="M 200 200 H 260 V 165" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="260" cy="165" r="9" fill="#2d006b" stroke="#ffffff" stroke-width="5"/>
+    
+    <!-- Trace 2: Top-Center Vertical Down to Left to Down -->
+    <path d="M 330 130 V 175 H 290 V 205" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="290" cy="205" r="9" fill="#2d006b" stroke="#ffffff" stroke-width="5"/>
+    
+    <!-- Trace 3: Right Horizontal to Top-Right -->
+    <path d="M 400 230 H 345 V 170 H 310" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="310" cy="170" r="9" fill="#2d006b" stroke="#ffffff" stroke-width="5"/>
+    
+    <!-- Trace 4: Right Horizontal to Down -->
+    <path d="M 400 270 H 350 V 290" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="350" cy="290" r="9" fill="#2d006b" stroke="#ffffff" stroke-width="5"/>
+    
+    <!-- Trace 5: Left Horizontal to Down to Right to Down -->
+    <path d="M 200 250 H 230 V 290 H 260 V 310" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="260" cy="310" r="9" fill="#2d006b" stroke="#ffffff" stroke-width="5"/>
+    
+    <!-- Trace 6: Left-Bottom Horizontal to Down -->
+    <path d="M 200 280 H 235 V 305" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="235" cy="305" r="9" fill="#2d006b" stroke="#ffffff" stroke-width="5"/>
+    
+    <!-- Trace 7: Bottom-Center Vertical Up to Right -->
+    <path d="M 300 330 V 290 H 325" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="325" cy="290" r="9" fill="#2d006b" stroke="#ffffff" stroke-width="5"/>
+    
+    <!-- Trace 8: Bottom-Right Vertical Up -->
+    <path d="M 370 330 V 265 H 325 V 240" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="325" cy="240" r="9" fill="#2d006b" stroke="#ffffff" stroke-width="5"/>
+
+    <!-- Typography -->
+    <text x="300" y="475" font-family="'Poppins', 'Bebas Neue', Arial, sans-serif" font-weight="800" font-size="76" fill="#ffffff" text-anchor="middle" letter-spacing="2">IT CLUB</text>
+    <text x="300" y="525" font-family="'Poppins', sans-serif" font-weight="600" font-size="26" fill="#ffffff" text-anchor="middle" letter-spacing="1">SMAN 1 Rengasdengklok</text>
+</svg>

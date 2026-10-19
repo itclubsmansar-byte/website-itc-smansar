@@ -1,0 +1,20 @@
+{
+  "name": "itc-sman1-rengasdengklok",
+  "version": "1.0.0",
+  "description": "Website Resmi Information Technology Club (ITC) SMA Negeri 1 Rengasdengklok",
+  "main": "index.html",
+  "scripts": {
+    "build": "node scripts/update-sitemap.js && powershell -Command \"if (Test-Path dist) { Remove-Item -Recurse -Force dist }; New-Item -ItemType Directory -Force -Path dist; Copy-Item index.html -Destination dist/; Copy-Item favicon.png -Destination dist/; Copy-Item favicon.ico -Destination dist/; Copy-Item 'LOGO ITC.jpeg' -Destination dist/; Copy-Item sitemap.xml -Destination dist/; Copy-Item robots.txt -Destination dist/; Copy-Item -Recurse assets -Destination dist/\"",
+    "serve": "npx serve dist -p 3000"
+  },
+  "keywords": [
+    "itc",
+    "sman1",
+    "rengasdengklok",
+    "technology",
+    "club",
+    "ekstrakurikuler"
+  ],
+  "author": "ITC SMAN 1 Rengasdengklok",
+  "license": "ISC"
+}
