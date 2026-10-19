@@ -6,9 +6,9 @@
             return Array.from(new Uint8Array(digest)).map(b => b.toString(16).padStart(2, '0')).join('');
         }
 
-        // Hash SHA-256 dari email (itclub.smansar@gmail.com) dan password admin (itc1234)
+        // Hash SHA-256 kredensial resmi
         const ADMIN_EMAIL_HASH = "e5e5674323de2a1381adccad1828b262938a4b85aac79e2c564a82fcd8404428";
-        const ADMIN_PASS_HASH = "28ba9b8d315d9c29415b3e7844b1a76c1b66ab5160b16c9f8acae93014b051e8";
+        const ADMIN_PASS_HASH = "54353478794ea72b554580e2cfc34982590e50fb9d7f94abe690cfd5337fa7e7";
 
         const editableRoles = [
             'ketua_itc', 'wakil_itc', 'sekretaris', 'bendahara',

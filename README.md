@@ -11,9 +11,9 @@ Website Resmi Information Technology Club (ITC) SMA Negeri 1 Rengasdengklok.
 - `.firebaserc` : Konfigurasi target project Firebase (`itc-project-50691clr`).
 - `package.json` : Skrip build dan dependensi proyek.
 
-## 🔐 Kredensial Admin Website
-- **Email Admin:** `itclub.smansar@gmail.com`
-- **Password:** `itc,12345`
+<!-- [DIUBAH] Menghapus kredensial plain-text sesuai standar Web Security -->
+## 🔐 Akses Admin Website
+Akses administrasi kepengurusan dilindungi. Kredensial tidak disimpan dalam repositori publik. Silakan hubungi Pembina atau Koordinator IT ITC untuk akses administratif.
 
 ## 🌐 URL Live Website
 - **URL Utama:** https://itc-sman1-rengasdengklok.web.app

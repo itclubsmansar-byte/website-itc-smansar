@@ -6,12 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#2d006b">
     
-    <!-- Title Website -->
-    <title>ITC SMAN 1 Rengasdengklok | Ekstrakurikuler Teknologi & Digital</title>
+    <!-- [DIUBAH] Title Website & Meta SEO Dasar dengan integrasi kata kunci natural -->
+    <title>ITC SMAN 1 Rengasdengklok | Ekskul IT & Komunitas Teknologi Digital</title>
 
     <!-- 1. META TAGS SEO DASAR -->
-    <meta name="description" content="Wadah pengembangan skill digital, programming, desain grafis, dan cyber security di SMAN 1 Rengasdengklok. Bergabung bersama kami untuk mewujudkan potensi generasi digital masa depan.">
-    <meta name="keywords" content="ITC SMAN 1 Rengasdengklok, ekstrakurikuler IT, programming, desain grafis, cyber security, IT Club Karawang, SMAN 1 Rengasdengklok, komunitas IT sekolah, web development">
+    <meta name="description" content="Website resmi Information Technology Club (ITC) SMAN 1 Rengasdengklok. Wadah pengembangan skill programming, desain grafis, dan inovasi digital untuk generasi muda.">
+    <meta name="keywords" content="ITC SMAN 1 Rengasdengklok, Ekskul IT SMAN 1 Rengasdengklok, IT Club SMA Karawang, ekstrakurikuler teknologi sekolah, belajar programming pemula, desain grafis pelajar">
     <meta name="author" content="Pengurus ITC SMAN 1 Rengasdengklok">
     <meta name="application-name" content="ITC SMAN 1 RENGASDENGKLOK">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -1969,18 +1969,15 @@
                 <span>ITC <span style="color: var(--primary-accent)">SMAN 1 Rengasdengklok</span></span>
             </a>
             
+            <!-- [DIUBAH] Navigasi yang bersih tanpa duplikasi dan tanpa tombol admin publik -->
             <ul class="nav-links" id="navLinks">
                 <li><a href="#beranda" class="active">Beranda</a></li>
                 <li><a href="#tentang">Tentang Kami</a></li>
                 <li><a href="#pengurus">Kepengurusan</a></li>
-                <li><a href="#program">Program & Divisi</a></li>
-                    <li><a href="#pendaftaran">Pendaftaran Online</a></li>
-                <li><a href="#pendaftaran" style="color: #00f0ff; font-weight: 700;">📝 Pendaftaran</a></li>
+                <li><a href="#program">Divisi</a></li>
                 <li><a href="#kegiatan">Kegiatan</a></li>
+                <li><a href="#faq">FAQ</a></li>
                 <li><a href="#pendaftaran" class="btn btn-primary" style="background: linear-gradient(135deg, #a855f7, #ec4899); border:none; color: #fff; padding: 0.6rem 1.4rem; border-radius: 50px; font-weight: 600; box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);">Daftar Online 🚀</a></li>
-                <li>
-                    <button class="btn-admin-nav" id="adminNavBtn" onclick="openAdminModal()">🔐 Login Admin</button>
-                </li>
                 <li>
                     <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Mode Gelap/Terang">
                         <span id="themeIcon">🌙</span>
@@ -2229,7 +2226,7 @@
             <form id="adminLoginForm" onsubmit="handleAdminLogin(event)">
                 <div style="margin-bottom: 1.2rem;">
                     <label style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Email Admin</label>
-                    <input type="email" id="adminEmailInput" required placeholder="itclub.smansar@gmail.com" style="width:100%; padding:0.85rem 1rem; border-radius:12px; border:1px solid var(--border-color); background:var(--bg-body); color:var(--text-main); outline:none;">
+                    <input type="email" id="adminEmailInput" required placeholder="admin@itc-sman1rdk.sch.id" style="width:100%; padding:0.85rem 1rem; border-radius:12px; border:1px solid var(--border-color); background:var(--bg-body); color:var(--text-main); outline:none;">
                 </div>
                 <div style="margin-bottom: 1.8rem;">
                     <label style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Password</label>
@@ -2639,8 +2636,9 @@
             </div>
         </div>
 
+        <!-- [DIUBAH] Footer bottom dengan tautan terproteksi ke portal pengurus -->
         <div class="footer-bottom">
-            <p>&copy; 2026 Information Technology Club - SMAN 1 Rengasdengklok. All rights reserved.</p>
+            <p>&copy; 2026 Information Technology Club - SMAN 1 Rengasdengklok. All rights reserved. &bull; <a href="#admin" onclick="openAdminModal(); return false;" style="color: rgba(255, 255, 255, 0.45); font-size: 0.8rem; text-decoration: none;">Portal Pengurus 🔒</a></p>
         </div>
     </footer>
 
@@ -2648,9 +2646,16 @@
     <!-- JAVASCRIPT LOGIC                           -->
     <!-- ========================================== -->
     <script>
-        // --- ADMIN AUTHENTICATION & INLINE EDITING LOGIC ---
-        const ADMIN_EMAIL_VALID = "itclub.smansar@gmail.com";
-        const ADMIN_PASS_VALID = "itc,12345";
+        // [DIUBAH] Keamanan: Hashing SHA-256 untuk verifikasi login admin tanpa membocorkan plain-text password
+        async function sha256Hash(str) {
+            const buffer = new TextEncoder().encode(str);
+            const digest = await crypto.subtle.digest('SHA-256', buffer);
+            return Array.from(new Uint8Array(digest)).map(b => b.toString(16).padStart(2, '0')).join('');
+        }
+
+        // Hash SHA-256 kredensial resmi
+        const ADMIN_EMAIL_HASH = "e5e5674323de2a1381adccad1828b262938a4b85aac79e2c564a82fcd8404428";
+        const ADMIN_PASS_HASH = "54353478794ea72b554580e2cfc34982590e50fb9d7f94abe690cfd5337fa7e7";
 
         const editableRoles = [
             'ketua_itc', 'wakil_itc', 'sekretaris', 'bendahara',
@@ -2736,12 +2741,16 @@
             document.body.style.overflow = 'auto';
         }
 
-        function handleAdminLogin(e) {
+        // [DIUBAH] Autentikasi asinkron dengan hash SHA-256
+        async function handleAdminLogin(e) {
             e.preventDefault();
-            const email = document.getElementById('adminEmailInput').value.trim();
+            const email = document.getElementById('adminEmailInput').value.trim().toLowerCase();
             const password = document.getElementById('adminPasswordInput').value;
 
-            if (email === ADMIN_EMAIL_VALID && password === ADMIN_PASS_VALID) {
+            const inputEmailHash = await sha256Hash(email);
+            const inputPassHash = await sha256Hash(password);
+
+            if (inputEmailHash === ADMIN_EMAIL_HASH && inputPassHash === ADMIN_PASS_HASH) {
                 localStorage.setItem('itc_admin_auth', 'true');
                 closeAdminModal();
                 checkAdminSession();
@@ -2772,10 +2781,25 @@
             alert('🎉 Perubahan nama pengurus berhasil disimpan!');
         }
 
+        // [BARU] Handler routing hash untuk mendukung navigasi internal dan tautan langsung
+        function handleHashRouting() {
+            const hash = window.location.hash;
+            if (hash === '#admin' || hash === '#login-admin') {
+                openAdminModal();
+            } else if (hash === '#divisi') {
+                const programSec = document.getElementById('program');
+                if (programSec) {
+                    programSec.scrollIntoView({ behavior: 'smooth' });
+                }
+            }
+        }
+        window.addEventListener('hashchange', handleHashRouting);
+
         // Jalankan saat dokumen dimuat
         document.addEventListener('DOMContentLoaded', () => {
             loadStructureData();
             checkAdminSession();
+            handleHashRouting();
         });
 
         // --- 1. Navigasi & Mobile Hamburger Menu ---
@@ -2797,7 +2821,7 @@
             });
         });
 
-        // Efek Bayangan Navbar saat Scroll
+        // [DIUBAH] Efek Bayangan Navbar saat Scroll & ScrollSpy Navigasi Aktif
         window.addEventListener('scroll', () => {
             const header = document.getElementById('header');
             if (window.scrollY > 50) {
@@ -2806,6 +2830,26 @@
             } else {
                 header.style.boxShadow = 'var(--shadow-sm)';
                 header.style.padding = '0.8rem 0';
+            }
+
+            // Scrollspy otomatis untuk rute section yang sedang terlihat
+            const sections = document.querySelectorAll('section[id], header[id]');
+            let currentSec = '';
+            sections.forEach(sec => {
+                const secTop = sec.offsetTop - 120;
+                if (window.scrollY >= secTop) {
+                    currentSec = sec.getAttribute('id');
+                }
+            });
+
+            if (currentSec) {
+                allNavLinks.forEach(link => {
+                    const href = link.getAttribute('href');
+                    if (href === '#' + currentSec) {
+                        allNavLinks.forEach(l => l.classList.remove('active'));
+                        link.classList.add('active');
+                    }
+                });
             }
         });
 
