@@ -1,15 +1,18 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#2d006b">
+    <meta name="theme-color" content="#2B0767">
 
     <!-- SEO Title & Metadata -->
     <title>Blog & Artikel Edukasi IT - ITC SMAN 1 Rengasdengklok</title>
-    <meta name="description" content="Kumpulan artikel edukatif, panduan coding pemula, tips teknologi, dan tutorial desain grafis dari Information Technology Club (ITC) SMAN 1 Rengasdengklok.">
-    <meta name="keywords" content="blog itc sman 1 rengasdengklok, artikel teknologi sekolah, belajar coding pelajar, edukasi IT karawang, tutorial web dasar">
+    <meta name="description"
+        content="Kumpulan artikel edukatif, panduan coding pemula, tips teknologi, dan tutorial desain grafis dari Information Technology Club (ITC) SMAN 1 Rengasdengklok.">
+    <meta name="keywords"
+        content="blog itc sman 1 rengasdengklok, artikel teknologi sekolah, belajar coding pelajar, edukasi IT karawang, tutorial web dasar">
     <meta name="author" content="Redaksi Blog ITC SMAN 1 Rengasdengklok">
     <meta name="robots" content="index, follow">
 
@@ -24,7 +27,8 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://itc-sman1-rengasdengklok.web.app/blog.html">
     <meta property="og:title" content="Blog & Artikel Edukasi IT - ITC SMAN 1 Rengasdengklok">
-    <meta property="og:description" content="Baca artikel teknologi, panduan belajar web dasar, dan tutorial praktis karya anggota ITC.">
+    <meta property="og:description"
+        content="Baca artikel teknologi, panduan belajar web dasar, dan tutorial praktis karya anggota ITC.">
     <meta property="og:image" content="https://itc-sman1-rengasdengklok.web.app/LOGO%20ITC.jpeg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Blog & Artikel Edukasi IT - ITC SMAN 1 Rengasdengklok">
@@ -47,66 +51,76 @@
     }
     </script>
 
-    <!-- Google Fonts & Icons -->
+    <!-- Google Fonts: Plus Jakarta Sans & Outfit -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"></noscript>
-    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap"
+        rel="stylesheet">
 
     <!-- Shared Design System CSS -->
     <link rel="stylesheet" href="styles.css">
+    <script>(function () { var s = localStorage.getItem('theme') || 'dark'; document.documentElement.setAttribute('data-theme', s); })();</script>
 </head>
+
 <body>
 
     <!-- Header & Navigasi -->
     <header id="header">
-        <div class="nav-container">
-            <a href="index.html" class="nav-logo" aria-label="Beranda ITC">
-                <div class="logo-img-wrapper">
-                    <img src="assets/itc_official_logo.svg" alt="Logo Resmi IT Club" width="44" height="44">
-                </div>
-                <span>ITC <span style="color: var(--primary-accent)">SMAN 1 Rengasdengklok</span></span>
-            </a>
-            
-            <ul class="nav-links" id="navLinks">
-                <li><a href="index.html#beranda">Beranda</a></li>
-                <li><a href="index.html#tentang">Tentang Kami</a></li>
-                <li><a href="programming.html">Divisi</a></li>
-                <li><a href="blog.html" class="active">Blog</a></li>
-                <li><a href="index.html#faq">FAQ</a></li>
-                <li><a href="index.html#pendaftaran" class="btn btn-primary" style="background: linear-gradient(135deg, #a855f7, #ec4899); border:none; color: #fff; padding: 0.6rem 1.4rem; border-radius: 50px; font-weight: 600;">Daftar Online 🚀</a></li>
-                <li>
-                    <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Mode Gelap/Terang">
-                        <span id="themeIcon">🌙</span>
-                    </button>
-                </li>
-            </ul>
+            <nav class="nav-container" aria-label="Navigasi Utama">
+                <a href="index.html" class="nav-logo" aria-label="Beranda ITC">
+                    <div class="logo-img-wrapper">
+                        <img src="assets/itc_official_logo.svg" alt="Logo Resmi IT Club" width="38" height="38">
+                    </div>
+                    <div class="nav-brand-text">
+                        <span class="nav-brand-title">IT CLUB</span>
+                        <span class="nav-brand-sub">SMAN 1 RENGASDENGKLOK</span>
+                    </div>
+                </a>
 
-            <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu Navigasi">
+                <div class="nav-links" id="navLinks">
+                    <a href="index.html#beranda">Beranda</a>
+                    <a href="index.html#tentang">Tentang</a>
+                    <a href="index.html#program">Divisi</a>
+                    <a href="index.html#pengurus">Kepengurusan</a>
+                    <a href="index.html#kegiatan">Kegiatan</a>
+                    <a href="blog.html" class="active">Artikel</a>
+                    <a href="index.html#pendaftaran" class="nav-cta-btn">Gabung Sekarang &rarr;</a>
+                </div>
+
+        <div class="nav-actions">
+            <button class="theme-toggle-btn" id="themeToggle" type="button" aria-label="Toggle Mode Gelap/Terang">
+                <span id="themeIcon" aria-hidden="true">☀️</span>
+            </button>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka Menu Navigasi"
+                aria-expanded="false" aria-controls="navLinks">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
         </div>
+        </nav>
     </header>
 
     <!-- Subpage Hero -->
     <section class="subpage-hero">
-        <div class="breadcrumb">
-            <a href="index.html">Beranda</a>
-            <span>&rsaquo;</span>
-            <span>Blog & Edukasi</span>
-        </div>
-        <h1><span class="gradient-text">Blog & Artikel Edukasi</span></h1>
-        <p class="lead">
-            Kumpulan panduan, wawasan teknologi, dan tutorial praktis ramah pemula yang disusun oleh pengurus Information Technology Club SMAN 1 Rengasdengklok.
-        </p>
+            <div class="subpage-hero-inner">
+                <div class="breadcrumb">
+                    <a href="index.html">Beranda</a>
+                    <span>&rsaquo;</span>
+                    <span>Blog &amp; Edukasi</span>
+                </div>
+                <h1>Blog &amp; Artikel Edukasi</h1>
+                <p class="lead">
+                    Kumpulan panduan, wawasan teknologi, dan tutorial praktis ramah pemula yang disusun oleh pengurus
+                    Information Technology Club SMAN 1 Rengasdengklok.
+                </p>
+            </div>
     </section>
 
     <!-- Main Content: Daftar Artikel -->
     <main class="section-container" style="padding-top: 2rem; padding-bottom: 5rem;">
-        
+
         <!-- Search & Filter Bar -->
         <div class="blog-filter-bar">
             <div style="display: flex; gap: 8px; flex-wrap: wrap;">
@@ -116,54 +130,64 @@
                 <button class="filter-btn" id="btnDesain" onclick="filterArticles('desain')">Desain</button>
             </div>
             <div>
-                <input type="text" id="searchInput" class="blog-search-input" placeholder="Cari judul artikel..." oninput="searchArticles()">
+                <input type="text" id="searchInput" class="blog-search-input" placeholder="Cari judul artikel..."
+                    oninput="searchArticles()">
             </div>
         </div>
 
         <!-- Grid Kartu Artikel Riil (Tidak Ada Daftar Palsu) -->
         <div class="blog-grid" id="blogGrid">
-            
-            <!-- Artikel 1: Riil & Lengkap -->
-            <article class="blog-card" data-category="programming" data-title="panduan belajar web dasar html css untuk siswa sma di karawang">
-                <div style="height: 180px; background: linear-gradient(135deg, #2d006b, #5e00c3, #00f0ff); display: flex; align-items: center; justify-content: center; color: #fff; font-size: 3.5rem;">
-                    🌐
-                </div>
-                <div class="blog-card-body">
-                    <div class="blog-card-meta">
-                        <span class="blog-badge">Programming</span>
-                        <span>📅 19 Oktober 2026</span>
-                        <span>⏱️ 6 Menit</span>
-                    </div>
-                    <h3>
-                        <a href="panduan-belajar-web-dasar.html">Panduan Belajar Web Dasar (HTML & CSS) untuk Siswa SMA di Karawang</a>
-                    </h3>
-                    <p>
-                        Pelajari langkah awal memahami HTML dan CSS dari nol. Disertai perbedaan analogi bangunan, alat gratis yang dibutuhkan, contoh kode proyek profil pribadi, dan tips menghindari kesalahan umum pemula.
-                    </p>
-                    <div>
-                        <a href="panduan-belajar-web-dasar.html" class="blog-read-more">
-                            <span>Baca Artikel Lengkap</span> &rarr;
-                        </a>
-                    </div>
-                </div>
-            </article>
+
+            <article class="blog-card blog-featured-card" data-category="programming"
+                    data-title="panduan belajar web dasar html css untuk siswa sma di karawang">
+                        <div class="blog-featured-cover" aria-hidden="true">
+                            <span>&lt;HTML / CSS&gt;</span>
+                        </div>
+                        <div class="blog-card-body">
+                            <div class="blog-card-meta">
+                                <span class="blog-badge">Programming</span>
+                                <span>📅 19 Oktober 2026</span>
+                                <span>⏱️ 6 Menit</span>
+                            </div>
+                            <h2>
+                                <a href="panduan-belajar-web-dasar.html">Panduan Belajar Web Dasar (HTML & CSS) untuk
+                                    Siswa
+                                    SMA di Karawang</a>
+                            </h2>
+                            <p>
+                                Pelajari langkah awal memahami HTML dan CSS dari nol. Disertai perbedaan analogi
+                                bangunan, alat
+                                gratis yang dibutuhkan, contoh kode proyek profil pribadi, dan tips menghindari
+                                kesalahan umum
+                                pemula.
+                            </p>
+                            <div>
+                                <a href="panduan-belajar-web-dasar.html" class="blog-read-more">
+                                    <span>Baca Artikel Lengkap</span> &rarr;
+                                </a>
+                            </div>
+                        </div>
+                </article>
 
         </div>
 
         <!-- Empty State (Muncul jika filter atau pencarian tidak menemukan artikel) -->
         <div class="empty-state" id="emptyState" style="display: none;">
             <div class="empty-state-icon">🔍</div>
-            <h3>Artikel Belum Ditemukan</h3>
-            <p>Tidak ada artikel yang cocok dengan kata kunci atau kategori yang Anda pilih. Silakan gunakan kata kunci lain atau pilih kategori "Semua Artikel".</p>
-            <button class="btn btn-secondary" style="margin-top: 1.2rem;" onclick="resetFilter()">Tampilkan Semua Artikel</button>
+            <h2>Artikel Belum Ditemukan</h2>
+            <p>Tidak ada artikel yang cocok dengan kata kunci atau kategori yang Anda pilih. Silakan gunakan kata kunci
+                lain atau pilih kategori "Semua Artikel".</p>
+            <button class="btn btn-secondary" style="margin-top: 1.2rem;" onclick="resetFilter()">Tampilkan Semua
+                Artikel</button>
         </div>
 
         <!-- Callout Komunitas & Pendaftaran -->
         <div class="subpage-cta">
             <h2>Ingin Belajar Langsung Bersama Mentor?</h2>
-            <p>Dapatkan bimbingan materi web, rumus Excel, dan desain Figma secara terstruktur di Lab Komputer SMAN 1 Rengasdengklok.</p>
+            <p>Dapatkan bimbingan materi web, rumus Excel, dan desain Figma secara terstruktur di Lab Komputer SMAN 1
+                Rengasdengklok.</p>
             <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-                <a href="index.html#pendaftaran" class="btn btn-primary" style="background: linear-gradient(135deg, #a855f7, #ec4899); border:none; font-weight:700;">Daftar ITC Sekarang 🚀</a>
+                <a href="index.html#pendaftaran" class="btn btn-primary">Daftar ITC Sekarang 🚀</a>
                 <a href="programming.html" class="btn btn-secondary">Jelajahi Divisi Programming &rarr;</a>
             </div>
         </div>
@@ -174,115 +198,68 @@
     <footer id="kontak">
         <div class="footer-grid">
             <div class="footer-brand">
-                <h3><img src="assets/itc_official_logo.svg" alt="Logo ITC Footer" width="40" height="40" style="vertical-align:middle; border-radius:8px;"> IT CLUB</h3>
-                <p>Information Technology Club (ITC) SMA Negeri 1 Rengasdengklok. Media publikasi edukasi teknologi dan kreativitas pelajar.</p>
+                <div class="nav-logo" style="margin-bottom: 0.25rem;">
+                    <div class="logo-img-wrapper">
+                        <img src="assets/itc_official_logo.svg" alt="Logo ITC Footer" width="38" height="38"
+                            loading="lazy">
+                    </div>
+                    <div class="nav-brand-text">
+                        <span class="nav-brand-title">IT CLUB</span>
+                        <span class="nav-brand-sub">SMAN 1 RENGASDENGKLOK</span>
+                    </div>
+                </div>
+                <p>Information Technology Club SMA Negeri 1 Rengasdengklok — Media publikasi edukasi teknologi dan
+                    kreativitas pelajar.</p>
+                <div class="social-links" aria-label="Tautan Media Sosial">
+                    <a href="https://instagram.com/itc_smansar" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram ITC SMANSAR">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+                    </a>
+                    <a href="mailto:itclub.smansar@gmail.com" class="social-icon" aria-label="Email Resmi ITC">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+                    </a>
+                    <a href="https://youtube.com/@itechsmansar6502?si=1pJulY923-2aVGU4" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube IT Club SMAN 1 Rengasdengklok">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                    </a>
+                </div>
             </div>
 
             <div class="footer-links">
-                <h4>Navigasi</h4>
+                <h3>Navigasi</h3>
                 <ul>
                     <li><a href="index.html#beranda">Beranda</a></li>
-                    <li><a href="index.html#tentang">Tentang Kami</a></li>
+                    <li><a href="index.html#tentang">Tentang ITC</a></li>
+                    <li><a href="index.html#pengurus">Kepengurusan</a></li>
+                    <li><a href="index.html#pendaftaran">Pendaftaran</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Divisi &amp; Artikel</h3>
+                <ul>
                     <li><a href="programming.html">Divisi Programming</a></li>
-                    <li><a href="office.html">Divisi Office</a></li>
-                    <li><a href="design.html">Divisi Desain</a></li>
+                    <li><a href="office.html">Office Professional</a></li>
+                    <li><a href="design.html">Desain Grafis &amp; UI/UX</a></li>
                     <li><a href="blog.html">Blog Edukasi</a></li>
                 </ul>
             </div>
 
             <div class="footer-links">
-                <h4>Kontak Resmi</h4>
-                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 0.5rem;">📍 Jl. Raya Kutagandok, Kutawaluya, Karawang 41358</p>
-                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 0.5rem;">✉️ itclub.sman1rdk@gmail.com</p>
-                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem;">🌐 <a href="http://sman1rengasdengklok.sch.id" target="_blank" rel="noopener noreferrer" style="color: var(--cyan-accent);">sman1rengasdengklok.sch.id</a></p>
+                <h3>Kontak Resmi</h3>
+                <div class="footer-contact-item"><span>SMA Negeri 1 Rengasdengklok, Karawang</span></div>
+                <div class="footer-contact-item"><a href="mailto:itclub.smansar@gmail.com">itclub.smansar@gmail.com</a>
+                </div>
+                <div class="footer-contact-item"><a href="http://sman1rengasdengklok.sch.id" target="_blank"
+                        rel="noopener noreferrer">sman1rengasdengklok.sch.id</a></div>
             </div>
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; 2026 Information Technology Club - SMAN 1 Rengasdengklok. All rights reserved. &bull; <a href="index.html#admin" style="color: rgba(255,255,255,0.4); text-decoration: none; font-size: 0.8rem;">Portal Pengurus 🔒</a></p>
+            <p>&copy; 2026 Information Technology Club (ITC) SMAN 1 Rengasdengklok. All rights reserved.</p>
+            <a href="admin.html" class="footer-admin-link">Portal Admin Pengurus</a>
         </div>
     </footer>
 
-    <!-- Script Filter, Pencarian, & Theme Toggle -->
-    <script>
-        // Theme Toggle
-        const themeToggleBtn = document.getElementById('themeToggle');
-        const themeIcon = document.getElementById('themeIcon');
-        const currentTheme = localStorage.getItem('theme') || 
-            (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-        document.documentElement.setAttribute('data-theme', currentTheme);
-        themeIcon.innerText = currentTheme === 'dark' ? '☀️' : '🌙';
-
-        themeToggleBtn.addEventListener('click', () => {
-            let theme = document.documentElement.getAttribute('data-theme');
-            let nextTheme = theme === 'dark' ? 'light' : 'dark';
-            document.documentElement.setAttribute('data-theme', nextTheme);
-            localStorage.setItem('theme', nextTheme);
-            themeIcon.innerText = nextTheme === 'dark' ? '☀️' : '🌙';
-        });
-
-        // Mobile Menu
-        const menuToggle = document.getElementById('menuToggle');
-        const navLinks = document.getElementById('navLinks');
-        if (menuToggle) {
-            menuToggle.addEventListener('click', () => {
-                menuToggle.classList.toggle('active');
-                navLinks.classList.toggle('active');
-            });
-        }
-
-        // Filter & Search Logic
-        let currentCategory = 'semua';
-
-        function filterArticles(category) {
-            currentCategory = category;
-            const filterBtns = document.querySelectorAll('.filter-btn');
-            filterBtns.forEach(btn => btn.classList.remove('active'));
-
-            if (category === 'semua') document.getElementById('btnSemua').classList.add('active');
-            if (category === 'programming') document.getElementById('btnProg').classList.add('active');
-            if (category === 'office') document.getElementById('btnOffice').classList.add('active');
-            if (category === 'desain') document.getElementById('btnDesain').classList.add('active');
-
-            applyFilterAndSearch();
-        }
-
-        function searchArticles() {
-            applyFilterAndSearch();
-        }
-
-        function applyFilterAndSearch() {
-            const query = document.getElementById('searchInput').value.trim().toLowerCase();
-            const cards = document.querySelectorAll('.blog-card');
-            const emptyState = document.getElementById('emptyState');
-            let visibleCount = 0;
-
-            cards.forEach(card => {
-                const cardCat = card.getAttribute('data-category');
-                const cardTitle = card.getAttribute('data-title') || '';
-
-                const matchesCat = (currentCategory === 'semua' || cardCat === currentCategory);
-                const matchesQuery = (query === '' || cardTitle.includes(query));
-
-                if (matchesCat && matchesQuery) {
-                    card.style.display = 'flex';
-                    visibleCount++;
-                } else {
-                    card.style.display = 'none';
-                }
-            });
-
-            if (visibleCount === 0) {
-                emptyState.style.display = 'block';
-            } else {
-                emptyState.style.display = 'none';
-            }
-        }
-
-        function resetFilter() {
-            document.getElementById('searchInput').value = '';
-            filterArticles('semua');
-        }
-    </script>
+    <script type="module" src="js/site-common.js"></script>
 </body>
+
 </html>

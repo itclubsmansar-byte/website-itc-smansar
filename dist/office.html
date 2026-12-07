@@ -1,15 +1,18 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#2d006b">
+    <meta name="theme-color" content="#2B0767">
 
     <!-- SEO Title & Metadata -->
     <title>Divisi Office Professional - ITC SMAN 1 Rengasdengklok | Belajar Word & Excel</title>
-    <meta name="description" content="Divisi Office Professional ITC SMAN 1 Rengasdengklok. Pelajari teknik Microsoft Word, belajar Excel untuk siswa, pengolahan spreadsheet, dan otomasi dokumen sekolah.">
-    <meta name="keywords" content="belajar excel untuk siswa, belajar microsoft word untuk pelajar, lomba office specialist pelajar, sertifikasi microsoft office pelajar, produktivitas digital, it club karawang">
+    <meta name="description"
+        content="Divisi Office Professional ITC SMAN 1 Rengasdengklok. Pelajari teknik Microsoft Word, belajar Excel untuk siswa, pengolahan spreadsheet, dan otomasi dokumen sekolah.">
+    <meta name="keywords"
+        content="belajar excel untuk siswa, belajar microsoft word untuk pelajar, lomba office specialist pelajar, sertifikasi microsoft office pelajar, produktivitas digital, it club karawang">
     <meta name="author" content="Divisi Office Professional ITC SMAN 1 Rengasdengklok">
     <meta name="robots" content="index, follow">
 
@@ -24,11 +27,13 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://itc-sman1-rengasdengklok.web.app/office.html">
     <meta property="og:title" content="Divisi Office Professional - ITC SMAN 1 Rengasdengklok | Belajar Word & Excel">
-    <meta property="og:description" content="Kuasai pengolahan dokumen formal, rumus Excel, dan presentasi efektif untuk kebutuhan akademik dan dunia kerja.">
+    <meta property="og:description"
+        content="Kuasai pengolahan dokumen formal, rumus Excel, dan presentasi efektif untuk kebutuhan akademik dan dunia kerja.">
     <meta property="og:image" content="https://itc-sman1-rengasdengklok.web.app/LOGO%20ITC.jpeg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Divisi Office Professional - ITC SMAN 1 Rengasdengklok">
-    <meta name="twitter:description" content="Belajar Excel untuk siswa dan aplikasi perkantoran modern di SMAN 1 Rengasdengklok.">
+    <meta name="twitter:description"
+        content="Belajar Excel untuk siswa dan aplikasi perkantoran modern di SMAN 1 Rengasdengklok.">
     <meta name="twitter:image" content="https://itc-sman1-rengasdengklok.web.app/LOGO%20ITC.jpeg">
 
     <!-- Structured Data (JSON-LD) -->
@@ -46,83 +51,93 @@
     }
     </script>
 
-    <!-- Google Fonts & Icons -->
+    <!-- Google Fonts: Plus Jakarta Sans & Space Grotesk -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"></noscript>
-    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
 
     <!-- Shared Design System CSS -->
     <link rel="stylesheet" href="styles.css">
+    <script>(function () { var s = localStorage.getItem('theme') || 'dark'; document.documentElement.setAttribute('data-theme', s); })();</script>
 </head>
+
 <body>
 
     <!-- Header & Navigasi -->
     <header id="header">
-        <div class="nav-container">
+        <nav class="nav-container" aria-label="Navigasi Utama">
             <a href="index.html" class="nav-logo" aria-label="Beranda ITC">
                 <div class="logo-img-wrapper">
-                    <img src="assets/itc_official_logo.svg" alt="Logo Resmi IT Club" width="44" height="44">
+                    <img src="assets/itc_official_logo.svg" alt="Logo Resmi IT Club" width="38" height="38">
                 </div>
-                <span>ITC <span style="color: var(--primary-accent)">SMAN 1 Rengasdengklok</span></span>
+                <div class="nav-brand-text">
+                    <span class="nav-brand-title">IT CLUB</span>
+                    <span class="nav-brand-sub">SMAN 1 RENGASDENGKLOK</span>
+                </div>
             </a>
-            
-            <ul class="nav-links" id="navLinks">
-                <li><a href="index.html#beranda">Beranda</a></li>
-                <li><a href="index.html#tentang">Tentang Kami</a></li>
-                <li><a href="index.html#pengurus">Kepengurusan</a></li>
-                <li><a href="index.html#program" class="active">Divisi</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="index.html#faq">FAQ</a></li>
-                <li><a href="index.html#pendaftaran" class="btn btn-primary" style="background: linear-gradient(135deg, #a855f7, #ec4899); border:none; color: #fff; padding: 0.6rem 1.4rem; border-radius: 50px; font-weight: 600;">Daftar Online 🚀</a></li>
-                <li>
-                    <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Mode Gelap/Terang">
-                        <span id="themeIcon">🌙</span>
-                    </button>
-                </li>
-            </ul>
 
-            <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu Navigasi">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html#beranda">Beranda</a>
+                <a href="index.html#tentang">Tentang</a>
+                <a href="index.html#program" class="active">Divisi</a>
+                <a href="index.html#pengurus">Kepengurusan</a>
+                <a href="index.html#kegiatan">Kegiatan</a>
+                <a href="blog.html">Artikel</a>
+                <a href="index.html#pendaftaran" class="nav-cta-btn">Gabung Sekarang &rarr;</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="themeToggle" type="button" aria-label="Toggle Mode Gelap/Terang">
+                    <span id="themeIcon" aria-hidden="true">☀️</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka Menu Navigasi" aria-expanded="false" aria-controls="navLinks">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
     </header>
 
     <!-- Subpage Hero -->
     <section class="subpage-hero">
-        <div class="breadcrumb">
-            <a href="index.html">Beranda</a>
-            <span>&rsaquo;</span>
-            <a href="index.html#program">Divisi</a>
-            <span>&rsaquo;</span>
-            <span>Office Professional</span>
-        </div>
-        <h1><span class="gradient-text">Divisi Office Professional</span></h1>
-        <p class="lead">
-            Menguasai efisiensi pengolahan data, pembuatan dokumen berstandar profesional, dan visualisasi informasi digital yang sangat dibutuhkan di sekolah, perguruan tinggi, maupun dunia kerja.
-        </p>
-        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-            <a href="index.html#pendaftaran" class="btn btn-primary">Daftar Divisi Office 🚀</a>
-            <a href="index.html#program" class="btn btn-secondary">Lihat Semua Divisi &rarr;</a>
+        <div class="subpage-hero-inner">
+            <div class="breadcrumb">
+                <a href="index.html">Beranda</a>
+                <span>&rsaquo;</span>
+                <a href="index.html#program">Divisi</a>
+                <span>&rsaquo;</span>
+                <span>Office Professional</span>
+            </div>
+            <h1>Divisi Office Professional</h1>
+            <p class="lead">
+                Menguasai efisiensi pengolahan data, pembuatan dokumen berstandar profesional, dan visualisasi informasi
+                digital yang sangat dibutuhkan di sekolah, perguruan tinggi, maupun dunia kerja.
+            </p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="index.html#pendaftaran" class="btn btn-primary">Daftar Divisi Office &rarr;</a>
+                <a href="index.html#program" class="btn btn-hero-secondary">Lihat Semua Divisi &rarr;</a>
+            </div>
         </div>
     </section>
 
     <!-- Konten Utama Divisi -->
     <main class="section-container" style="padding-top: 3.5rem; padding-bottom: 4rem;">
-        
+
         <!-- 1. Pengantar Divisi -->
         <div style="max-width: 850px; margin: 0 auto 3.5rem;">
             <div class="section-header" style="text-align: left; margin-bottom: 1.5rem;">
                 <h2>1. Mengenal Divisi Office Professional</h2>
             </div>
             <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-main); margin-bottom: 1rem;">
-                Aplikasi perkantoran seperti Microsoft Word, Excel, dan PowerPoint sering kali dianggap sebagai program yang sudah biasa digunakan. Namun, kenyataannya banyak pelajar yang baru memanfaatkan kurang dari 20% fitur sebenarnya. Divisi Office Professional di ITC SMAN 1 Rengasdengklok hadir untuk menjembatani kesenjangan tersebut.
+                Aplikasi perkantoran seperti Microsoft Word, Excel, dan PowerPoint sering kali dianggap sebagai program
+                yang sudah biasa digunakan. Namun, kenyataannya banyak pelajar yang baru memanfaatkan kurang dari 20%
+                fitur sebenarnya. Divisi Office Professional di ITC SMAN 1 Rengasdengklok hadir untuk menjembatani
+                kesenjangan tersebut.
             </p>
             <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-muted);">
-                Di divisi ini, siswa diarahkan untuk menguasai pengolahan dokumen terstruktur berstandar rapi, otomatisasi rumus matematika dan statistik, serta penyusunan presentasi yang ringkas dan komunikatif.
+                Di divisi ini, siswa diarahkan untuk menguasai pengolahan dokumen terstruktur berstandar rapi,
+                otomatisasi rumus matematika dan statistik, serta penyusunan presentasi yang ringkas dan komunikatif.
             </p>
         </div>
 
@@ -137,17 +152,20 @@
                 <div class="feature-box">
                     <span class="feature-box-icon">📝</span>
                     <h3>Penyusunan Dokumen Formal (MS Word)</h3>
-                    <p>Mempelajari tata letak laporan ilmiah, pemanfaatan Styles untuk daftar isi otomatis, nomor halaman berbeda (romawi & angka), sitasi, dan Mail Merge untuk cetak dokumen massal.</p>
+                    <p>Mempelajari tata letak laporan ilmiah, pemanfaatan Styles untuk daftar isi otomatis, nomor
+                        halaman berbeda (romawi & angka), sitasi, dan Mail Merge untuk cetak dokumen massal.</p>
                 </div>
                 <div class="feature-box">
                     <span class="feature-box-icon">📊</span>
                     <h3>Olah Data & Rumus Cerdas (MS Excel)</h3>
-                    <p>Belajar Excel untuk siswa mulai dari operasi dasar (SUM, AVERAGE, COUNT) hingga formula logika (IF bertingkat, VLOOKUP, XLOOKUP, INDEX MATCH) dan pembuatan diagram interaktif.</p>
+                    <p>Belajar Excel untuk siswa mulai dari operasi dasar (SUM, AVERAGE, COUNT) hingga formula logika
+                        (IF bertingkat, VLOOKUP, XLOOKUP, INDEX MATCH) dan pembuatan diagram interaktif.</p>
                 </div>
                 <div class="feature-box">
                     <span class="feature-box-icon">📽️</span>
                     <h3>Presentasi Bisnis & Akademik</h3>
-                    <p>Merancang slide presentasi yang persuasif dan estetis menggunakan prinsip visual storytelling, hierarki teks yang bersih, dan animasi fungsional tanpa berlebihan.</p>
+                    <p>Merancang slide presentasi yang persuasif dan estetis menggunakan prinsip visual storytelling,
+                        hierarki teks yang bersih, dan animasi fungsional tanpa berlebihan.</p>
                 </div>
             </div>
         </div>
@@ -158,25 +176,34 @@
                 <h2>3. Mengapa Harus Bergabung?</h2>
             </div>
             <div style="display: flex; flex-direction: column; gap: 1.2rem;">
-                <div style="display: flex; gap: 1rem; align-items: flex-start; background: var(--bg-card); padding: 1.4rem; border-radius: 12px; border: 1px solid var(--border-color);">
+                <div
+                    style="display: flex; gap: 1rem; align-items: flex-start; background: var(--bg-card); padding: 1.4rem; border-radius: 12px; border: 1px solid var(--border-color);">
                     <span style="font-size: 1.5rem;">⚡</span>
                     <div>
-                        <h4 style="margin-bottom: 0.3rem;">Hemat Waktu Mengerjakan Tugas Sekolah</h4>
-                        <p style="color: var(--text-muted); font-size: 0.95rem;">Dengan menguasai shortcut, template, dan otomatisasi tabel, pembuatan makalah atau laporan praktikum yang biasanya memakan waktu berjam-jam dapat diselesaikan dengan jauh lebih cepat dan rapi.</p>
+                        <h3 style="margin-bottom: 0.3rem;">Hemat Waktu Mengerjakan Tugas Sekolah</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Dengan menguasai shortcut, template,
+                            dan otomatisasi tabel, pembuatan makalah atau laporan praktikum yang biasanya memakan waktu
+                            berjam-jam dapat diselesaikan dengan jauh lebih cepat dan rapi.</p>
                     </div>
                 </div>
-                <div style="display: flex; gap: 1rem; align-items: flex-start; background: var(--bg-card); padding: 1.4rem; border-radius: 12px; border: 1px solid var(--border-color);">
+                <div
+                    style="display: flex; gap: 1rem; align-items: flex-start; background: var(--bg-card); padding: 1.4rem; border-radius: 12px; border: 1px solid var(--border-color);">
                     <span style="font-size: 1.5rem;">🎯</span>
                     <div>
-                        <h4 style="margin-bottom: 0.3rem;">Wawasan Standar Kompetensi Industri</h4>
-                        <p style="color: var(--text-muted); font-size: 0.95rem;">Keahlian yang diajarkan berorientasi pada standar kompetensi yang sering diujikan dalam ajang lomba Office Specialist pelajar serta persiapan menghadapi sertifikasi Microsoft Office pelajar di jenjang berikutnya.</p>
+                        <h3 style="margin-bottom: 0.3rem;">Wawasan Standar Kompetensi Industri</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Keahlian yang diajarkan berorientasi
+                            pada standar kompetensi yang sering diujikan dalam ajang lomba Office Specialist pelajar
+                            serta persiapan menghadapi sertifikasi Microsoft Office pelajar di jenjang berikutnya.</p>
                     </div>
                 </div>
-                <div style="display: flex; gap: 1rem; align-items: flex-start; background: var(--bg-card); padding: 1.4rem; border-radius: 12px; border: 1px solid var(--border-color);">
+                <div
+                    style="display: flex; gap: 1rem; align-items: flex-start; background: var(--bg-card); padding: 1.4rem; border-radius: 12px; border: 1px solid var(--border-color);">
                     <span style="font-size: 1.5rem;">💼</span>
                     <div>
-                        <h4 style="margin-bottom: 0.3rem;">Skill Utama yang Berlaku di Semua Bidang</h4>
-                        <p style="color: var(--text-muted); font-size: 0.95rem;">Baik Anda kelak melanjutkan ke fakultas teknik, kedokteran, ekonomi, hukum, maupun langsung memasuki dunia kerja, kemampuan mengolah data spreadsheet dan dokumen adalah syarat wajib.</p>
+                        <h3 style="margin-bottom: 0.3rem;">Skill Utama yang Berlaku di Semua Bidang</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Baik Anda kelak melanjutkan ke fakultas
+                            teknik, kedokteran, ekonomi, hukum, maupun langsung memasuki dunia kerja, kemampuan mengolah
+                            data spreadsheet dan dokumen adalah syarat wajib.</p>
                     </div>
                 </div>
             </div>
@@ -193,17 +220,20 @@
                 <div class="feature-box" style="border-top: 3px solid #00f0ff;">
                     <span class="feature-box-icon">📑</span>
                     <h3>Penyusunan Makalah & Karya Tulis Ilmiah</h3>
-                    <p>Format margin standar (4-4-3-3), penomoran bab otomatis (Heading 1, 2, 3), pembuatan daftar isi dan daftar tabel dalam satu kali klik tanpa mengetik titik-titik manual.</p>
+                    <p>Format margin standar (4-4-3-3), penomoran bab otomatis (Heading 1, 2, 3), pembuatan daftar isi
+                        dan daftar tabel dalam satu kali klik tanpa mengetik titik-titik manual.</p>
                 </div>
                 <div class="feature-box" style="border-top: 3px solid #00ff88;">
                     <span class="feature-box-icon">📈</span>
                     <h3>Buku Kas & Anggaran Kegiatan Kelas</h3>
-                    <p>Membuat template pembukuan bendahara kelas atau panitia pentas seni dengan rumus saldo dinamis, validasi input agar tidak salah angka, dan visualisasi grafik pengeluaran.</p>
+                    <p>Membuat template pembukuan bendahara kelas atau panitia pentas seni dengan rumus saldo dinamis,
+                        validasi input agar tidak salah angka, dan visualisasi grafik pengeluaran.</p>
                 </div>
                 <div class="feature-box" style="border-top: 3px solid #ff9500;">
                     <span class="feature-box-icon">🎓</span>
                     <h3>Pengolahan Nilai & Data Remedial</h3>
-                    <p>Simulasi penghitungan nilai akhir siswa dengan bobot persentase tugas, UTS, UAS, serta penggunaan conditional formatting untuk menandai nilai di bawah KKM secara otomatis.</p>
+                    <p>Simulasi penghitungan nilai akhir siswa dengan bobot persentase tugas, UTS, UAS, serta penggunaan
+                        conditional formatting untuk menandai nilai di bawah KKM secara otomatis.</p>
                 </div>
             </div>
         </div>
@@ -219,29 +249,33 @@
                 <div class="roadmap-step">
                     <div class="step-num">A</div>
                     <div class="step-body">
-                        <h4>Proyek 1: Template Laporan Praktikum Sains Terstandar</h4>
-                        <p>Membuat master template Word yang siap digunakan untuk tugas Fisika, Biologi, dan Kimia lengkap dengan tabel pengamatan rapi dan tata letak gambar ilmiah.</p>
+                        <h3>Proyek 1: Template Laporan Praktikum Sains Terstandar</h3>
+                        <p>Membuat master template Word yang siap digunakan untuk tugas Fisika, Biologi, dan Kimia
+                            lengkap dengan tabel pengamatan rapi dan tata letak gambar ilmiah.</p>
                     </div>
                 </div>
                 <div class="roadmap-step">
                     <div class="step-num">B</div>
                     <div class="step-body">
-                        <h4>Proyek 2: Mini Dashboard Spreadsheet Keuangan OSIS / Ekstrakurikuler</h4>
-                        <p>Membangun lembar kerja Excel interaktif dengan PivotTable untuk merangkum arus kas bulanan berdasarkan kategori pemasukan dan pengeluaran.</p>
+                        <h3>Proyek 2: Mini Dashboard Spreadsheet Keuangan OSIS / Ekstrakurikuler</h3>
+                        <p>Membangun lembar kerja Excel interaktif dengan PivotTable untuk merangkum arus kas bulanan
+                            berdasarkan kategori pemasukan dan pengeluaran.</p>
                     </div>
                 </div>
                 <div class="roadmap-step">
                     <div class="step-num">C</div>
                     <div class="step-body">
-                        <h4>Proyek 3: Pembuatan Sertifikat Massal Otomatis (Mail Merge)</h4>
-                        <p>Mengintegrasikan data nama penerima dari tabel Excel langsung ke desain sertifikat Word sehingga puluhan sertifikat terbuat dalam hitungan detik.</p>
+                        <h3>Proyek 3: Pembuatan Sertifikat Massal Otomatis (Mail Merge)</h3>
+                        <p>Mengintegrasikan data nama penerima dari tabel Excel langsung ke desain sertifikat Word
+                            sehingga puluhan sertifikat terbuat dalam hitungan detik.</p>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- Internal Links ke Divisi Lain & Blog -->
-        <div style="background: var(--bg-card); padding: 2rem; border-radius: 16px; border: 1px solid var(--border-color); margin-bottom: 4rem;">
+        <div
+            style="background: var(--bg-card); padding: 2rem; border-radius: 16px; border: 1px solid var(--border-color); margin-bottom: 4rem;">
             <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Jelajahi Divisi Lain & Edukasi:</h3>
             <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
                 <a href="programming.html" class="btn-div-detail">💻 Divisi Programming &rarr;</a>
@@ -253,8 +287,9 @@
         <!-- CTA Menuju Pendaftaran -->
         <div class="subpage-cta">
             <h2>Siap Menjadi Ahli Produktivitas Digital?</h2>
-            <p>Tingkatkan skill dokumen dan olah data Anda bersama teman-teman di Lab Komputer SMAN 1 Rengasdengklok.</p>
-            <a href="index.html#pendaftaran" class="btn btn-primary" style="background: linear-gradient(135deg, #a855f7, #ec4899); border: none; font-weight: 700;">Daftar Divisi Office Sekarang 🚀</a>
+            <p>Tingkatkan skill dokumen dan olah data Anda bersama teman-teman di Lab Komputer SMAN 1 Rengasdengklok.
+            </p>
+            <a href="index.html#pendaftaran" class="btn btn-primary">Daftar Divisi Office Sekarang 🚀</a>
         </div>
     </main>
 
@@ -262,60 +297,64 @@
     <footer id="kontak">
         <div class="footer-grid">
             <div class="footer-brand">
-                <h3><img src="assets/itc_official_logo.svg" alt="Logo ITC Footer" width="40" height="40" style="vertical-align:middle; border-radius:8px;"> IT CLUB</h3>
-                <p>Information Technology Club (ITC) SMA Negeri 1 Rengasdengklok. Komunitas edukasi dan produktivitas digital pelajar.</p>
+                <div class="nav-logo" style="margin-bottom: 0.25rem;">
+                    <div class="logo-img-wrapper">
+                        <img src="assets/itc_official_logo.svg" alt="Logo ITC Footer" width="38" height="38" loading="lazy">
+                    </div>
+                    <div class="nav-brand-text">
+                        <span class="nav-brand-title">IT CLUB</span>
+                        <span class="nav-brand-sub">SMAN 1 RENGASDENGKLOK</span>
+                    </div>
+                </div>
+                <p>Information Technology Club SMA Negeri 1 Rengasdengklok — Komunitas edukasi dan produktivitas digital pelajar.</p>
+                <div class="social-links" aria-label="Tautan Media Sosial">
+                    <a href="https://instagram.com/itc_smansar" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram ITC SMANSAR">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+                    </a>
+                    <a href="mailto:itclub.smansar@gmail.com" class="social-icon" aria-label="Email Resmi ITC">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+                    </a>
+                    <a href="https://youtube.com/@itechsmansar6502?si=1pJulY923-2aVGU4" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube IT Club SMAN 1 Rengasdengklok">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                    </a>
+                </div>
             </div>
 
             <div class="footer-links">
-                <h4>Navigasi</h4>
+                <h3>Navigasi</h3>
                 <ul>
                     <li><a href="index.html#beranda">Beranda</a></li>
-                    <li><a href="index.html#tentang">Tentang Kami</a></li>
+                    <li><a href="index.html#tentang">Tentang ITC</a></li>
+                    <li><a href="index.html#pengurus">Kepengurusan</a></li>
+                    <li><a href="index.html#pendaftaran">Pendaftaran</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Divisi &amp; Artikel</h3>
+                <ul>
                     <li><a href="programming.html">Divisi Programming</a></li>
-                    <li><a href="office.html">Divisi Office</a></li>
-                    <li><a href="design.html">Divisi Desain</a></li>
+                    <li><a href="office.html">Office Professional</a></li>
+                    <li><a href="design.html">Desain Grafis &amp; UI/UX</a></li>
                     <li><a href="blog.html">Blog Edukasi</a></li>
                 </ul>
             </div>
 
             <div class="footer-links">
-                <h4>Kontak Resmi</h4>
-                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 0.5rem;">📍 Jl. Raya Kutagandok, Kutawaluya, Karawang 41358</p>
-                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 0.5rem;">✉️ itclub.sman1rdk@gmail.com</p>
-                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem;">🌐 <a href="http://sman1rengasdengklok.sch.id" target="_blank" rel="noopener noreferrer" style="color: var(--cyan-accent);">sman1rengasdengklok.sch.id</a></p>
+                <h3>Kontak Resmi</h3>
+                <div class="footer-contact-item"><span>SMA Negeri 1 Rengasdengklok, Karawang</span></div>
+                <div class="footer-contact-item"><a href="mailto:itclub.smansar@gmail.com">itclub.smansar@gmail.com</a></div>
+                <div class="footer-contact-item"><a href="http://sman1rengasdengklok.sch.id" target="_blank" rel="noopener noreferrer">sman1rengasdengklok.sch.id</a></div>
             </div>
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; 2026 Information Technology Club - SMAN 1 Rengasdengklok. All rights reserved. &bull; <a href="index.html#admin" style="color: rgba(255,255,255,0.4); text-decoration: none; font-size: 0.8rem;">Portal Pengurus 🔒</a></p>
+            <p>&copy; 2026 Information Technology Club (ITC) SMAN 1 Rengasdengklok. All rights reserved.</p>
+            <a href="admin.html" class="footer-admin-link">Portal Admin Pengurus</a>
         </div>
     </footer>
 
-    <!-- Script Navigasi & Theme Toggle -->
-    <script>
-        const themeToggleBtn = document.getElementById('themeToggle');
-        const themeIcon = document.getElementById('themeIcon');
-        const currentTheme = localStorage.getItem('theme') || 
-            (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-        document.documentElement.setAttribute('data-theme', currentTheme);
-        themeIcon.innerText = currentTheme === 'dark' ? '☀️' : '🌙';
-
-        themeToggleBtn.addEventListener('click', () => {
-            let theme = document.documentElement.getAttribute('data-theme');
-            let nextTheme = theme === 'dark' ? 'light' : 'dark';
-            document.documentElement.setAttribute('data-theme', nextTheme);
-            localStorage.setItem('theme', nextTheme);
-            themeIcon.innerText = nextTheme === 'dark' ? '☀️' : '🌙';
-        });
-
-        const menuToggle = document.getElementById('menuToggle');
-        const navLinks = document.getElementById('navLinks');
-        if (menuToggle) {
-            menuToggle.addEventListener('click', () => {
-                menuToggle.classList.toggle('active');
-                navLinks.classList.toggle('active');
-            });
-        }
-    </script>
+    <script type="module" src="js/site-common.js"></script>
 </body>
+
 </html>

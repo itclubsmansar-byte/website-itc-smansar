@@ -33,11 +33,14 @@ rootFiles.forEach(file => {
   }
 });
 
-// 4. Salin direktori assets/ ke dist/assets/
-const assetsSrc = path.join(rootDir, 'assets');
-const assetsDest = path.join(distDir, 'assets');
-if (fs.existsSync(assetsSrc)) {
-  fs.cpSync(assetsSrc, assetsDest, { recursive: true });
-}
+// 4. Salin direktori assets/, css/, dan js/ ke dist/
+const dirsToCopy = ['assets', 'css', 'js'];
+dirsToCopy.forEach(dir => {
+  const src = path.join(rootDir, dir);
+  const dest = path.join(distDir, dir);
+  if (fs.existsSync(src)) {
+    fs.cpSync(src, dest, { recursive: true });
+  }
+});
 
 console.log('[Build] ✅ Berhasil mengompilasi distribusi ke folder dist/ secara lintas platform.');

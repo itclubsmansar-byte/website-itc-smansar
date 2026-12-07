@@ -1,0 +1,118 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ==============================================================
+    // HELPER FUNCTIONS (OTORISASI & VALIDASI DATA KETAT)
+    // ==============================================================
+
+    // Cek Admin Terverifikasi via Firebase Custom Claims (ditetapkan oleh Admin SDK/Server)
+    function isAdmin() {
+      return request.auth != null
+             && request.auth.token.admin == true
+             && request.auth.token.email_verified == true;
+    }
+
+    function isNonEmptyString(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    function isValidEmail(val) {
+      return isNonEmptyString(val, 5, 100) &&
+             val.matches('^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$');
+    }
+
+    function isValidWA(val) {
+      return isNonEmptyString(val, 10, 16) &&
+             val.matches('^(\\+62|62|0)8[1-9][0-9]{7,11}$');
+    }
+
+    function isValidKelas(val) {
+      return val in ['Kelas X', 'Kelas XI', 'Kelas XII'];
+    }
+
+    function isValidDivisi(val) {
+      return val in ['Programming', 'Office', 'Office Professional', 'Desain Grafis', 'Desain Grafis & UI/UX'];
+    }
+
+    // ==============================================================
+    // 1. KOLEKSI CMS PUBLIK (READ: PUBLIK, WRITE: HANYA ADMIN CLAIM)
+    // ==============================================================
+    match /website_settings/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /school_profile/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /organization_structure/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /organization_periods/{periodId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /web_content/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /informasi_publik/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // ==============================================================
+    // 2. LOG AUDIT ADMIN (HANYA ADMIN TERVERIFIKASI)
+    // ==============================================================
+    match /audit_logs/{logId} {
+      allow read, create: if isAdmin();
+      allow update, delete: if false;
+    }
+
+    // ==============================================================
+    // 3. PENDAFTARAN ANGGOTA BARU (CREATE PUBLIK TERVALIDASI, READ/MANAGE ADMIN)
+    // ==============================================================
+    match /pendaftaran/{docId} {
+      allow read, update, delete: if isAdmin();
+
+      allow create: if
+        request.resource.data.keys().size() >= 7 &&
+        request.resource.data.keys().size() <= 11 &&
+        isNonEmptyString(request.resource.data.Nama, 3, 100) &&
+        isNonEmptyString(request.resource.data.NIS, 3, 20) &&
+        isValidKelas(request.resource.data.Kelas) &&
+        isValidEmail(request.resource.data.Email) &&
+        isValidWA(request.resource.data.WA) &&
+        isValidDivisi(request.resource.data.Divisi) &&
+        isNonEmptyString(request.resource.data.Alasan, 10, 1000) &&
+        (!('SubmittedAt' in request.resource.data) || isNonEmptyString(request.resource.data.SubmittedAt, 1, 60));
+    }
+
+    // ==============================================================
+    // 4. KONTAK & PESAN
+    // ==============================================================
+    match /kontak/{docId} {
+      allow read, update, delete: if isAdmin();
+      allow create: if
+        request.resource.data.keys().size() >= 3 &&
+        request.resource.data.keys().size() <= 6 &&
+        isNonEmptyString(request.resource.data.Nama, 3, 100) &&
+        isValidEmail(request.resource.data.Email) &&
+        isNonEmptyString(request.resource.data.Pesan, 5, 1000);
+    }
+
+    // ==============================================================
+    // 5. DEFAULT DENY-ALL
+    // ==============================================================
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# Dependensi & Hasil Build
+node_modules/
+dist/
+.firebase/
+
+# Kredensial Rahasia (DILARANG KERAS DI-COMMIT)
+serviceAccountKey*.json
+*-firebase-adminsdk-*.json
+.env
+.env.*
+*.pem
+*.key
+
+# Arsip Lokal & Log OS
+*.zip
+.DS_Store
+Thumbs.db

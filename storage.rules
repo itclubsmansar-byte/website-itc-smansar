@@ -1,0 +1,64 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    // Cek Admin Terverifikasi via Firebase Custom Claims
+    function isAdmin() {
+      return request.auth != null
+             && request.auth.token.admin == true
+             && request.auth.token.email_verified == true;
+    }
+
+    // Validasi Gambar Publik (PNG, JPEG, WebP, SVG) & batas ukuran maksimal (default 3 MB)
+    function isValidImageUpload(maxBytes) {
+      return request.resource != null
+             && request.resource.size > 0
+             && request.resource.size <= maxBytes
+             && request.resource.contentType.matches('image/(png|jpeg|jpg|webp|svg\\+xml)');
+    }
+
+    // 1. Logo & Identitas Resmi (maks 2 MB)
+    match /identity/itc-logo/{fileName} {
+      allow read: if true;
+      allow create, update: if isAdmin() && isValidImageUpload(2 * 1024 * 1024);
+      allow delete: if isAdmin();
+    }
+
+    match /identity/school-logo/{fileName} {
+      allow read: if true;
+      allow create, update: if isAdmin() && isValidImageUpload(2 * 1024 * 1024);
+      allow delete: if isAdmin();
+    }
+
+    // 2. Foto Profil Kepala Sekolah, Pembina, & Pengurus (maks 3 MB)
+    match /profiles/principal/{fileName} {
+      allow read: if true;
+      allow create, update: if isAdmin() && isValidImageUpload(3 * 1024 * 1024);
+      allow delete: if isAdmin();
+    }
+
+    match /profiles/advisor/{fileName} {
+      allow read: if true;
+      allow create, update: if isAdmin() && isValidImageUpload(3 * 1024 * 1024);
+      allow delete: if isAdmin();
+    }
+
+    match /profiles/members/{fileName} {
+      allow read: if true;
+      allow create, update: if isAdmin() && isValidImageUpload(3 * 1024 * 1024);
+      allow delete: if isAdmin();
+    }
+
+    // 3. Dokumentasi Galeri Publik (maks 4 MB)
+    match /gallery/{fileName} {
+      allow read: if true;
+      allow create, update: if isAdmin() && isValidImageUpload(4 * 1024 * 1024);
+      allow delete: if isAdmin();
+    }
+
+    // Default: Tolak semua akses ke folder lain
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

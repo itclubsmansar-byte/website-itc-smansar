@@ -1,15 +1,18 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#2d006b">
+    <meta name="theme-color" content="#2B0767">
 
     <!-- SEO Title & Metadata -->
     <title>Divisi Programming - ITC SMAN 1 Rengasdengklok | Belajar Coding Pelajar</title>
-    <meta name="description" content="Divisi Programming ITC SMAN 1 Rengasdengklok. Wadah belajar coding untuk pelajar, belajar web dasar untuk siswa SMA, HTML CSS pemula, dan logika algoritma.">
-    <meta name="keywords" content="belajar coding untuk pelajar, belajar web dasar untuk siswa sma, belajar html css pemula, olimpiade informatika sma, programming sman 1 rengasdengklok, it club karawang">
+    <meta name="description"
+        content="Divisi Programming ITC SMAN 1 Rengasdengklok. Wadah belajar coding untuk pelajar, belajar web dasar untuk siswa SMA, HTML CSS pemula, dan logika algoritma.">
+    <meta name="keywords"
+        content="belajar coding untuk pelajar, belajar web dasar untuk siswa sma, belajar html css pemula, olimpiade informatika sma, programming sman 1 rengasdengklok, it club karawang">
     <meta name="author" content="Divisi Programming ITC SMAN 1 Rengasdengklok">
     <meta name="robots" content="index, follow">
 
@@ -24,11 +27,13 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://itc-sman1-rengasdengklok.web.app/programming.html">
     <meta property="og:title" content="Divisi Programming - ITC SMAN 1 Rengasdengklok | Belajar Coding">
-    <meta property="og:description" content="Pelajari logika komputasi, pembuatan website interaktif, dan pemrograman dasar bersama komunitas IT SMAN 1 Rengasdengklok.">
+    <meta property="og:description"
+        content="Pelajari logika komputasi, pembuatan website interaktif, dan pemrograman dasar bersama komunitas IT SMAN 1 Rengasdengklok.">
     <meta property="og:image" content="https://itc-sman1-rengasdengklok.web.app/LOGO%20ITC.jpeg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Divisi Programming - ITC SMAN 1 Rengasdengklok">
-    <meta name="twitter:description" content="Belajar coding untuk pelajar, web dasar HTML CSS, dan logika pemrograman praktis.">
+    <meta name="twitter:description"
+        content="Belajar coding untuk pelajar, web dasar HTML CSS, dan logika pemrograman praktis.">
     <meta name="twitter:image" content="https://itc-sman1-rengasdengklok.web.app/LOGO%20ITC.jpeg">
 
     <!-- Structured Data (JSON-LD) -->
@@ -46,83 +51,94 @@
     }
     </script>
 
-    <!-- Google Fonts & Icons -->
+    <!-- Google Fonts: Plus Jakarta Sans & Space Grotesk -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"></noscript>
-    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
 
     <!-- Shared Design System CSS -->
     <link rel="stylesheet" href="styles.css">
+    <script>(function () { var s = localStorage.getItem('theme') || 'dark'; document.documentElement.setAttribute('data-theme', s); })();</script>
 </head>
+
 <body>
 
     <!-- Header & Navigasi -->
     <header id="header">
-        <div class="nav-container">
+        <nav class="nav-container" aria-label="Navigasi Utama">
             <a href="index.html" class="nav-logo" aria-label="Beranda ITC">
                 <div class="logo-img-wrapper">
-                    <img src="assets/itc_official_logo.svg" alt="Logo Resmi IT Club" width="44" height="44">
+                    <img src="assets/itc_official_logo.svg" alt="Logo Resmi IT Club" width="38" height="38">
                 </div>
-                <span>ITC <span style="color: var(--primary-accent)">SMAN 1 Rengasdengklok</span></span>
+                <div class="nav-brand-text">
+                    <span class="nav-brand-title">IT CLUB</span>
+                    <span class="nav-brand-sub">SMAN 1 RENGASDENGKLOK</span>
+                </div>
             </a>
-            
-            <ul class="nav-links" id="navLinks">
-                <li><a href="index.html#beranda">Beranda</a></li>
-                <li><a href="index.html#tentang">Tentang Kami</a></li>
-                <li><a href="index.html#pengurus">Kepengurusan</a></li>
-                <li><a href="index.html#program" class="active">Divisi</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="index.html#faq">FAQ</a></li>
-                <li><a href="index.html#pendaftaran" class="btn btn-primary" style="background: linear-gradient(135deg, #a855f7, #ec4899); border:none; color: #fff; padding: 0.6rem 1.4rem; border-radius: 50px; font-weight: 600;">Daftar Online 🚀</a></li>
-                <li>
-                    <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Mode Gelap/Terang">
-                        <span id="themeIcon">🌙</span>
-                    </button>
-                </li>
-            </ul>
 
-            <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu Navigasi">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html#beranda">Beranda</a>
+                <a href="index.html#tentang">Tentang</a>
+                <a href="index.html#program" class="active">Divisi</a>
+                <a href="index.html#pengurus">Kepengurusan</a>
+                <a href="index.html#kegiatan">Kegiatan</a>
+                <a href="blog.html">Artikel</a>
+                <a href="index.html#pendaftaran" class="nav-cta-btn">Gabung Sekarang &rarr;</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="themeToggle" type="button" aria-label="Toggle Mode Gelap/Terang">
+                    <span id="themeIcon" aria-hidden="true">☀️</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka Menu Navigasi" aria-expanded="false" aria-controls="navLinks">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
     </header>
 
     <!-- Subpage Hero -->
     <section class="subpage-hero">
-        <div class="breadcrumb">
-            <a href="index.html">Beranda</a>
-            <span>&rsaquo;</span>
-            <a href="index.html#program">Divisi</a>
-            <span>&rsaquo;</span>
-            <span>Programming</span>
-        </div>
-        <h1><span class="gradient-text">Divisi Programming</span></h1>
-        <p class="lead">
-            Eksplorasi dunia software engineering, pembuatan website, dan pemecahan masalah komputasi. Wadah terstruktur bagi siswa SMA untuk mengasah keterampilan coding dari nol.
-        </p>
-        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-            <a href="index.html#pendaftaran" class="btn btn-primary">Daftar Divisi Programming 🚀</a>
-            <a href="panduan-belajar-web-dasar.html" class="btn btn-secondary">Baca Panduan Web Dasar &rarr;</a>
+        <div class="subpage-hero-inner">
+            <div class="breadcrumb">
+                <a href="index.html">Beranda</a>
+                <span>&rsaquo;</span>
+                <a href="index.html#program">Divisi</a>
+                <span>&rsaquo;</span>
+                <span>Programming</span>
+            </div>
+            <h1>Divisi Programming</h1>
+            <p class="lead">
+                Eksplorasi dunia software engineering, pembuatan website, dan pemecahan masalah komputasi. Wadah terstruktur
+                bagi siswa SMA untuk mengasah keterampilan coding dari nol.
+            </p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="index.html#pendaftaran" class="btn btn-primary">Daftar Divisi Programming &rarr;</a>
+                <a href="panduan-belajar-web-dasar.html" class="btn btn-hero-secondary">Baca Panduan Web Dasar &rarr;</a>
+            </div>
         </div>
     </section>
 
     <!-- Konten Utama Divisi -->
     <main class="section-container" style="padding-top: 3.5rem; padding-bottom: 4rem;">
-        
+
         <!-- 1. Pengantar Divisi -->
         <div style="max-width: 850px; margin: 0 auto 3.5rem;">
             <div class="section-header" style="text-align: left; margin-bottom: 1.5rem;">
                 <h2>1. Mengenal Divisi Programming</h2>
             </div>
             <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-main); margin-bottom: 1rem;">
-                Divisi Programming merupakan divisi di Information Technology Club (ITC) SMAN 1 Rengasdengklok yang fokus membimbing siswa memahami cara kerja instruksi komputer. Di era transformasi digital saat ini, kemampuan coding bukan lagi sekadar hobi khusus, melainkan literasi penting yang melatih cara berpikir analitis, logis, dan sistematis.
+                Divisi Programming merupakan divisi di Information Technology Club (ITC) SMAN 1 Rengasdengklok yang
+                fokus membimbing siswa memahami cara kerja instruksi komputer. Di era transformasi digital saat ini,
+                kemampuan coding bukan lagi sekadar hobi khusus, melainkan literasi penting yang melatih cara berpikir
+                analitis, logis, dan sistematis.
             </p>
             <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-muted);">
-                Kami menyadari bahwa sebagian besar siswa memulai tanpa pengalaman teknis sebelumnya. Karena itu, kurikulum divisi ini dirancang ramah pemula, dimulai dari konsep logika dasar, sintaks penulisan kode terstruktur, hingga pengembangan website mandiri.
+                Kami menyadari bahwa sebagian besar siswa memulai tanpa pengalaman teknis sebelumnya. Karena itu,
+                kurikulum divisi ini dirancang ramah pemula, dimulai dari konsep logika dasar, sintaks penulisan kode
+                terstruktur, hingga pengembangan website mandiri.
             </p>
         </div>
 
@@ -137,17 +153,21 @@
                 <div class="feature-box">
                     <span class="feature-box-icon">🌐</span>
                     <h3>Web Development Dasar</h3>
-                    <p>Mempelajari fondasi website menggunakan HTML5 untuk membuat struktur halaman, CSS3 untuk tata letak modern dan estetika visual, serta dasar JavaScript untuk interaktivitas.</p>
+                    <p>Mempelajari fondasi website menggunakan HTML5 untuk membuat struktur halaman, CSS3 untuk tata
+                        letak modern dan estetika visual, serta dasar JavaScript untuk interaktivitas.</p>
                 </div>
                 <div class="feature-box">
                     <span class="feature-box-icon">🧩</span>
                     <h3>Logika & Algoritma Komputasi</h3>
-                    <p>Melatih daya nalar matematis, struktur kondisi (if-else), perulangan (loops), fungsi, dan struktur data sederhana. Fondasi penting bagi yang tertarik mendalami olimpiade informatika SMA atau ilmu komputer.</p>
+                    <p>Melatih daya nalar matematis, struktur kondisi (if-else), perulangan (loops), fungsi, dan
+                        struktur data sederhana. Fondasi penting bagi yang tertarik mendalami olimpiade informatika SMA
+                        atau ilmu komputer.</p>
                 </div>
                 <div class="feature-box">
                     <span class="feature-box-icon">🗂️</span>
                     <h3>Version Control (Git Dasar)</h3>
-                    <p>Mengenal alur kerja kolaborasi modern dengan Git dan GitHub untuk menyimpan kode, melacak riwayat perubahan, dan membangun portofolio proyek sejak bangku sekolah.</p>
+                    <p>Mengenal alur kerja kolaborasi modern dengan Git dan GitHub untuk menyimpan kode, melacak riwayat
+                        perubahan, dan membangun portofolio proyek sejak bangku sekolah.</p>
                 </div>
             </div>
         </div>
@@ -158,25 +178,35 @@
                 <h2>3. Mengapa Memilih Divisi Programming?</h2>
             </div>
             <div style="display: flex; flex-direction: column; gap: 1.2rem;">
-                <div style="display: flex; gap: 1rem; align-items: flex-start; background: var(--bg-card); padding: 1.4rem; border-radius: 12px; border: 1px solid var(--border-color);">
+                <div
+                    style="display: flex; gap: 1rem; align-items: flex-start; background: var(--bg-card); padding: 1.4rem; border-radius: 12px; border: 1px solid var(--border-color);">
                     <span style="font-size: 1.5rem;">💡</span>
                     <div>
-                        <h4 style="margin-bottom: 0.3rem;">Membangun Keterampilan Abad 21</h4>
-                        <p style="color: var(--text-muted); font-size: 0.95rem;">Coding melatih keterampilan <em>computational thinking</em>, ketelitian, dan kemampuan memecahkan masalah kompleks yang bermanfaat untuk seluruh mata pelajaran sekolah.</p>
+                        <h3 style="margin-bottom: 0.3rem;">Membangun Keterampilan Abad 21</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Coding melatih keterampilan
+                            <em>computational thinking</em>, ketelitian, dan kemampuan memecahkan masalah kompleks yang
+                            bermanfaat untuk seluruh mata pelajaran sekolah.
+                        </p>
                     </div>
                 </div>
-                <div style="display: flex; gap: 1rem; align-items: flex-start; background: var(--bg-card); padding: 1.4rem; border-radius: 12px; border: 1px solid var(--border-color);">
+                <div
+                    style="display: flex; gap: 1rem; align-items: flex-start; background: var(--bg-card); padding: 1.4rem; border-radius: 12px; border: 1px solid var(--border-color);">
                     <span style="font-size: 1.5rem;">📁</span>
                     <div>
-                        <h4 style="margin-bottom: 0.3rem;">Membangun Portofolio Digital Nyata</h4>
-                        <p style="color: var(--text-muted); font-size: 0.95rem;">Setiap anggota tidak hanya mendengarkan teori, melainkan menyelesaikan karya nyata seperti website pribadi yang dapat ditunjukkan saat seleksi masuk perguruan tinggi atau beasiswa.</p>
+                        <h3 style="margin-bottom: 0.3rem;">Membangun Portofolio Digital Nyata</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Setiap anggota tidak hanya mendengarkan
+                            teori, melainkan menyelesaikan karya nyata seperti website pribadi yang dapat ditunjukkan
+                            saat seleksi masuk perguruan tinggi atau beasiswa.</p>
                     </div>
                 </div>
-                <div style="display: flex; gap: 1rem; align-items: flex-start; background: var(--bg-card); padding: 1.4rem; border-radius: 12px; border: 1px solid var(--border-color);">
+                <div
+                    style="display: flex; gap: 1rem; align-items: flex-start; background: var(--bg-card); padding: 1.4rem; border-radius: 12px; border: 1px solid var(--border-color);">
                     <span style="font-size: 1.5rem;">🤝</span>
                     <div>
-                        <h4 style="margin-bottom: 0.3rem;">Lingkungan Belajar yang Kolaboratif</h4>
-                        <p style="color: var(--text-muted); font-size: 0.95rem;">Belajar bersama teman sebaya di Lab Komputer SMAN 1 Rengasdengklok dengan bimbingan kakak kelas dan pembina yang siap membantu saat mengalami kendala teknis.</p>
+                        <h3 style="margin-bottom: 0.3rem;">Lingkungan Belajar yang Kolaboratif</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Belajar bersama teman sebaya di Lab
+                            Komputer SMAN 1 Rengasdengklok dengan bimbingan kakak kelas dan pembina yang siap membantu
+                            saat mengalami kendala teknis.</p>
                     </div>
                 </div>
             </div>
@@ -193,17 +223,20 @@
                 <div class="feature-box" style="border-top: 3px solid var(--cyan-accent);">
                     <span class="feature-box-icon">📄</span>
                     <h3>Halaman Profil Pribadi (Biodata)</h3>
-                    <p>Membangun landing page kartu identitas online dengan foto, daftar hobi, riwayat organisasi, dan tautan sosial media menggunakan HTML semantik dan CSS kustom.</p>
+                    <p>Membangun landing page kartu identitas online dengan foto, daftar hobi, riwayat organisasi, dan
+                        tautan sosial media menggunakan HTML semantik dan CSS kustom.</p>
                 </div>
                 <div class="feature-box" style="border-top: 3px solid var(--primary-accent);">
                     <span class="feature-box-icon">🧮</span>
                     <h3>Kalkulator Sederhana</h3>
-                    <p>Aplikasi kalkulator mini interaktif di web browser untuk melakukan operasi tambah, kurang, kali, dan bagi menggunakan logika JavaScript dasar.</p>
+                    <p>Aplikasi kalkulator mini interaktif di web browser untuk melakukan operasi tambah, kurang, kali,
+                        dan bagi menggunakan logika JavaScript dasar.</p>
                 </div>
                 <div class="feature-box" style="border-top: 3px solid #ec4899;">
                     <span class="feature-box-icon">📋</span>
                     <h3>Website Informasi Jadwal Kelas</h3>
-                    <p>Situs web mini responsif untuk menampilkan jadwal pelajaran kelas, daftar piket mingguan, dan pengumuman tugas sekolah yang dapat dibuka di smartphone.</p>
+                    <p>Situs web mini responsif untuk menampilkan jadwal pelajaran kelas, daftar piket mingguan, dan
+                        pengumuman tugas sekolah yang dapat dibuka di smartphone.</p>
                 </div>
             </div>
         </div>
@@ -219,36 +252,41 @@
                 <div class="roadmap-step">
                     <div class="step-num">1</div>
                     <div class="step-body">
-                        <h4>Tahap 1: Pengenalan Sintaks & Web Dasar</h4>
-                        <p>Memahami struktur dasar file HTML, heading, paragraf, gambar, link, tabel, dan formulir. Memasang code editor (VS Code) dan extension yang mendukung produktivitas.</p>
+                        <h3>Tahap 1: Pengenalan Sintaks & Web Dasar</h3>
+                        <p>Memahami struktur dasar file HTML, heading, paragraf, gambar, link, tabel, dan formulir.
+                            Memasang code editor (VS Code) dan extension yang mendukung produktivitas.</p>
                     </div>
                 </div>
                 <div class="roadmap-step">
                     <div class="step-num">2</div>
                     <div class="step-body">
-                        <h4>Tahap 2: Styling & Layout Modern (CSS3)</h4>
-                        <p>Mengatur warna, tipografi, margin, padding, serta menguasai teknik layout responsif modern dengan CSS Flexbox agar tampilan web rapi di layar komputer maupun HP.</p>
+                        <h3>Tahap 2: Styling & Layout Modern (CSS3)</h3>
+                        <p>Mengatur warna, tipografi, margin, padding, serta menguasai teknik layout responsif modern
+                            dengan CSS Flexbox agar tampilan web rapi di layar komputer maupun HP.</p>
                     </div>
                 </div>
                 <div class="roadmap-step">
                     <div class="step-num">3</div>
                     <div class="step-body">
-                        <h4>Tahap 3: Interaktivitas dengan JavaScript</h4>
-                        <p>Mengenal variabel, tipe data, manipulasi Document Object Model (DOM), event handling (seperti tombol klik), serta logika interaktif di browser.</p>
+                        <h3>Tahap 3: Interaktivitas dengan JavaScript</h3>
+                        <p>Mengenal variabel, tipe data, manipulasi Document Object Model (DOM), event handling (seperti
+                            tombol klik), serta logika interaktif di browser.</p>
                     </div>
                 </div>
                 <div class="roadmap-step">
                     <div class="step-num">4</div>
                     <div class="step-body">
-                        <h4>Tahap 4: Proyek Mandiri & Publikasi Online</h4>
-                        <p>Mengintegrasikan HTML, CSS, dan JS menjadi sebuah proyek website fungsional, serta mempublikasikannya secara gratis di internet menggunakan platform seperti GitHub Pages.</p>
+                        <h3>Tahap 4: Proyek Mandiri & Publikasi Online</h3>
+                        <p>Mengintegrasikan HTML, CSS, dan JS menjadi sebuah proyek website fungsional, serta
+                            mempublikasikannya secara gratis di internet menggunakan platform seperti GitHub Pages.</p>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- Internal Links ke Divisi Lain & Blog -->
-        <div style="background: var(--bg-card); padding: 2rem; border-radius: 16px; border: 1px solid var(--border-color); margin-bottom: 4rem;">
+        <div
+            style="background: var(--bg-card); padding: 2rem; border-radius: 16px; border: 1px solid var(--border-color); margin-bottom: 4rem;">
             <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Jelajahi Divisi Lain & Edukasi:</h3>
             <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
                 <a href="office.html" class="btn-div-detail">📊 Divisi Office Professional &rarr;</a>
@@ -260,8 +298,9 @@
         <!-- CTA Menuju Pendaftaran -->
         <div class="subpage-cta">
             <h2>Tertarik Belajar Coding Bersama Kami?</h2>
-            <p>Pendaftaran terbuka untuk seluruh siswa SMA Negeri 1 Rengasdengklok yang memiliki antusiasme dan komitmen belajar.</p>
-            <a href="index.html#pendaftaran" class="btn btn-primary" style="background: linear-gradient(135deg, #a855f7, #ec4899); border: none; font-weight: 700;">Daftar Divisi Programming Sekarang 🚀</a>
+            <p>Pendaftaran terbuka untuk seluruh siswa SMA Negeri 1 Rengasdengklok yang memiliki antusiasme dan komitmen
+                belajar.</p>
+            <a href="index.html#pendaftaran" class="btn btn-primary">Daftar Divisi Programming Sekarang 🚀</a>
         </div>
     </main>
 
@@ -269,60 +308,64 @@
     <footer id="kontak">
         <div class="footer-grid">
             <div class="footer-brand">
-                <h3><img src="assets/itc_official_logo.svg" alt="Logo ITC Footer" width="40" height="40" style="vertical-align:middle; border-radius:8px;"> IT CLUB</h3>
-                <p>Information Technology Club (ITC) SMA Negeri 1 Rengasdengklok. Wadah eksplorasi teknologi dan inovasi generasi digital.</p>
+                <div class="nav-logo" style="margin-bottom: 0.25rem;">
+                    <div class="logo-img-wrapper">
+                        <img src="assets/itc_official_logo.svg" alt="Logo ITC Footer" width="38" height="38" loading="lazy">
+                    </div>
+                    <div class="nav-brand-text">
+                        <span class="nav-brand-title">IT CLUB</span>
+                        <span class="nav-brand-sub">SMAN 1 RENGASDENGKLOK</span>
+                    </div>
+                </div>
+                <p>Information Technology Club SMA Negeri 1 Rengasdengklok — Explore &bull; Learn &bull; Innovate.</p>
+                <div class="social-links" aria-label="Tautan Media Sosial">
+                    <a href="https://instagram.com/itc_smansar" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram ITC SMANSAR">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+                    </a>
+                    <a href="mailto:itclub.smansar@gmail.com" class="social-icon" aria-label="Email Resmi ITC">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+                    </a>
+                    <a href="https://youtube.com/@itechsmansar6502?si=1pJulY923-2aVGU4" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube IT Club SMAN 1 Rengasdengklok">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                    </a>
+                </div>
             </div>
 
             <div class="footer-links">
-                <h4>Navigasi</h4>
+                <h3>Navigasi</h3>
                 <ul>
                     <li><a href="index.html#beranda">Beranda</a></li>
-                    <li><a href="index.html#tentang">Tentang Kami</a></li>
+                    <li><a href="index.html#tentang">Tentang ITC</a></li>
+                    <li><a href="index.html#pengurus">Kepengurusan</a></li>
+                    <li><a href="index.html#pendaftaran">Pendaftaran</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Divisi &amp; Artikel</h3>
+                <ul>
                     <li><a href="programming.html">Divisi Programming</a></li>
-                    <li><a href="office.html">Divisi Office</a></li>
-                    <li><a href="design.html">Divisi Desain</a></li>
+                    <li><a href="office.html">Office Professional</a></li>
+                    <li><a href="design.html">Desain Grafis &amp; UI/UX</a></li>
                     <li><a href="blog.html">Blog Edukasi</a></li>
                 </ul>
             </div>
 
             <div class="footer-links">
-                <h4>Kontak Resmi</h4>
-                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 0.5rem;">📍 Jl. Raya Kutagandok, Kutawaluya, Karawang 41358</p>
-                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 0.5rem;">✉️ itclub.sman1rdk@gmail.com</p>
-                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem;">🌐 <a href="http://sman1rengasdengklok.sch.id" target="_blank" rel="noopener noreferrer" style="color: var(--cyan-accent);">sman1rengasdengklok.sch.id</a></p>
+                <h3>Kontak Resmi</h3>
+                <div class="footer-contact-item"><span>SMA Negeri 1 Rengasdengklok, Karawang</span></div>
+                <div class="footer-contact-item"><a href="mailto:itclub.smansar@gmail.com">itclub.smansar@gmail.com</a></div>
+                <div class="footer-contact-item"><a href="http://sman1rengasdengklok.sch.id" target="_blank" rel="noopener noreferrer">sman1rengasdengklok.sch.id</a></div>
             </div>
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; 2026 Information Technology Club - SMAN 1 Rengasdengklok. All rights reserved. &bull; <a href="index.html#admin" style="color: rgba(255,255,255,0.4); text-decoration: none; font-size: 0.8rem;">Portal Pengurus 🔒</a></p>
+            <p>&copy; 2026 Information Technology Club (ITC) SMAN 1 Rengasdengklok. All rights reserved.</p>
+            <a href="admin.html" class="footer-admin-link">Portal Admin Pengurus</a>
         </div>
     </footer>
 
-    <!-- Script Sederhana Navigasi & Theme Toggle -->
-    <script>
-        const themeToggleBtn = document.getElementById('themeToggle');
-        const themeIcon = document.getElementById('themeIcon');
-        const currentTheme = localStorage.getItem('theme') || 
-            (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-        document.documentElement.setAttribute('data-theme', currentTheme);
-        themeIcon.innerText = currentTheme === 'dark' ? '☀️' : '🌙';
-
-        themeToggleBtn.addEventListener('click', () => {
-            let theme = document.documentElement.getAttribute('data-theme');
-            let nextTheme = theme === 'dark' ? 'light' : 'dark';
-            document.documentElement.setAttribute('data-theme', nextTheme);
-            localStorage.setItem('theme', nextTheme);
-            themeIcon.innerText = nextTheme === 'dark' ? '☀️' : '🌙';
-        });
-
-        const menuToggle = document.getElementById('menuToggle');
-        const navLinks = document.getElementById('navLinks');
-        if (menuToggle) {
-            menuToggle.addEventListener('click', () => {
-                menuToggle.classList.toggle('active');
-                navLinks.classList.toggle('active');
-            });
-        }
-    </script>
+    <script type="module" src="js/site-common.js"></script>
 </body>
+
 </html>

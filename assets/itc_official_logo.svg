@@ -1,47 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
-    <!-- Dark Purple Background -->
-    <rect width="600" height="600" fill="#2d006b"/>
-    
-    <!-- Outer Rounded Squircle Frame -->
-    <rect x="135" y="65" width="330" height="330" rx="70" ry="70" fill="none" stroke="#ffffff" stroke-width="18"/>
-    
-    <!-- Inner Square Box Frame -->
-    <rect x="200" y="130" width="200" height="200" rx="4" ry="4" fill="none" stroke="#ffffff" stroke-width="10"/>
-    
-    <!-- Circuit Traces Inside Square Box -->
-    <!-- Trace 1: Top-Left Horizontal to Vertical Up -->
-    <path d="M 200 200 H 260 V 165" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
-    <circle cx="260" cy="165" r="9" fill="#2d006b" stroke="#ffffff" stroke-width="5"/>
-    
-    <!-- Trace 2: Top-Center Vertical Down to Left to Down -->
-    <path d="M 330 130 V 175 H 290 V 205" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
-    <circle cx="290" cy="205" r="9" fill="#2d006b" stroke="#ffffff" stroke-width="5"/>
-    
-    <!-- Trace 3: Right Horizontal to Top-Right -->
-    <path d="M 400 230 H 345 V 170 H 310" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
-    <circle cx="310" cy="170" r="9" fill="#2d006b" stroke="#ffffff" stroke-width="5"/>
-    
-    <!-- Trace 4: Right Horizontal to Down -->
-    <path d="M 400 270 H 350 V 290" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
-    <circle cx="350" cy="290" r="9" fill="#2d006b" stroke="#ffffff" stroke-width="5"/>
-    
-    <!-- Trace 5: Left Horizontal to Down to Right to Down -->
-    <path d="M 200 250 H 230 V 290 H 260 V 310" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
-    <circle cx="260" cy="310" r="9" fill="#2d006b" stroke="#ffffff" stroke-width="5"/>
-    
-    <!-- Trace 6: Left-Bottom Horizontal to Down -->
-    <path d="M 200 280 H 235 V 305" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
-    <circle cx="235" cy="305" r="9" fill="#2d006b" stroke="#ffffff" stroke-width="5"/>
-    
-    <!-- Trace 7: Bottom-Center Vertical Up to Right -->
-    <path d="M 300 330 V 290 H 325" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
-    <circle cx="325" cy="290" r="9" fill="#2d006b" stroke="#ffffff" stroke-width="5"/>
-    
-    <!-- Trace 8: Bottom-Right Vertical Up -->
-    <path d="M 370 330 V 265 H 325 V 240" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
-    <circle cx="325" cy="240" r="9" fill="#2d006b" stroke="#ffffff" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="100%" height="100%" role="img" aria-label="Logo Resmi IT Club SMAN 1 Rengasdengklok">
+    <!-- Latar Belakang Ungu Resmi ITC -->
+    <rect width="640" height="640" fill="#2B0767"/>
 
-    <!-- Typography -->
-    <text x="300" y="475" font-family="'Poppins', 'Bebas Neue', Arial, sans-serif" font-weight="800" font-size="76" fill="#ffffff" text-anchor="middle" letter-spacing="2">IT CLUB</text>
-    <text x="300" y="525" font-family="'Poppins', sans-serif" font-weight="600" font-size="26" fill="#ffffff" text-anchor="middle" letter-spacing="1">SMAN 1 Rengasdengklok</text>
+    <!-- Bingkai Luar Rounded Squircle -->
+    <rect x="178" y="132" width="284" height="279" rx="64" ry="64" fill="none" stroke="#ffffff" stroke-width="13"/>
+
+    <!-- Bingkai Dalam Persegi Tajam -->
+    <rect x="230" y="188" width="180" height="166" fill="none" stroke="#ffffff" stroke-width="11"/>
+
+    <!-- Jalur Sirkuit PCB di Dalam Kotak (Sesuai Logo Resmi) -->
+    <g fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="square" stroke-linejoin="miter">
+        <!-- Trace 1: Dinding kiri tengah-atas -> node kiri -> naik ke kiri-atas -> node atas-kiri -->
+        <path d="M 230 259 H 248 V 216 H 286"/>
+        <!-- Trace 2: Dinding atas kanan-tengah -> belok kiri -> turun ke node tengah-atas -->
+        <path d="M 357 188 V 216 H 309 V 245"/>
+        <!-- Trace 3: Dinding kanan atas -> belok kiri -> turun ke node tengah -->
+        <path d="M 410 228 H 335 V 275"/>
+        <!-- Trace 4: Batang horizontal dari dinding kiri tengah -->
+        <path d="M 230 276 H 312"/>
+        <!-- Trace 5: Siku L sudut kiri-bawah dari dinding kiri -->
+        <path d="M 230 318 H 254 V 289"/>
+        <!-- Trace 6: Garis tengah-bawah -> belok kiri -> turun ke node kiri-bawah -->
+        <path d="M 340 294 H 266 V 329"/>
+        <!-- Trace 7: Dinding bawah -> naik -> belok kanan ke node kanan-bawah -->
+        <path d="M 298 354 V 306 H 361"/>
+        <!-- Trace 8: Node bawah-tengah -> belok kanan -> naik ke node dinding kanan -->
+        <path d="M 331 330 H 388 V 261"/>
+    </g>
+
+    <!-- 8 Node Sirkuit (Circle Pad) -->
+    <g fill="#2B0767" stroke="#ffffff" stroke-width="3.6">
+        <circle cx="248" cy="259" r="8.5"/>
+        <circle cx="286" cy="216" r="8.5"/>
+        <circle cx="309" cy="245" r="8.5"/>
+        <circle cx="335" cy="275" r="8.5"/>
+        <circle cx="266" cy="329" r="8.5"/>
+        <circle cx="361" cy="306" r="8.5"/>
+        <circle cx="331" cy="330" r="8.5"/>
+        <circle cx="388" cy="261" r="8.5"/>
+    </g>
+
+    <!-- Tipografi Vektor Presisi "IT CLUB" (Tinggi & Condensed Bebas-Style, Anti Font Fallback) -->
+    <g fill="#ffffff">
+        <!-- I -->
+        <path d="M 191 450 H 203 V 532 H 191 Z"/>
+        <!-- T -->
+        <path d="M 210 450 H 249 V 462 H 235.5 V 532 H 223.5 V 462 H 210 Z"/>
+        <!-- C -->
+        <path d="M 275 470 A 19 20 0 0 1 313 470 V 477 H 301 V 470 A 7 8 0 0 0 287 470 V 512 A 7 8 0 0 0 301 512 V 505 H 313 V 512 A 19 20 0 0 1 275 512 Z"/>
+        <!-- L -->
+        <path d="M 323 450 H 335 V 520 H 356 V 532 H 323 Z"/>
+        <!-- U -->
+        <path d="M 365 450 H 377 V 512 A 6 8 0 0 0 389 512 V 450 H 401 V 512 A 18 20 0 0 1 365 512 Z"/>
+        <!-- B -->
+        <path fill-rule="evenodd" d="M 413 450 H 432 C 445 450 451 457 451 469 C 451 479 447 485 441 488.5 C 448 492 451 499 451 511 C 451 524 444 532 432 532 H 413 Z M 425 462 V 483 H 432 C 437 483 439 480 439 472.5 C 439 465 437 462 432 462 Z M 425 495 V 520 H 432 C 437 520 439 516 439 507.5 C 439 499 437 495 432 495 Z"/>
+    </g>
+
+    <!-- Subjudul "SMAN 1 Rengasdengklok" -->
+    <text x="320" y="561" font-family="'Segoe UI', 'Poppins', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="18" fill="#ffffff" text-anchor="middle" textLength="235" lengthAdjust="spacing">SMAN 1 Rengasdengklok</text>
 </svg>

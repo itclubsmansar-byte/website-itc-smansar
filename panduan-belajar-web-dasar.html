@@ -1,15 +1,18 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#2d006b">
+    <meta name="theme-color" content="#2B0767">
 
     <!-- SEO Title & Metadata -->
     <title>Panduan Belajar Web Dasar (HTML & CSS) untuk Siswa SMA di Karawang | Blog ITC</title>
-    <meta name="description" content="Panduan lengkap belajar web dasar untuk siswa SMA di Karawang. Panduan belajar HTML CSS pemula dari pengertian, perbedaan, alat, contoh proyek, hingga tips praktis.">
-    <meta name="keywords" content="belajar web dasar untuk siswa sma, belajar html css pemula, tutorial html css pelajar, panduan coding pemula karawang, it club sman 1 rengasdengklok">
+    <meta name="description"
+        content="Panduan lengkap belajar web dasar untuk siswa SMA di Karawang. Panduan belajar HTML CSS pemula dari pengertian, perbedaan, alat, contoh proyek, hingga tips praktis.">
+    <meta name="keywords"
+        content="belajar web dasar untuk siswa sma, belajar html css pemula, tutorial html css pelajar, panduan coding pemula karawang, it club sman 1 rengasdengklok">
     <meta name="author" content="Divisi Programming ITC SMAN 1 Rengasdengklok">
     <meta name="robots" content="index, follow">
 
@@ -24,7 +27,8 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://itc-sman1-rengasdengklok.web.app/panduan-belajar-web-dasar.html">
     <meta property="og:title" content="Panduan Belajar Web Dasar (HTML & CSS) untuk Siswa SMA di Karawang">
-    <meta property="og:description" content="Pelajari langkah awal membuat website sendiri dari nol dengan HTML & CSS untuk pelajar SMA di Karawang.">
+    <meta property="og:description"
+        content="Pelajari langkah awal membuat website sendiri dari nol dengan HTML & CSS untuk pelajar SMA di Karawang.">
     <meta property="og:image" content="https://itc-sman1-rengasdengklok.web.app/LOGO%20ITC.jpeg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Panduan Belajar Web Dasar (HTML & CSS) untuk Siswa SMA di Karawang">
@@ -56,53 +60,56 @@
     }
     </script>
 
-    <!-- Google Fonts & Icons -->
+    <!-- Google Fonts: Plus Jakarta Sans & Space Grotesk -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"></noscript>
-    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
 
     <!-- Shared Design System CSS -->
     <link rel="stylesheet" href="styles.css">
+    <script>(function () { var s = localStorage.getItem('theme') || 'dark'; document.documentElement.setAttribute('data-theme', s); })();</script>
 </head>
+
 <body>
 
     <!-- Header & Navigasi -->
     <header id="header">
-        <div class="nav-container">
+        <nav class="nav-container" aria-label="Navigasi Utama">
             <a href="index.html" class="nav-logo" aria-label="Beranda ITC">
                 <div class="logo-img-wrapper">
-                    <img src="assets/itc_official_logo.svg" alt="Logo Resmi IT Club" width="44" height="44">
+                    <img src="assets/itc_official_logo.svg" alt="Logo Resmi IT Club" width="38" height="38">
                 </div>
-                <span>ITC <span style="color: var(--primary-accent)">SMAN 1 Rengasdengklok</span></span>
+                <div class="nav-brand-text">
+                    <span class="nav-brand-title">IT CLUB</span>
+                    <span class="nav-brand-sub">SMAN 1 RENGASDENGKLOK</span>
+                </div>
             </a>
-            
-            <ul class="nav-links" id="navLinks">
-                <li><a href="index.html#beranda">Beranda</a></li>
-                <li><a href="index.html#tentang">Tentang Kami</a></li>
-                <li><a href="programming.html">Divisi</a></li>
-                <li><a href="blog.html" class="active">Blog</a></li>
-                <li><a href="index.html#faq">FAQ</a></li>
-                <li><a href="index.html#pendaftaran" class="btn btn-primary" style="background: linear-gradient(135deg, #a855f7, #ec4899); border:none; color: #fff; padding: 0.6rem 1.4rem; border-radius: 50px; font-weight: 600;">Daftar Online 🚀</a></li>
-                <li>
-                    <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Mode Gelap/Terang">
-                        <span id="themeIcon">🌙</span>
-                    </button>
-                </li>
-            </ul>
 
-            <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu Navigasi">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html#beranda">Beranda</a>
+                <a href="index.html#tentang">Tentang</a>
+                <a href="programming.html">Divisi</a>
+                <a href="index.html#pengurus">Kepengurusan</a>
+                <a href="blog.html" class="active">Artikel</a>
+                <a href="index.html#pendaftaran" class="nav-cta-btn">Gabung Sekarang &rarr;</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="themeToggle" type="button" aria-label="Toggle Mode Gelap/Terang">
+                    <span id="themeIcon" aria-hidden="true">☀️</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka Menu Navigasi" aria-expanded="false" aria-controls="navLinks">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
     </header>
 
     <!-- Main Article Container -->
     <main class="article-container">
-        
+
         <!-- Breadcrumb -->
         <div class="breadcrumb">
             <a href="index.html">Beranda</a>
@@ -117,10 +124,11 @@
             <header class="article-header">
                 <div style="display: flex; gap: 8px; margin-bottom: 0.8rem;">
                     <span class="blog-badge">Programming</span>
-                    <span class="blog-badge" style="background: rgba(0, 240, 255, 0.12); color: var(--cyan-accent);">Web Dev</span>
+                    <span class="blog-badge" style="background: rgba(0, 240, 255, 0.12); color: var(--cyan-accent);">Web
+                        Dev</span>
                 </div>
                 <h1>Panduan Belajar Web Dasar (HTML & CSS) untuk Siswa SMA di Karawang</h1>
-                
+
                 <div class="article-meta-info">
                     <span>📅 19 Oktober 2026</span>
                     <span>⏱️ Estimasi Baca: 6 Menit</span>
@@ -130,32 +138,50 @@
 
             <!-- Article Body -->
             <div class="article-content">
-                
+
                 <!-- Paragraf Pertama dengan integrasi kata kunci wajib natural -->
                 <p>
-                    Memulai langkah dalam dunia teknologi saat ini menjadi impian banyak generasi muda. Bagi Anda yang ingin mendalami <strong>belajar web dasar untuk siswa sma</strong>, memahami fondasi internet adalah langkah awal yang sangat berharga. Program <strong>belajar html css pemula</strong> ini kami rancang khusus untuk rekan-rekan pelajar di Kabupaten Karawang dan sekitarnya agar dapat menciptakan halaman web pertama secara mandiri, meskipun belum pernah menyentuh satu baris kode pemrograman pun sebelumnya.
+                    Memulai langkah dalam dunia teknologi saat ini menjadi impian banyak generasi muda. Bagi Anda yang
+                    ingin mendalami <strong>belajar web dasar untuk siswa sma</strong>, memahami fondasi internet adalah
+                    langkah awal yang sangat berharga. Program <strong>belajar html css pemula</strong> ini kami rancang
+                    khusus untuk rekan-rekan pelajar di Kabupaten Karawang dan sekitarnya agar dapat menciptakan halaman
+                    web pertama secara mandiri, meskipun belum pernah menyentuh satu baris kode pemrograman pun
+                    sebelumnya.
                 </p>
 
                 <p>
-                    Website yang setiap hari kita akses di internet—mulai dari situs berita sekolah, portal belajar daring, hingga media sosial—pada dasarnya dibangun menggunakan susunan kode yang dapat dipelajari oleh siapa saja. Mari kita bedah bersama langkah demi langkahnya secara sederhana.
+                    Website yang setiap hari kita akses di internet—mulai dari situs berita sekolah, portal belajar
+                    daring, hingga media sosial—pada dasarnya dibangun menggunakan susunan kode yang dapat dipelajari
+                    oleh siapa saja. Mari kita bedah bersama langkah demi langkahnya secara sederhana.
                 </p>
 
                 <!-- 1. Pengertian HTML -->
                 <h2>1. Mengenal HTML: Kerangka Fondasi Halaman Web</h2>
                 <p>
-                    <strong>HTML</strong> adalah singkatan dari <em>HyperText Markup Language</em>. Secara sederhana, HTML adalah bahasa standar yang digunakan untuk membuat dan menyusun struktur sebuah halaman web. HTML bukanlah bahasa pemrograman logika (seperti C++ atau Python), melainkan <em>markup language</em> yang menggunakan tanda atau "tag" untuk memberi tahu browser apa fungsi dari setiap teks yang ditampilkan.
+                    <strong>HTML</strong> adalah singkatan dari <em>HyperText Markup Language</em>. Secara sederhana,
+                    HTML adalah bahasa standar yang digunakan untuk membuat dan menyusun struktur sebuah halaman web.
+                    HTML bukanlah bahasa pemrograman logika (seperti C++ atau Python), melainkan <em>markup
+                        language</em> yang menggunakan tanda atau "tag" untuk memberi tahu browser apa fungsi dari
+                    setiap teks yang ditampilkan.
                 </p>
                 <p>
-                    Contohnya, jika Anda ingin menampilkan judul, Anda menggunakan tag <code>&lt;h1&gt;</code>. Untuk membuat paragraf, digunakan tag <code>&lt;p&gt;</code>, dan untuk menyisipkan gambar digunakan tag <code>&lt;img&gt;</code>. Tanpa HTML, browser tidak akan tahu apakah sebuah teks adalah judul utama, paragraf isi, atau tombol navigasi.
+                    Contohnya, jika Anda ingin menampilkan judul, Anda menggunakan tag <code>&lt;h1&gt;</code>. Untuk
+                    membuat paragraf, digunakan tag <code>&lt;p&gt;</code>, dan untuk menyisipkan gambar digunakan tag
+                    <code>&lt;img&gt;</code>. Tanpa HTML, browser tidak akan tahu apakah sebuah teks adalah judul utama,
+                    paragraf isi, atau tombol navigasi.
                 </p>
 
                 <!-- 2. Pengertian CSS -->
                 <h2>2. Mengenal CSS: Estetika dan Desain Visual Web</h2>
                 <p>
-                    Jika HTML menyediakan kerangka tulangnya, maka <strong>CSS</strong> (<em>Cascading Style Sheets</em>) adalah pakaian, warna kulit, dan gaya riasannya. CSS adalah bahasa aturan desain yang digunakan untuk mengatur tampilan visual dokumen yang ditulis dalam HTML.
+                    Jika HTML menyediakan kerangka tulangnya, maka <strong>CSS</strong> (<em>Cascading Style
+                        Sheets</em>) adalah pakaian, warna kulit, dan gaya riasannya. CSS adalah bahasa aturan desain
+                    yang digunakan untuk mengatur tampilan visual dokumen yang ditulis dalam HTML.
                 </p>
                 <p>
-                    Dengan CSS, Anda dapat mengubah warna latar belakang, menentukan jenis font (tipografi), mengatur ukuran teks, membuat tata letak kolom yang rapi, hingga menambahkan animasi transisi saat tombol disentuh kursor mouse.
+                    Dengan CSS, Anda dapat mengubah warna latar belakang, menentukan jenis font (tipografi), mengatur
+                    ukuran teks, membuat tata letak kolom yang rapi, hingga menambahkan animasi transisi saat tombol
+                    disentuh kursor mouse.
                 </p>
 
                 <!-- 3. Perbedaan HTML dan CSS -->
@@ -164,88 +190,110 @@
                     Untuk mempermudah pemahaman siswa SMA, mari kita gunakan analogi mendirikan sebuah rumah:
                 </p>
                 <ul>
-                    <li><strong>HTML adalah Struktur Bangunan:</strong> Berperan seperti fondasi cor beton, susunan bata dinding, tiang penyangga, dan kusen jendela. Struktur ini memastikan rumah berdiri tegak dan memiliki ruangan-ruangan yang jelas.</li>
-                    <li><strong>CSS adalah Desain Interior & Eksterior:</strong> Berperan seperti cat dinding berwarna ungu neon, pemasangan keramik lantai yang mengilap, gorden jendela, dan tata letak lampu ruangan yang mempercantik rumah.</li>
-                    <li><strong>JavaScript (pelengkap nantinya):</strong> Berperan seperti instalasi kelistrikan pintar otomatis, misalnya bel pintu yang berbunyi saat ditekan atau saklar lampu otomatis.</li>
+                    <li><strong>HTML adalah Struktur Bangunan:</strong> Berperan seperti fondasi cor beton, susunan bata
+                        dinding, tiang penyangga, dan kusen jendela. Struktur ini memastikan rumah berdiri tegak dan
+                        memiliki ruangan-ruangan yang jelas.</li>
+                    <li><strong>CSS adalah Desain Interior & Eksterior:</strong> Berperan seperti cat dinding berwarna
+                        ungu neon, pemasangan keramik lantai yang mengilap, gorden jendela, dan tata letak lampu ruangan
+                        yang mempercantik rumah.</li>
+                    <li><strong>JavaScript (pelengkap nantinya):</strong> Berperan seperti instalasi kelistrikan pintar
+                        otomatis, misalnya bel pintu yang berbunyi saat ditekan atau saklar lampu otomatis.</li>
                 </ul>
 
                 <div class="article-callout">
-                    <h4>💡 Inti Kunci:</h4>
-                    <p style="margin: 0; font-size: 0.95rem;">HTML menentukan <strong>"apa saja isi kontennya"</strong>, sedangkan CSS menentukan <strong>"bagaimana cara menampilkan konten tersebut agar indah dan nyaman dipandang"</strong>.</p>
+                    <h3>💡 Inti Kunci:</h3>
+                    <p style="margin: 0; font-size: 0.95rem;">HTML menentukan <strong>"apa saja isi kontennya"</strong>,
+                        sedangkan CSS menentukan <strong>"bagaimana cara menampilkan konten tersebut agar indah dan
+                            nyaman dipandang"</strong>.</p>
                 </div>
 
                 <!-- 4. Alat yang Dibutuhkan untuk Mulai Belajar -->
                 <h2>4. Alat (Tools) yang Dibutuhkan untuk Mulai Belajar</h2>
                 <p>
-                    Salah satu kabar gembira dalam belajar web development adalah Anda tidak membutuhkan laptop berspesifikasi mahal atau software berbayar. Berikut adalah dua alat gratis yang cukup Anda siapkan di komputer atau laptop sekolah:
+                    Salah satu kabar gembira dalam belajar web development adalah Anda tidak membutuhkan laptop
+                    berspesifikasi mahal atau software berbayar. Berikut adalah dua alat gratis yang cukup Anda siapkan
+                    di komputer atau laptop sekolah:
                 </p>
                 <ol>
-                    <li><strong>Code Editor:</strong> Kami menyarankan memasang <em>Visual Studio Code (VS Code)</em>. Aplikasi ini gratis, ringan, dan memiliki ribuan ekstensi bermanfaat seperti <em>Live Server</em> yang memudahkan melihat hasil kode secara langsung di browser.</li>
-                    <li><strong>Web Browser Modern:</strong> Gunakan browser seperti Google Chrome, Mozilla Firefox, atau Microsoft Edge yang sudah terpasang fitur <em>Developer Tools (Inspect Element)</em> untuk memeriksa susunan kode secara interaktif.</li>
+                    <li><strong>Code Editor:</strong> Kami menyarankan memasang <em>Visual Studio Code (VS Code)</em>.
+                        Aplikasi ini gratis, ringan, dan memiliki ribuan ekstensi bermanfaat seperti <em>Live
+                            Server</em> yang memudahkan melihat hasil kode secara langsung di browser.</li>
+                    <li><strong>Web Browser Modern:</strong> Gunakan browser seperti Google Chrome, Mozilla Firefox,
+                        atau Microsoft Edge yang sudah terpasang fitur <em>Developer Tools (Inspect Element)</em> untuk
+                        memeriksa susunan kode secara interaktif.</li>
                 </ol>
 
                 <!-- 5. Contoh Proyek Website Sederhana untuk Pemula -->
                 <h2>5. Contoh Proyek Website Sederhana: Kartu Biodata Digital</h2>
                 <p>
-                    Sebagai latihan pemula, proyek yang paling menyenangkan adalah membuat kartu profil siswa digital. Di bawah ini adalah contoh gabungan kode HTML dan CSS sederhana yang dapat Anda coba ketik di komputer:
+                    Sebagai latihan pemula, proyek yang paling menyenangkan adalah membuat kartu profil siswa digital.
+                    Di bawah ini adalah contoh gabungan kode HTML dan CSS sederhana yang dapat Anda coba ketik di
+                    komputer:
                 </p>
 
                 <div class="code-box">
-&lt;!-- Simpan dengan nama: index.html --&gt;
-&lt;!DOCTYPE html&gt;
-&lt;html lang="id"&gt;
-&lt;head&gt;
-    &lt;meta charset="UTF-8"&gt;
-    &lt;title&gt;Profil Siswa ITC&lt;/title&gt;
-    &lt;style&gt;
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f9;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-        }
-        .kartu-profil {
-            background: white;
-            padding: 24px;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-            text-align: center;
-            max-width: 300px;
-        }
-        h2 { color: #2d006b; margin-bottom: 8px; }
-        p { color: #555; font-size: 14px; }
-        .badge {
-            background: #00f0ff;
-            padding: 4px 10px;
-            border-radius: 20px;
-            font-size: 12px;
-            font-weight: bold;
-        }
-    &lt;/style&gt;
-&lt;/head&gt;
-&lt;body&gt;
-    &lt;div class="kartu-profil"&gt;
-        &lt;span class="badge"&gt;Siswa SMAN 1 Rengasdengklok&lt;/span&gt;
-        &lt;h2&gt;Halo, Saya Pelajar IT!&lt;/h2&gt;
-        &lt;p&gt;Sedang semangat mendalami HTML dan CSS di Information Technology Club.&lt;/p&gt;
-    &lt;/div&gt;
-&lt;/body&gt;
-&lt;/html&gt;
+                    &lt;!-- Simpan dengan nama: index.html --&gt;
+                    &lt;!DOCTYPE html&gt;
+                    &lt;html lang="id"&gt;
+                    &lt;head&gt;
+                    &lt;meta charset="UTF-8"&gt;
+                    &lt;title&gt;Profil Siswa ITC&lt;/title&gt;
+                    &lt;style&gt;
+                    body {
+                    font-family: Arial, sans-serif;
+                    background-color: #f4f4f9;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    height: 100vh;
+                    margin: 0;
+                    }
+                    .kartu-profil {
+                    background: white;
+                    padding: 24px;
+                    border-radius: 12px;
+                    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+                    text-align: center;
+                    max-width: 300px;
+                    }
+                    h2 { color: #2d006b; margin-bottom: 8px; }
+                    p { color: #555; font-size: 14px; }
+                    .badge {
+                    background: #00f0ff;
+                    padding: 4px 10px;
+                    border-radius: 20px;
+                    font-size: 12px;
+                    font-weight: bold;
+                    }
+                    &lt;/style&gt;
+                    &lt;/head&gt;
+                    &lt;body&gt;
+                    &lt;div class="kartu-profil"&gt;
+                    &lt;span class="badge"&gt;Siswa SMAN 1 Rengasdengklok&lt;/span&gt;
+                    &lt;h2&gt;Halo, Saya Pelajar IT!&lt;/h2&gt;
+                    &lt;p&gt;Sedang semangat mendalami HTML dan CSS di Information Technology Club.&lt;/p&gt;
+                    &lt;/div&gt;
+                    &lt;/body&gt;
+                    &lt;/html&gt;
                 </div>
 
                 <!-- 6. Kesalahan Umum yang Sering Dilakukan Pemula -->
                 <h2>6. Kesalahan Umum yang Sering Dilakukan Pemula</h2>
                 <p>
-                    Saat awal mengetik kode, wajar jika tampilan web tidak langsung sesuai harapan. Berdasarkan pengalaman belajar bersama anggota baru di ITC, berikut beberapa kekeliruan yang paling umum:
+                    Saat awal mengetik kode, wajar jika tampilan web tidak langsung sesuai harapan. Berdasarkan
+                    pengalaman belajar bersama anggota baru di ITC, berikut beberapa kekeliruan yang paling umum:
                 </p>
                 <ul>
-                    <li><strong>Lupa Menutup Tag HTML:</strong> Membuka tag <code>&lt;div&gt;</code> atau <code>&lt;p&gt;</code> tetapi lupa menuliskan tag penutup <code>&lt;/div&gt;</code> atau <code>&lt;/p&gt;</code>.</li>
-                    <li><strong>Penulisan Nama File & Ekstensi yang Salah:</strong> Menamai file dengan spasi atau huruf kapital acak (misal: <code>halaman saya .txt</code> bukannya <code>index.html</code>).</li>
-                    <li><strong>Typo pada Selektor CSS:</strong> Lupa memberikan tanda titik (<code>.</code>) di depan nama class pada CSS, sehingga gaya tampilan tidak diterapkan.</li>
-                    <li><strong>Terburu-buru Loncat ke Framework:</strong> Mencoba belajar framework modern sebelum memahami sintaks murni HTML dan CSS dasar secara matang.</li>
+                    <li><strong>Lupa Menutup Tag HTML:</strong> Membuka tag <code>&lt;div&gt;</code> atau
+                        <code>&lt;p&gt;</code> tetapi lupa menuliskan tag penutup <code>&lt;/div&gt;</code> atau
+                        <code>&lt;/p&gt;</code>.
+                    </li>
+                    <li><strong>Penulisan Nama File & Ekstensi yang Salah:</strong> Menamai file dengan spasi atau huruf
+                        kapital acak (misal: <code>halaman saya .txt</code> bukannya <code>index.html</code>).</li>
+                    <li><strong>Typo pada Selektor CSS:</strong> Lupa memberikan tanda titik (<code>.</code>) di depan
+                        nama class pada CSS, sehingga gaya tampilan tidak diterapkan.</li>
+                    <li><strong>Terburu-buru Loncat ke Framework:</strong> Mencoba belajar framework modern sebelum
+                        memahami sintaks murni HTML dan CSS dasar secara matang.</li>
                 </ul>
 
                 <!-- 7. Langkah Belajar Lanjutan -->
@@ -254,26 +302,35 @@
                     Setelah Anda merasa nyaman membuat halaman web statis sederhana, langkah belajar selanjutnya adalah:
                 </p>
                 <ul>
-                    <li><strong>Menguasai CSS Flexbox & CSS Grid:</strong> Teknik tata letak modern yang membuat website otomatis menyesuaikan bentuk layar smartphone (desain responsif).</li>
-                    <li><strong>Mengenal JavaScript Dasar:</strong> Menambahkan logika interaktif seperti formulir validasi, dark mode switch, dan pop-up modal.</li>
-                    <li><strong>Mengunggah Web ke Internet:</strong> Mempelajari Git dan GitHub Pages agar website buatan Anda memiliki tautan online yang bisa dibagikan ke teman dan keluarga.</li>
+                    <li><strong>Menguasai CSS Flexbox & CSS Grid:</strong> Teknik tata letak modern yang membuat website
+                        otomatis menyesuaikan bentuk layar smartphone (desain responsif).</li>
+                    <li><strong>Mengenal JavaScript Dasar:</strong> Menambahkan logika interaktif seperti formulir
+                        validasi, dark mode switch, dan pop-up modal.</li>
+                    <li><strong>Mengunggah Web ke Internet:</strong> Mempelajari Git dan GitHub Pages agar website
+                        buatan Anda memiliki tautan online yang bisa dibagikan ke teman dan keluarga.</li>
                 </ul>
 
                 <!-- 8. Hubungan dengan Divisi Programming ITC -->
                 <h2>8. Berkembang Bersama Divisi Programming ITC SMAN 1 Rengasdengklok</h2>
                 <p>
-                    Belajar coding secara otodidak melalui internet terkadang membuat kita bingung ketika menemui pesan error yang sulit dipahami. Di situlah manfaat bergabung dengan komunitas sekolah!
+                    Belajar coding secara otodidak melalui internet terkadang membuat kita bingung ketika menemui pesan
+                    error yang sulit dipahami. Di situlah manfaat bergabung dengan komunitas sekolah!
                 </p>
                 <p>
-                    Di <a href="programming.html" style="color: var(--primary-accent); font-weight: 700; text-decoration: underline;">Divisi Programming ITC SMAN 1 Rengasdengklok</a>, kita berkumpul setiap minggu di Lab Komputer sekolah untuk mempraktikkan materi-materi di atas secara langsung. Anda dapat berdiskusi dengan mentor sebaya, mengerjakan proyek kelompok, dan bertukar wawasan dalam suasana yang santai dan suportif.
+                    Di <a href="programming.html"
+                        style="color: var(--primary-accent); font-weight: 700; text-decoration: underline;">Divisi
+                        Programming ITC SMAN 1 Rengasdengklok</a>, kita berkumpul setiap minggu di Lab Komputer sekolah
+                    untuk mempraktikkan materi-materi di atas secara langsung. Anda dapat berdiskusi dengan mentor
+                    sebaya, mengerjakan proyek kelompok, dan bertukar wawasan dalam suasana yang santai dan suportif.
                 </p>
 
                 <!-- Tombol CTA Akhir Artikel -->
                 <div class="subpage-cta" style="margin-top: 3.5rem;">
                     <h3>Siap Memulai Perjalanan Koding Anda?</h3>
-                    <p>Daftarkan diri Anda di Information Technology Club (ITC) SMAN 1 Rengasdengklok dan wujudkan ide website impian Anda sekarang.</p>
+                    <p>Daftarkan diri Anda di Information Technology Club (ITC) SMAN 1 Rengasdengklok dan wujudkan ide
+                        website impian Anda sekarang.</p>
                     <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-                        <a href="index.html#pendaftaran" class="btn btn-primary" style="background: linear-gradient(135deg, #a855f7, #ec4899); border:none; font-weight:700;">Daftar ITC Sekarang 🚀</a>
+                        <a href="index.html#pendaftaran" class="btn btn-primary">Daftar ITC Sekarang 🚀</a>
                         <a href="programming.html" class="btn btn-secondary">Kurikulum Divisi Programming &rarr;</a>
                     </div>
                 </div>
@@ -282,8 +339,9 @@
                 <div class="article-author-card">
                     <div class="author-avatar">💻</div>
                     <div>
-                        <h4 style="margin-bottom: 0.25rem;">Divisi Programming ITC</h4>
-                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">Tim pengembang kurikulum pemrograman Information Technology Club SMA Negeri 1 Rengasdengklok.</p>
+                        <h3 style="margin-bottom: 0.25rem;">Divisi Programming ITC</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">Tim pengembang kurikulum
+                            pemrograman Information Technology Club SMA Negeri 1 Rengasdengklok.</p>
                     </div>
                 </div>
 
@@ -300,60 +358,64 @@
     <footer id="kontak">
         <div class="footer-grid">
             <div class="footer-brand">
-                <h3><img src="assets/itc_official_logo.svg" alt="Logo ITC Footer" width="40" height="40" style="vertical-align:middle; border-radius:8px;"> IT CLUB</h3>
-                <p>Information Technology Club (ITC) SMA Negeri 1 Rengasdengklok. Media edukasi dan publikasi teknologi pelajar.</p>
+                <div class="nav-logo" style="margin-bottom: 0.25rem;">
+                    <div class="logo-img-wrapper">
+                        <img src="assets/itc_official_logo.svg" alt="Logo ITC Footer" width="38" height="38" loading="lazy">
+                    </div>
+                    <div class="nav-brand-text">
+                        <span class="nav-brand-title">IT CLUB</span>
+                        <span class="nav-brand-sub">SMAN 1 RENGASDENGKLOK</span>
+                    </div>
+                </div>
+                <p>Information Technology Club SMA Negeri 1 Rengasdengklok — Media edukasi dan publikasi teknologi pelajar.</p>
+                <div class="social-links" aria-label="Tautan Media Sosial">
+                    <a href="https://instagram.com/itc_smansar" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram ITC SMANSAR">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+                    </a>
+                    <a href="mailto:itclub.smansar@gmail.com" class="social-icon" aria-label="Email Resmi ITC">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+                    </a>
+                    <a href="https://youtube.com/@itechsmansar6502?si=1pJulY923-2aVGU4" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube IT Club SMAN 1 Rengasdengklok">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                    </a>
+                </div>
             </div>
 
             <div class="footer-links">
-                <h4>Navigasi</h4>
+                <h3>Navigasi</h3>
                 <ul>
                     <li><a href="index.html#beranda">Beranda</a></li>
-                    <li><a href="index.html#tentang">Tentang Kami</a></li>
+                    <li><a href="index.html#tentang">Tentang ITC</a></li>
+                    <li><a href="index.html#pengurus">Kepengurusan</a></li>
+                    <li><a href="index.html#pendaftaran">Pendaftaran</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Divisi &amp; Artikel</h3>
+                <ul>
                     <li><a href="programming.html">Divisi Programming</a></li>
-                    <li><a href="office.html">Divisi Office</a></li>
-                    <li><a href="design.html">Divisi Desain</a></li>
+                    <li><a href="office.html">Office Professional</a></li>
+                    <li><a href="design.html">Desain Grafis &amp; UI/UX</a></li>
                     <li><a href="blog.html">Blog Edukasi</a></li>
                 </ul>
             </div>
 
             <div class="footer-links">
-                <h4>Kontak Resmi</h4>
-                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 0.5rem;">📍 Jl. Raya Kutagandok, Kutawaluya, Karawang 41358</p>
-                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 0.5rem;">✉️ itclub.sman1rdk@gmail.com</p>
-                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem;">🌐 <a href="http://sman1rengasdengklok.sch.id" target="_blank" rel="noopener noreferrer" style="color: var(--cyan-accent);">sman1rengasdengklok.sch.id</a></p>
+                <h3>Kontak Resmi</h3>
+                <div class="footer-contact-item"><span>SMA Negeri 1 Rengasdengklok, Karawang</span></div>
+                <div class="footer-contact-item"><a href="mailto:itclub.smansar@gmail.com">itclub.smansar@gmail.com</a></div>
+                <div class="footer-contact-item"><a href="http://sman1rengasdengklok.sch.id" target="_blank" rel="noopener noreferrer">sman1rengasdengklok.sch.id</a></div>
             </div>
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; 2026 Information Technology Club - SMAN 1 Rengasdengklok. All rights reserved. &bull; <a href="index.html#admin" style="color: rgba(255,255,255,0.4); text-decoration: none; font-size: 0.8rem;">Portal Pengurus 🔒</a></p>
+            <p>&copy; 2026 Information Technology Club (ITC) SMAN 1 Rengasdengklok. All rights reserved.</p>
+            <a href="admin.html" class="footer-admin-link">Portal Admin Pengurus</a>
         </div>
     </footer>
 
-    <!-- Script Navigasi & Theme Toggle -->
-    <script>
-        const themeToggleBtn = document.getElementById('themeToggle');
-        const themeIcon = document.getElementById('themeIcon');
-        const currentTheme = localStorage.getItem('theme') || 
-            (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-        document.documentElement.setAttribute('data-theme', currentTheme);
-        themeIcon.innerText = currentTheme === 'dark' ? '☀️' : '🌙';
-
-        themeToggleBtn.addEventListener('click', () => {
-            let theme = document.documentElement.getAttribute('data-theme');
-            let nextTheme = theme === 'dark' ? 'light' : 'dark';
-            document.documentElement.setAttribute('data-theme', nextTheme);
-            localStorage.setItem('theme', nextTheme);
-            themeIcon.innerText = nextTheme === 'dark' ? '☀️' : '🌙';
-        });
-
-        const menuToggle = document.getElementById('menuToggle');
-        const navLinks = document.getElementById('navLinks');
-        if (menuToggle) {
-            menuToggle.addEventListener('click', () => {
-                menuToggle.classList.toggle('active');
-                navLinks.classList.toggle('active');
-            });
-        }
-    </script>
+    <script type="module" src="js/site-common.js"></script>
 </body>
+
 </html>

@@ -1,3096 +1,828 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="swiss-editorial" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#2d006b">
-    
-    <!-- [DIUBAH] Title Website & Meta SEO Dasar dengan integrasi kata kunci natural -->
-    <title>ITC SMAN 1 Rengasdengklok | Ekskul IT & Komunitas Teknologi Digital</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITC SMAN 1 Rengasdengklok — Eksplorasi Teknologi, Wujudkan Generasi Digital</title>
+  <meta name="description" content="Information Technology Club (ITC) SMAN 1 Rengasdengklok. Ekstrakurikuler IT untuk belajar programming, desain grafis UI/UX, dan aplikasi perkantoran modern.">
+  <meta name="keywords" content="ITC SMAN 1 Rengasdengklok, IT Club SMAN 1 Rengasdengklok, Ekstrakurikuler IT Karawang, Belajar Coding SMA, Desain Grafis Pelajar">
+  <meta name="author" content="ITC SMAN 1 Rengasdengklok">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://itc-sman1-rengasdengklok.web.app/">
 
-    <!-- 1. META TAGS SEO DASAR -->
-    <meta name="description" content="Website resmi Information Technology Club (ITC) SMAN 1 Rengasdengklok. Wadah pengembangan skill programming, desain grafis, dan inovasi digital untuk generasi muda.">
-    <meta name="keywords" content="ITC SMAN 1 Rengasdengklok, Ekskul IT SMAN 1 Rengasdengklok, IT Club SMA Karawang, ekstrakurikuler teknologi sekolah, belajar programming pemula, desain grafis pelajar">
-    <meta name="author" content="Pengurus ITC SMAN 1 Rengasdengklok">
-    <meta name="application-name" content="ITC SMAN 1 RENGASDENGKLOK">
-    <meta name="robots" content="index, follow, max-image-preview:large">
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://itc-sman1-rengasdengklok.web.app/">
+  <meta property="og:title" content="ITC SMAN 1 Rengasdengklok — Ekstrakurikuler Teknologi Terdepan">
+  <meta property="og:description" content="Komunitas belajar pemrograman web, desain grafis Figma, dan Microsoft Office di SMA Negeri 1 Rengasdengklok.">
+  <meta property="og:image" content="https://itc-sman1-rengasdengklok.web.app/assets/itc_official_logo.svg">
 
-    <!-- Favicon / Ikon Google Search -->
-    <link rel="shortcut icon" href="/favicon.ico">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
-    <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/favicon.png">
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ITC SMAN 1 Rengasdengklok — Ekstrakurikuler Teknologi">
+  <meta name="twitter:description" content="Ekstrakurikuler IT resmi di SMAN 1 Rengasdengklok. Daftar sekarang!">
 
-    <!-- Google Search Console Verification -->
-    <meta name="google-site-verification" content="bB_sKfhVJMNr4w8ph56YBgYE1nNUQmugir-WM60zFf4" />
-    
-    <!-- Canonical Link -->
-    <link rel="canonical" href="https://itc-sman1-rengasdengklok.web.app/">
-    
-    <!-- 2. META OPEN GRAPH (Untuk Social Media & WhatsApp Sharing) -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://itc-sman1-rengasdengklok.web.app/">
-    <meta property="og:site_name" content="ITC SMAN 1 Rengasdengklok">
-    <meta property="og:title" content="ITC SMAN 1 Rengasdengklok | Generasi Digital">
-    <meta property="og:description" content="Bergabunglah dengan Ekstrakurikuler IT terbaik di SMAN 1 Rengasdengklok. Wujudkan potensi digitalmu sekarang!">
-    <meta property="og:locale" content="id_ID">
-    <meta property="og:image" content="https://itc-sman1-rengasdengklok.web.app/LOGO%20ITC.jpeg">
-    <meta property="og:image:secure_url" content="https://itc-sman1-rengasdengklok.web.app/LOGO%20ITC.jpeg">
-    <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:image:width" content="1024">
-    <meta property="og:image:height" content="1024">
-    <meta property="og:image:alt" content="Logo resmi IT Club SMAN 1 Rengasdengklok">
+  <!-- Favicon & Fonts -->
+  <link rel="icon" type="image/svg+xml" href="assets/itc_official_logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 
-    <!-- Twitter Card Tags -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:url" content="https://itc-sman1-rengasdengklok.web.app/">
-    <meta name="twitter:title" content="ITC SMAN 1 Rengasdengklok | Generasi Digital">
-    <meta name="twitter:description" content="Bergabunglah dengan Ekstrakurikuler IT terbaik di SMAN 1 Rengasdengklok. Wujudkan potensi digitalmu sekarang!">
-    <meta name="twitter:image" content="https://itc-sman1-rengasdengklok.web.app/LOGO%20ITC.jpeg">
-    <meta name="twitter:image:alt" content="Logo resmi IT Club SMAN 1 Rengasdengklok">
-
-    <!-- Structured Data (Schema.org) agar Nama Resmi Terbaca Google -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "ITC SMAN 1 RENGASDENGKLOK",
-      "alternateName": ["ITC SMAN 1 Rengasdengklok", "ITC Smandeng"],
-      "url": "https://itc-sman1-rengasdengklok.web.app/"
+  <!-- Structured Data (Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Information Technology Club (ITC) SMAN 1 Rengasdengklok",
+    "alternateName": "ITC SMANSAR",
+    "url": "https://itc-sman1-rengasdengklok.web.app/",
+    "logo": "https://itc-sman1-rengasdengklok.web.app/assets/itc_official_logo.svg",
+    "email": "itclub.smansar@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Raya Kutagandok, Kutawaluya",
+      "addressLocality": "Rengasdengklok, Karawang",
+      "addressRegion": "Jawa Barat",
+      "addressCountry": "ID"
+    },
+    "parentOrganization": {
+      "@type": "HighSchool",
+      "name": "SMA Negeri 1 Rengasdengklok",
+      "url": "http://sman1rengasdengklok.sch.id"
     }
-    </script>
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "StudentClub",
-      "name": "Information Technology Club SMAN 1 Rengasdengklok",
-      "alternateName": ["ITC SMAN 1 Rengasdengklok", "IT Club SMAN 1 Rengasdengklok"],
-      "url": "https://itc-sman1-rengasdengklok.web.app/",
-      "logo": "https://itc-sman1-rengasdengklok.web.app/LOGO%20ITC.jpeg",
-      "description": "Ekstrakurikuler Teknologi Informasi di SMA Negeri 1 Rengasdengklok bidang Programming, Office Professional, dan Desain Grafis.",
-      "parentOrganization": {
-        "@type": "EducationalOrganization",
-        "name": "SMA Negeri 1 Rengasdengklok",
-        "url": "http://sman1rengasdengklok.sch.id"
-      },
-      "employee": {
-        "@type": "Person",
-        "name": "Yakub, S.Kom.",
-        "jobTitle": "Pembina Ekstrakurikuler"
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Jl. Raya Kutagandok, Kecamatan Kutawaluya",
-        "addressLocality": "Kabupaten Karawang",
-        "addressRegion": "Jawa Barat",
-        "postalCode": "41358",
-        "addressCountry": "ID"
-      },
-      "sameAs": [
-        "https://www.instagram.com/itclub_sman1rdk",
-        "http://sman1rengasdengklok.sch.id"
-      ]
-    }
-    </script>
-    
-    <!-- Preload logo hero (LCP) -->
-    <link rel="preload" as="image" href="assets/itc_official_logo.svg" fetchpriority="high">
-
-    <!-- Lucide Icons via unpkg (defer: tidak memblokir parsing HTML) -->
-    <link rel="preconnect" href="https://unpkg.com" crossorigin>
-    <script src="https://unpkg.com/lucide@latest" defer></script>
-
-    <!-- Google Fonts: Poppins & Outfit (non-render-blocking, satu request) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"></noscript>
-    
-    <!-- Berkas CSS Eksternal (Design System & Komponen Subpage/Blog) -->
-    <link rel="stylesheet" href="styles.css">
-    
-    <!-- ========================================== -->
-    <!-- CSS (SISTEM DESAIN & TAMPILAN CYBER-TECH)  -->
-    <!-- ========================================== -->
-    <style>
-        /* Variabel Warna & Tema Default (Light Mode - Cyber Touch) */
-        :root {
-            --primary-purple: #2d006b;     /* Ungu resmi dari logo ITC */
-            --primary-accent: #5e00c3;     /* Ungu terang interaktif */
-            --cyan-accent: #00f0ff;        /* Aksen siber neon */
-            --neon-blue: #0072ff;
-            --cyber-glow: rgba(0, 240, 255, 0.4);
-            --bg-body: #f6f5fb;
-            --bg-card: #ffffff;
-            --text-main: #1d172e;
-            --text-muted: #5e5770;
-            --navbar-bg: rgba(255, 255, 255, 0.92);
-            --border-color: rgba(45, 0, 107, 0.14);
-            --shadow-sm: 0 4px 12px rgba(45, 0, 107, 0.06);
-            --shadow-md: 0 10px 24px rgba(45, 0, 107, 0.1);
-            --shadow-lg: 0 20px 45px rgba(45, 0, 107, 0.16);
-            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        /* Variabel Tema (Dark Mode - Futuristic Cyberpunk) */
-        [data-theme="dark"] {
-            --bg-body: #07030e;
-            --bg-card: #110722;
-            --text-main: #f1ecfa;
-            --text-muted: #a49bbb;
-            --navbar-bg: rgba(7, 3, 14, 0.92);
-            --border-color: rgba(0, 240, 255, 0.18);
-            --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.5);
-            --shadow-md: 0 10px 24px rgba(0, 0, 0, 0.6);
-            --shadow-lg: 0 20px 45px rgba(0, 0, 0, 0.7);
-        }
-
-        /* Reset Dasar & Background Cyber Grid Pattern */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Poppins', sans-serif;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            background-color: var(--bg-body);
-            background-image: 
-                radial-gradient(circle at 50% 0%, rgba(94, 0, 195, 0.08) 0%, transparent 60%),
-                linear-gradient(rgba(0, 240, 255, 0.02) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(0, 240, 255, 0.02) 1px, transparent 1px);
-            background-size: 100% 100%, 40px 40px, 40px 40px;
-            color: var(--text-main);
-            line-height: 1.6;
-            overflow-x: hidden;
-            transition: var(--transition);
-        }
-
-        /* Scrollbar Kustom Cyber */
-        ::-webkit-scrollbar {
-            width: 10px;
-        }
-        ::-webkit-scrollbar-track {
-            background: var(--bg-body);
-        }
-        ::-webkit-scrollbar-thumb {
-            background: linear-gradient(180deg, var(--primary-purple), var(--cyan-accent));
-            border-radius: 5px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: var(--primary-accent);
-        }
-
-        /* Tipografi & Cyber Gradient */
-        h1, h2, h3, h4 {
-            font-weight: 700;
-            line-height: 1.3;
-        }
-
-        .gradient-text {
-            background: linear-gradient(135deg, var(--primary-purple) 0%, var(--primary-accent) 40%, var(--cyan-accent) 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        [data-theme="dark"] .gradient-text {
-            background: linear-gradient(135deg, #ffffff 0%, var(--cyan-accent) 50%, #a651ff 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        /* --- Admin Top Bar (Bar Kontrol Admin) --- */
-        .admin-top-bar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            background: linear-gradient(90deg, #2d006b, #5e00c3);
-            color: #ffffff;
-            padding: 0.5rem 1.5rem;
-            z-index: 1005;
-            box-shadow: 0 4px 15px rgba(0, 240, 255, 0.4);
-            border-bottom: 2px solid var(--cyan-accent);
-        }
-
-        .admin-bar-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 0.88rem;
-        }
-
-        .admin-bar-actions {
-            display: flex;
-            gap: 10px;
-        }
-
-        .btn-admin-save {
-            background: #00ff88;
-            color: #000000;
-            border: none;
-            padding: 0.4rem 1.1rem;
-            border-radius: 20px;
-            font-weight: 700;
-            cursor: pointer;
-            transition: var(--transition);
-            box-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
-        }
-
-        .btn-admin-save:hover {
-            transform: scale(1.05);
-            background: #00d672;
-        }
-
-        .btn-admin-logout {
-            background: rgba(255, 255, 255, 0.2);
-            color: #ffffff;
-            border: 1px solid rgba(255, 255, 255, 0.4);
-            padding: 0.4rem 1rem;
-            border-radius: 20px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: var(--transition);
-        }
-
-        .btn-admin-logout:hover {
-            background: #ff3b30;
-            border-color: #ff3b30;
-        }
-
-        /* --- Header & Navigasi --- */
-        header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            background-color: var(--navbar-bg);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border-bottom: 1px solid var(--border-color);
-            z-index: 1000;
-            transition: var(--transition);
-        }
-
-        body.admin-active header {
-            top: 42px;
-        }
-
-        .nav-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0.8rem 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-            color: var(--text-main);
-            font-weight: 800;
-            font-size: 1.25rem;
-            letter-spacing: -0.5px;
-        }
-
-        .logo-img-wrapper {
-            width: 44px;
-            height: 44px;
-            border-radius: 10px;
-            overflow: hidden;
-            border: 2px solid var(--primary-purple);
-            background: var(--primary-purple);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: var(--shadow-sm);
-            transition: var(--transition);
-        }
-
-        .logo-img-wrapper img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-        }
-
-        .logo-img-wrapper:hover {
-            border-color: var(--cyan-accent);
-            box-shadow: 0 0 15px var(--cyan-accent);
-        }
-
-        .nav-links {
-            display: flex;
-            list-style: none;
-            gap: 1.5rem;
-            align-items: center;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-muted);
-            font-weight: 600;
-            font-size: 0.95rem;
-            padding: 0.5rem 1rem;
-            border-radius: 8px;
-            transition: var(--transition);
-        }
-
-        .nav-links a:hover, .nav-links a.active {
-            color: var(--primary-accent);
-            background-color: rgba(94, 0, 195, 0.08);
-        }
-
-        [data-theme="dark"] .nav-links a:hover, 
-        [data-theme="dark"] .nav-links a.active {
-            color: var(--cyan-accent);
-            background-color: rgba(0, 240, 255, 0.1);
-        }
-
-        /* Tombol Admin Login di Navbar */
-        .btn-admin-nav {
-            background: rgba(94, 0, 195, 0.12);
-            border: 1px solid var(--cyan-accent);
-            color: var(--primary-accent) !important;
-            padding: 0.45rem 1rem !important;
-            border-radius: 20px !important;
-            font-size: 0.85rem !important;
-            cursor: pointer;
-            transition: var(--transition);
-        }
-
-        .btn-admin-nav:hover {
-            background: var(--cyan-accent);
-            color: #000000 !important;
-            box-shadow: 0 0 12px var(--cyan-accent);
-        }
-
-        /* Toggle Mode Gelap */
-        .theme-toggle-btn {
-            background: none;
-            border: 1px solid var(--border-color);
-            padding: 0.5rem;
-            border-radius: 50%;
-            cursor: pointer;
-            color: var(--text-main);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: var(--transition);
-            width: 40px;
-            height: 40px;
-            font-size: 1.1rem;
-        }
-
-        .theme-toggle-btn:hover {
-            background-color: var(--border-color);
-            box-shadow: 0 0 10px var(--cyan-accent);
-        }
-
-        /* Hamburger Toggle Mobile */
-        .menu-toggle {
-            display: none;
-            flex-direction: column;
-            gap: 6px;
-            background: none;
-            border: none;
-            cursor: pointer;
-            z-index: 1001;
-        }
-
-        .menu-toggle span {
-            display: block;
-            width: 26px;
-            height: 3px;
-            background-color: var(--text-main);
-            border-radius: 3px;
-            transition: var(--transition);
-        }
-
-        /* --- Hero Section --- */
-        .hero {
-            position: relative;
-            padding: 10rem 2rem 6rem 2rem;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-        }
-
-        body.admin-active .hero {
-            padding-top: 12rem;
-        }
-
-        .hero-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1.2fr 0.8fr;
-            gap: 4rem;
-            align-items: center;
-        }
-
-        .hero-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 0.45rem 1.2rem;
-            background: rgba(94, 0, 195, 0.1);
-            border: 1px solid var(--cyan-accent);
-            border-radius: 30px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: var(--primary-accent);
-            margin-bottom: 1.5rem;
-            box-shadow: 0 0 15px rgba(0, 240, 255, 0.15);
-        }
-
-        [data-theme="dark"] .hero-badge {
-            color: var(--cyan-accent);
-            background: rgba(0, 240, 255, 0.08);
-            border-color: rgba(0, 240, 255, 0.3);
-        }
-
-        .hero-text h1 {
-            font-size: 3.4rem;
-            font-weight: 800;
-            margin-bottom: 1.5rem;
-            letter-spacing: -1px;
-        }
-
-        .hero-text p {
-            font-size: 1.15rem;
-            color: var(--text-muted);
-            margin-bottom: 2.5rem;
-            max-width: 600px;
-        }
-
-        .hero-actions {
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            padding: 0.9rem 2rem;
-            border-radius: 50px;
-            font-weight: 600;
-            text-decoration: none;
-            transition: var(--transition);
-            gap: 10px;
-            border: none;
-            cursor: pointer;
-            font-size: 1rem;
-        }
-
-        .btn-primary {
-            background: linear-gradient(135deg, var(--primary-purple), var(--primary-accent));
-            color: #ffffff;
-            box-shadow: 0 10px 25px rgba(45, 0, 107, 0.3);
-            border: 1px solid rgba(255, 255, 255, 0.15);
-        }
-
-        .btn-primary:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 15px 35px rgba(94, 0, 195, 0.45), 0 0 20px rgba(0, 240, 255, 0.3);
-        }
-
-        .btn-secondary {
-            background-color: transparent;
-            border: 2px solid var(--border-color);
-            color: var(--text-main);
-        }
-
-        .btn-secondary:hover {
-            background-color: rgba(45, 0, 107, 0.05);
-            transform: translateY(-3px);
-            border-color: var(--cyan-accent);
-            box-shadow: 0 0 15px rgba(0, 240, 255, 0.2);
-        }
-
-        /* --- Animasi Cyber Floating pada Logo Resmi --- */
-        @keyframes logoPulseFloat {
-            0% {
-                transform: translateY(0px);
-                box-shadow: 0 15px 35px rgba(45, 0, 107, 0.25), 0 0 0px rgba(0, 240, 255, 0);
-            }
-            50% {
-                transform: translateY(-10px);
-                box-shadow: 0 25px 45px rgba(45, 0, 107, 0.35), 0 0 30px rgba(0, 240, 255, 0.4);
-            }
-            100% {
-                transform: translateY(0px);
-                box-shadow: 0 15px 35px rgba(45, 0, 107, 0.25), 0 0 0px rgba(0, 240, 255, 0);
-            }
-        }
-
-        .hero-logo-box {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .hero-logo-display {
-            width: 330px;
-            max-width: 100%;
-            height: auto;
-            border-radius: 36px;
-            box-shadow: var(--shadow-lg);
-            border: 3px solid rgba(0, 240, 255, 0.3);
-            display: block;
-            animation: logoPulseFloat 4s ease-in-out infinite;
-            transition: var(--transition);
-            cursor: pointer;
-        }
-
-        .hero-logo-display:hover {
-            transform: scale(1.04) translateY(-12px);
-            box-shadow: 0 30px 55px rgba(45, 0, 107, 0.5), 0 0 40px rgba(0, 240, 255, 0.6);
-            border-color: var(--cyan-accent);
-        }
-
-        /* --- Stats Banner (Cyber Styling) --- */
-        .stats-banner {
-            max-width: 1200px;
-            margin: -4rem auto 4rem auto;
-            background-color: var(--bg-card);
-            border-radius: 24px;
-            padding: 2.5rem;
-            box-shadow: var(--shadow-md);
-            border: 1px solid var(--border-color);
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 2rem;
-            text-align: center;
-            position: relative;
-            z-index: 10;
-        }
-
-        .stat-item h3 {
-            font-size: 2.5rem;
-            color: var(--primary-purple);
-            margin-bottom: 0.25rem;
-        }
-
-        [data-theme="dark"] .stat-item h3 {
-            color: var(--cyan-accent);
-            text-shadow: 0 0 10px rgba(0, 240, 255, 0.3);
-        }
-
-        .stat-item p {
-            color: var(--text-muted);
-            font-weight: 500;
-            font-size: 0.95rem;
-        }
-
-        /* --- Info Grid Resmi Sekolah & Pembina --- */
-        .official-info-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 1.2rem;
-            margin-top: 2.5rem;
-            padding-top: 2rem;
-            border-top: 1px solid var(--border-color);
-        }
-
-        .official-info-card {
-            background: var(--bg-body);
-            border: 1px solid var(--border-color);
-            padding: 1.2rem 1.4rem;
-            border-radius: 18px;
-            transition: var(--transition);
-        }
-
-        .official-info-card:hover {
-            border-color: var(--cyan-accent);
-            box-shadow: 0 0 20px rgba(0, 240, 255, 0.2);
-            transform: translateY(-3px);
-        }
-
-        .official-info-card h4 {
-            font-size: 0.82rem;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 0.4rem;
-        }
-
-        .official-info-card p, .official-info-card a {
-            font-size: 1rem;
-            font-weight: 700;
-            color: var(--text-main);
-            text-decoration: none;
-        }
-
-        .official-info-card a:hover {
-            color: var(--cyan-accent);
-        }
-
-        /* --- Structure / Kepengurusan Section --- */
-        .structure-section {
-            background-color: var(--bg-card);
-            border-top: 1px solid var(--border-color);
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .structure-group-title {
-            text-align: center;
-            margin-bottom: 2rem;
-        }
-
-        .structure-group-title h3 {
-            font-size: 1.3rem;
-            display: inline-block;
-            padding: 0.4rem 1.5rem;
-            background: rgba(94, 0, 195, 0.08);
-            border: 1px solid var(--border-color);
-            border-radius: 30px;
-            color: var(--primary-accent);
-        }
-
-        [data-theme="dark"] .structure-group-title h3 {
-            color: var(--cyan-accent);
-            background: rgba(0, 240, 255, 0.08);
-            border-color: rgba(0, 240, 255, 0.25);
-        }
-
-        .structure-grid {
-            display: grid;
-            gap: 1.8rem;
-        }
-
-        .bph-grid {
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-        }
-
-        .div-leads-grid {
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-        }
-
-        .structure-card {
-            background-color: var(--bg-body);
-            border-radius: 24px;
-            padding: 2rem 1.5rem;
-            border: 1px solid var(--border-color);
-            transition: var(--transition);
-            text-align: center;
-            position: relative;
-        }
-
-        .structure-card:hover {
-            transform: translateY(-6px);
-            box-shadow: var(--shadow-md), 0 0 20px rgba(0, 240, 255, 0.18);
-            border-color: var(--cyan-accent);
-        }
-
-        .struct-role-tag {
-            display: inline-block;
-            font-size: 0.78rem;
-            font-weight: 700;
-            padding: 0.35rem 0.9rem;
-            border-radius: 20px;
-            background: var(--primary-purple);
-            color: #ffffff;
-            margin-bottom: 1rem;
-        }
-
-        .struct-avatar {
-            font-size: 2.5rem;
-            margin-bottom: 0.8rem;
-        }
-
-        .structure-card h4 {
-            font-size: 1.15rem;
-            margin-bottom: 0.3rem;
-            color: var(--text-main);
-            transition: var(--transition);
-        }
-
-        .structure-card p {
-            font-size: 0.88rem;
-            color: var(--text-muted);
-        }
-
-        .div-lead-card {
-            padding: 2rem 1.8rem;
-            text-align: left;
-        }
-
-        .struct-div-badge {
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: var(--primary-accent);
-            margin-bottom: 1.2rem;
-            padding-bottom: 0.8rem;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        [data-theme="dark"] .struct-div-badge {
-            color: var(--cyan-accent);
-        }
-
-        .div-lead-pair {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .lead-item {
-            flex: 1;
-        }
-
-        .lead-item h5 {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            margin-bottom: 0.3rem;
-        }
-
-        .lead-item h4 {
-            font-size: 1rem;
-            font-weight: 700;
-        }
-
-        .lead-divider {
-            width: 1px;
-            height: 45px;
-            background: var(--border-color);
-        }
-
-        /* --- Styling Khusus Mode Edit Admin --- */
-        .editable-active {
-            outline: 2px dashed var(--cyan-accent) !important;
-            padding: 4px 8px;
-            border-radius: 6px;
-            background: rgba(0, 240, 255, 0.1);
-            cursor: text;
-        }
-
-        .editable-active:hover {
-            background: rgba(0, 240, 255, 0.2);
-        }
-
-        .edit-badge {
-            font-size: 0.75rem;
-            color: var(--cyan-accent);
-            margin-left: 6px;
-            font-weight: 400;
-        }
-
-        /* --- Section Umum --- */
-        section {
-            padding: 6rem 2rem;
-        }
-
-        .section-container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .section-header {
-            text-align: center;
-            margin-bottom: 4rem;
-        }
-
-        .section-header h2 {
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .section-header p {
-            color: var(--text-muted);
-            max-width: 600px;
-            margin: 0 auto;
-        }
-
-        /* --- Tentang Kami --- */
-        .about-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            align-items: center;
-        }
-
-        .about-tabs {
-            display: flex;
-            gap: 1rem;
-            margin: 1.5rem 0;
-            border-bottom: 2px solid var(--border-color);
-            padding-bottom: 0.5rem;
-        }
-
-        .tab-btn {
-            background: none;
-            border: none;
-            font-weight: 600;
-            color: var(--text-muted);
-            padding: 0.5rem 1rem;
-            cursor: pointer;
-            transition: var(--transition);
-            position: relative;
-            font-size: 1rem;
-        }
-
-        .tab-btn.active {
-            color: var(--primary-purple);
-        }
-
-        [data-theme="dark"] .tab-btn.active {
-            color: var(--cyan-accent);
-        }
-
-        .tab-btn.active::after {
-            content: '';
-            position: absolute;
-            bottom: -10px;
-            left: 0;
-            width: 100%;
-            height: 3px;
-            background-color: var(--primary-purple);
-            border-radius: 3px;
-            box-shadow: 0 0 10px var(--primary-purple);
-        }
-
-        [data-theme="dark"] .tab-btn.active::after {
-            background-color: var(--cyan-accent);
-            box-shadow: 0 0 10px var(--cyan-accent);
-        }
-
-        .tab-content {
-            display: none;
-            animation: fadeIn 0.4s ease;
-        }
-
-        .tab-content.active {
-            display: block;
-        }
-
-        .list-items {
-            list-style: none;
-            margin-top: 1rem;
-        }
-
-        .list-items li {
-            position: relative;
-            padding-left: 1.6rem;
-            margin-bottom: 0.6rem;
-        }
-
-        .list-items li::before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: var(--cyan-accent);
-            font-weight: 800;
-            background: var(--primary-purple);
-            width: 20px;
-            height: 20px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 0.75rem;
-        }
-
-        /* --- Frame Video dengan Cover Logo Resmi --- */
-        .interactive-frame {
-            position: relative;
-            border-radius: 28px;
-            overflow: hidden;
-            box-shadow: var(--shadow-lg), 0 0 25px rgba(0, 240, 255, 0.15);
-            border: 2px solid var(--border-color);
-            aspect-ratio: 16/9;
-            background: #2d006b;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .interactive-frame img.video-cover-logo {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            opacity: 0.88;
-            transition: transform 0.5s ease, opacity 0.5s ease;
-        }
-
-        .interactive-frame:hover img.video-cover-logo {
-            transform: scale(1.05);
-            opacity: 0.98;
-        }
-
-        .play-btn-wrapper {
-            position: absolute;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            z-index: 5;
-        }
-
-        .play-btn {
-            width: 85px;
-            height: 85px;
-            background: linear-gradient(135deg, #ffffff, #e0e0e0);
-            color: var(--primary-purple);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
-            cursor: pointer;
-            transition: var(--transition);
-            border: none;
-            outline: none;
-            font-size: 1.8rem;
-            padding-left: 5px;
-        }
-
-        .play-pulse {
-            position: absolute;
-            width: 110px;
-            height: 110px;
-            border: 2px solid rgba(0, 240, 255, 0.8);
-            border-radius: 50%;
-            animation: pulse-ring 2s infinite;
-            pointer-events: none;
-        }
-
-        @keyframes pulse-ring {
-            0% { transform: scale(0.8); opacity: 1; }
-            100% { transform: scale(1.5); opacity: 0; }
-        }
-
-        .play-btn:hover {
-            transform: scale(1.12);
-            background: var(--cyan-accent);
-            color: #000000;
-            box-shadow: 0 0 35px var(--cyan-accent);
-        }
-
-        .video-label-badge {
-            position: absolute;
-            bottom: 20px;
-            left: 20px;
-            background: rgba(9, 3, 18, 0.82);
-            backdrop-filter: blur(8px);
-            padding: 0.5rem 1.2rem;
-            border-radius: 30px;
-            color: #ffffff;
-            font-size: 0.85rem;
-            font-weight: 600;
-            border: 1px solid rgba(0, 240, 255, 0.3);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .live-dot {
-            width: 8px;
-            height: 8px;
-            background-color: #00ff88;
-            border-radius: 50%;
-            box-shadow: 0 0 8px #00ff88;
-        }
-
-        /* Modal Overlay Video & Admin */
-        .video-modal-backdrop {
-            position: fixed;
-            inset: 0;
-            background-color: rgba(5, 2, 12, 0.88);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            z-index: 2000;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 2rem;
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.35s ease;
-        }
-
-        .video-modal-backdrop.active {
-            opacity: 1;
-            pointer-events: auto;
-        }
-
-        .video-modal-content {
-            position: relative;
-            width: 100%;
-            max-width: 900px;
-            background: var(--bg-card);
-            border-radius: 28px;
-            overflow: hidden;
-            border: 1px solid var(--border-color);
-            box-shadow: var(--shadow-lg);
-            transform: scale(0.95);
-            transition: transform 0.3s ease;
-        }
-
-        .video-modal-backdrop.active .video-modal-content {
-            transform: scale(1);
-        }
-
-        .video-modal-header {
-            padding: 1.2rem 1.8rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid var(--border-color);
-            background: var(--bg-body);
-        }
-
-        .video-modal-header h3 {
-            font-size: 1.15rem;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .close-modal-btn {
-            background: rgba(255, 255, 255, 0.1);
-            border: none;
-            color: var(--text-main);
-            width: 36px;
-            height: 36px;
-            border-radius: 50%;
-            font-size: 1.2rem;
-            cursor: pointer;
-            transition: var(--transition);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .close-modal-btn:hover {
-            background: #ff3b30;
-            color: #ffffff;
-        }
-
-        .video-player-container {
-            aspect-ratio: 16/9;
-            width: 100%;
-            background: #000;
-            position: relative;
-        }
-
-        .video-player-container video,
-        .video-player-container iframe {
-            width: 100%;
-            height: 100%;
-            border: none;
-        }
-
-        /* --- Divisi Utama --- */
-        .programs {
-            background-color: var(--bg-card);
-            border-top: 1px solid var(--border-color);
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .division-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 2rem;
-        }
-
-        .division-card {
-            background-color: var(--bg-body);
-            border-radius: 26px;
-            padding: 3rem 2rem;
-            transition: var(--transition);
-            border: 1px solid var(--border-color);
-            position: relative;
-            overflow: hidden;
-            z-index: 1;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .division-card::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(135deg, var(--primary-purple) 0%, var(--primary-accent) 100%);
-            opacity: 0;
-            z-index: -1;
-            transition: var(--transition);
-        }
-
-        .division-card:hover {
-            transform: translateY(-8px);
-            box-shadow: var(--shadow-lg), 0 0 25px rgba(0, 240, 255, 0.2);
-            border-color: var(--cyan-accent);
-            color: #ffffff;
-        }
-
-        .division-card:hover::before {
-            opacity: 1;
-        }
-
-        .div-icon {
-            font-size: 3.2rem;
-            margin-bottom: 1.2rem;
-            display: inline-block;
-            transition: var(--transition);
-        }
-
-        .division-card:hover .div-icon {
-            transform: scale(1.15) rotate(6deg);
-        }
-
-        .division-card h3 {
-            font-size: 1.55rem;
-            margin-bottom: 0.8rem;
-        }
-
-        .division-card p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .division-card:hover p {
-            color: rgba(255, 255, 255, 0.92);
-        }
-
-        /* Tombol Gabung Grup WhatsApp Divisi */
-        .btn-wa-group {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            padding: 0.75rem 1.4rem;
-            font-size: 0.9rem;
-            font-weight: 600;
-            color: #ffffff !important;
-            background: linear-gradient(135deg, #25D366, #128C7E);
-            border-radius: 50px;
-            text-decoration: none;
-            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.35);
-            transition: var(--transition);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            width: 100%;
-            margin-top: auto;
-        }
-
-        .btn-wa-group:hover {
-            transform: translateY(-3px) scale(1.02);
-            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.55), 0 0 15px rgba(0, 240, 255, 0.4);
-            background: linear-gradient(135deg, #20bd5a, #0e7367);
-        }
-
-        /* --- Galeri Kegiatan --- */
-        .gallery-filter {
-            display: flex;
-            justify-content: center;
-            gap: 1rem;
-            margin-bottom: 3rem;
-            flex-wrap: wrap;
-        }
-
-        .filter-btn {
-            background-color: var(--bg-card);
-            border: 1px solid var(--border-color);
-            color: var(--text-main);
-            padding: 0.6rem 1.5rem;
-            border-radius: 50px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: var(--transition);
-        }
-
-        .filter-btn:hover, .filter-btn.active {
-            background-color: var(--primary-purple);
-            color: #ffffff;
-            border-color: var(--primary-purple);
-            box-shadow: 0 0 15px rgba(94, 0, 195, 0.3);
-        }
-
-        [data-theme="dark"] .filter-btn:hover, 
-        [data-theme="dark"] .filter-btn.active {
-            background-color: var(--cyan-accent);
-            color: #000000;
-            border-color: var(--cyan-accent);
-            box-shadow: 0 0 15px rgba(0, 240, 255, 0.4);
-        }
-
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-        }
-
-        .gallery-item {
-            background-color: var(--bg-card);
-            border-radius: 20px;
-            overflow: hidden;
-            box-shadow: var(--shadow-sm);
-            border: 1px solid var(--border-color);
-            transition: var(--transition);
-        }
-
-        .gallery-item:hover {
-            transform: translateY(-6px);
-            box-shadow: var(--shadow-md), 0 0 20px rgba(0, 240, 255, 0.15);
-            border-color: var(--cyan-accent);
-        }
-
-        .gallery-img-box {
-            position: relative;
-            overflow: hidden;
-            aspect-ratio: 4/3;
-            background-color: var(--primary-purple);
-        }
-
-        .gallery-img-box img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .gallery-tag {
-            position: absolute;
-            top: 15px;
-            left: 15px;
-            background-color: var(--primary-purple);
-            color: #ffffff;
-            font-size: 0.75rem;
-            font-weight: 700;
-            padding: 0.35rem 0.9rem;
-            border-radius: 30px;
-            border: 1px solid rgba(255, 255, 255, 0.2);
-        }
-
-        .gallery-info {
-            padding: 1.5rem;
-        }
-
-        .gallery-info h4 {
-            font-size: 1.15rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .gallery-info p {
-            font-size: 0.9rem;
-            color: var(--text-muted);
-        }
-
-        /* --- FAQ Accordion --- */
-        .faq-grid {
-            max-width: 800px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-
-        .faq-item {
-            background-color: var(--bg-card);
-            border-radius: 16px;
-            border: 1px solid var(--border-color);
-            overflow: hidden;
-            transition: var(--transition);
-        }
-
-        .faq-question {
-            width: 100%;
-            padding: 1.5rem;
-            background: none;
-            border: none;
-            text-align: left;
-            font-size: 1.1rem;
-            font-weight: 600;
-            color: var(--text-main);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            cursor: pointer;
-        }
-
-        .faq-icon {
-            font-size: 1.5rem;
-            transition: var(--transition);
-            color: var(--primary-accent);
-        }
-
-        .faq-answer {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease-out;
-            padding: 0 1.5rem;
-            color: var(--text-muted);
-        }
-
-        .faq-item.active .faq-answer {
-            padding-bottom: 1.5rem;
-        }
-
-        .faq-item.active .faq-icon {
-            transform: rotate(45deg);
-        }
-
-        /* --- Footer (Cyber Touch + Informasi Resmi Sekolah) --- */
-        footer {
-            background-color: var(--primary-purple);
-            color: #ffffff;
-            padding: 5rem 2rem 2rem 2rem;
-            border-top: 2px solid var(--border-color);
-            position: relative;
-        }
-
-        .footer-grid {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1.4fr 0.8fr 1.4fr;
-            gap: 3.5rem;
-            margin-bottom: 3rem;
-        }
-
-        .footer-brand h3 {
-            font-size: 1.8rem;
-            margin-bottom: 1rem;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .footer-brand p {
-            color: rgba(255, 255, 255, 0.78);
-            margin-bottom: 1.5rem;
-            max-width: 320px;
-        }
-
-        .social-links {
-            display: flex;
-            gap: 1rem;
-            align-items: center;
-        }
-
-        .social-icon {
-            width: 46px;
-            height: 46px;
-            background-color: rgba(255, 255, 255, 0.12);
-            color: #ffffff;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-decoration: none;
-            transition: var(--transition);
-            border: 1px solid rgba(255, 255, 255, 0.15);
-        }
-
-        .social-icon:hover {
-            background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
-            color: #ffffff;
-            transform: translateY(-4px);
-            box-shadow: 0 0 20px rgba(253, 29, 29, 0.5);
-            border-color: transparent;
-        }
-
-        .social-icon svg {
-            width: 22px;
-            height: 22px;
-            fill: currentColor;
-        }
-
-        .footer-links h4 {
-            font-size: 1.2rem;
-            margin-bottom: 1.5rem;
-            position: relative;
-        }
-
-        .footer-links h4::after {
-            content: '';
-            position: absolute;
-            left: 0;
-            bottom: -8px;
-            width: 40px;
-            height: 3px;
-            background-color: var(--cyan-accent);
-            border-radius: 3px;
-            box-shadow: 0 0 8px var(--cyan-accent);
-        }
-
-        .footer-links ul {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 0.8rem;
-        }
-
-        .footer-links a {
-            color: rgba(255, 255, 255, 0.78);
-            text-decoration: none;
-            transition: var(--transition);
-        }
-
-        .footer-links a:hover {
-            color: var(--cyan-accent);
-            padding-left: 5px;
-        }
-
-        .footer-bottom {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding-top: 2rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.12);
-            text-align: center;
-            font-size: 0.9rem;
-            color: rgba(255, 255, 255, 0.65);
-        }
-
-        /* --- Responsif (Mobile Design) --- */
-        @media screen and (max-width: 992px) {
-            .hero-container, .about-grid {
-                grid-template-columns: 1fr;
-                gap: 3rem;
-            }
-
-            .hero-logo-box {
-                order: -1;
-            }
-
-            .stats-banner {
-                grid-template-columns: 1fr;
-                gap: 1.5rem;
-                margin-top: 2rem;
-            }
-
-            .footer-grid {
-                grid-template-columns: 1fr;
-                gap: 2.5rem;
-            }
-        }
-
-        @media screen and (max-width: 768px) {
-            .nav-links {
-                position: fixed;
-                top: 70px;
-                right: -100%;
-                width: 100%;
-                height: calc(100vh - 70px);
-                background-color: var(--bg-card);
-                flex-direction: column;
-                justify-content: flex-start;
-                padding-top: 3rem;
-                gap: 2rem;
-                transition: var(--transition);
-                box-shadow: 0 15px 15px rgba(0,0,0,0.1);
-            }
-
-            .nav-links.active {
-                right: 0;
-            }
-
-            .menu-toggle {
-                display: flex;
-            }
-
-            .menu-toggle.active span:nth-child(1) {
-                transform: rotate(45deg) translate(6px, 6px);
-            }
-
-            .menu-toggle.active span:nth-child(2) {
-                opacity: 0;
-            }
-
-            .menu-toggle.active span:nth-child(3) {
-                transform: rotate(-45deg) translate(6px, -6px);
-            }
-
-            .hero-text h1 {
-                font-size: 2.5rem;
-            }
-
-            .div-lead-pair {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 0.8rem;
-            }
-
-            .lead-divider {
-                width: 100%;
-                height: 1px;
-            }
-
-            .admin-bar-container {
-                flex-direction: column;
-                gap: 8px;
-                text-align: center;
-            }
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(12px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-    
-        /* ============================================================== */
-        /* --- SECTION FORMULIR PENDAFTARAN ONLINE (GLASSMORPHISM NEON) -- */
-        /* ============================================================== */
-        .registration-section {
-            padding: 6.5rem 1.5rem;
-            position: relative;
-            background: #0a0a0f;
-            color: #e2e8f0;
-            overflow: hidden;
-            border-top: 1px solid rgba(168, 85, 247, 0.25);
-            border-bottom: 1px solid rgba(6, 182, 212, 0.25);
-        }
-
-        .registration-section::before {
-            content: '';
-            position: absolute;
-            top: -120px;
-            left: -120px;
-            width: 450px;
-            height: 450px;
-            background: radial-gradient(circle, rgba(168, 85, 247, 0.25) 0%, transparent 70%);
-            border-radius: 50%;
-            filter: blur(80px);
-            pointer-events: none;
-            animation: pulse-ring 6s infinite alternate ease-in-out;
-        }
-
-        .registration-section::after {
-            content: '';
-            position: absolute;
-            bottom: -120px;
-            right: -120px;
-            width: 450px;
-            height: 450px;
-            background: radial-gradient(circle, rgba(6, 182, 212, 0.22) 0%, transparent 70%);
-            border-radius: 50%;
-            filter: blur(80px);
-            pointer-events: none;
-            animation: pulse-ring 7s infinite alternate-reverse ease-in-out;
-        }
-
-        .reg-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr 1.15fr;
-            gap: 4rem;
-            align-items: center;
-            position: relative;
-            z-index: 2;
-        }
-
-        .reg-info-col {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-
-        .reg-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 0.45rem 1.1rem;
-            background: rgba(168, 85, 247, 0.12);
-            color: #c084fc;
-            border: 1px solid rgba(168, 85, 247, 0.35);
-            border-radius: 50px;
-            font-size: 0.85rem;
-            font-weight: 700;
-            letter-spacing: 0.5px;
-            width: fit-content;
-        }
-
-        .reg-badge-dot {
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background-color: #ec4899;
-            box-shadow: 0 0 10px #ec4899;
-        }
-
-        .reg-info-col h2 {
-            font-size: 2.8rem;
-            font-weight: 800;
-            line-height: 1.15;
-            color: #ffffff;
-            font-family: 'Outfit', sans-serif;
-        }
-
-        .reg-info-col p.reg-lead {
-            font-size: 1.05rem;
-            color: #94a3b8;
-            line-height: 1.7;
-        }
-
-        .reg-features {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1rem;
-            margin-top: 0.5rem;
-        }
-
-        .reg-feature-item {
-            background: rgba(18, 18, 28, 0.7);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 16px;
-            padding: 1rem 1.2rem;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            transition: all 0.3s ease;
-        }
-
-        .reg-feature-item:hover {
-            border-color: rgba(168, 85, 247, 0.4);
-            transform: translateY(-2px);
-        }
-
-        .reg-feature-icon {
-            width: 36px;
-            height: 36px;
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-            background: rgba(168, 85, 247, 0.15);
-            color: #c084fc;
-        }
-
-        .reg-feature-text {
-            font-size: 0.88rem;
-            font-weight: 600;
-            color: #e2e8f0;
-        }
-
-        .reg-stats-mini {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1rem;
-            padding-top: 1.5rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .reg-stat-mini h4 {
-            font-size: 1.8rem;
-            font-weight: 800;
-            color: #ffffff;
-            font-family: 'Outfit', sans-serif;
-        }
-
-        .reg-stat-mini p {
-            font-size: 0.8rem;
-            color: #94a3b8;
-            margin-top: 2px;
-        }
-
-        /* --- Kartu Formulir Glassmorphism --- */
-        .reg-card {
-            background: rgba(22, 18, 38, 0.78);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6), 0 0 35px rgba(168, 85, 247, 0.18);
-            border-radius: 28px;
-            padding: 2.5rem;
-            position: relative;
-        }
-
-        .reg-card-glow {
-            position: absolute;
-            inset: -4px;
-            background: linear-gradient(135deg, rgba(168, 85, 247, 0.3), rgba(236, 72, 153, 0.2), rgba(6, 182, 212, 0.3));
-            border-radius: 32px;
-            filter: blur(20px);
-            z-index: -1;
-            opacity: 0.5;
-            pointer-events: none;
-        }
-
-        .reg-card-header {
-            margin-bottom: 1.8rem;
-        }
-
-        .reg-card-header h3 {
-            font-size: 1.65rem;
-            font-weight: 800;
-            color: #ffffff;
-            margin-bottom: 0.3rem;
-            font-family: 'Outfit', sans-serif;
-        }
-
-        .reg-card-header p {
-            font-size: 0.88rem;
-            color: #94a3b8;
-        }
-
-        .reg-form {
-            display: flex;
-            flex-direction: column;
-            gap: 1.15rem;
-        }
-
-        .reg-input-group {
-            display: flex;
-            flex-direction: column;
-            gap: 0.45rem;
-        }
-
-        .reg-input-row {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1rem;
-        }
-
-        .reg-label {
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: #cbd5e1;
-        }
-
-        .reg-req {
-            color: #ec4899;
-            font-weight: 700;
-        }
-
-        .reg-input-wrapper {
-            position: relative;
-            display: flex;
-            align-items: center;
-        }
-
-        .reg-input-icon {
-            position: absolute;
-            left: 1rem;
-            color: #64748b;
-            width: 18px;
-            height: 18px;
-            pointer-events: none;
-        }
-
-        .reg-input {
-            width: 100%;
-            padding: 0.82rem 1rem 0.82rem 2.85rem;
-            background-color: rgba(10, 8, 20, 0.88);
-            border: 1px solid rgba(168, 85, 247, 0.28);
-            border-radius: 12px;
-            color: #f8fafc;
-            font-size: 0.9rem;
-            outline: none;
-            transition: all 0.25s ease;
-            font-family: inherit;
-        }
-
-        .reg-input::placeholder {
-            color: #64748b;
-        }
-
-        .reg-input:focus {
-            border-color: #a855f7;
-            box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.28);
-            background-color: rgba(14, 10, 28, 0.95);
-        }
-
-        .reg-select {
-            appearance: none;
-            -webkit-appearance: none;
-            cursor: pointer;
-            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%23a855f7' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
-            background-position: right 1rem center;
-            background-repeat: no-repeat;
-            background-size: 1.4em 1.4em;
-            padding-right: 2.5rem;
-        }
-
-        .reg-select option {
-            background-color: #121020;
-            color: #f1f5f9;
-        }
-
-        .reg-textarea {
-            width: 100%;
-            padding: 0.85rem 1rem;
-            background-color: rgba(10, 8, 20, 0.88);
-            border: 1px solid rgba(168, 85, 247, 0.28);
-            border-radius: 12px;
-            color: #f8fafc;
-            font-size: 0.9rem;
-            outline: none;
-            transition: all 0.25s ease;
-            resize: none;
-            font-family: inherit;
-        }
-
-        .reg-textarea::placeholder {
-            color: #64748b;
-        }
-
-        .reg-textarea:focus {
-            border-color: #a855f7;
-            box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.28);
-            background-color: rgba(14, 10, 28, 0.95);
-        }
-
-        .reg-btn-submit {
-            margin-top: 0.5rem;
-            width: 100%;
-            padding: 1rem 1.5rem;
-            background: linear-gradient(135deg, #a855f7, #ec4899);
-            border: none;
-            border-radius: 14px;
-            color: #ffffff;
-            font-weight: 700;
-            font-size: 1rem;
-            cursor: pointer;
-            box-shadow: 0 10px 25px rgba(168, 85, 247, 0.35);
-            transition: all 0.3s ease;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            font-family: inherit;
-        }
-
-        .reg-btn-submit:hover:not(:disabled) {
-            transform: translateY(-2px);
-            box-shadow: 0 14px 30px rgba(236, 72, 153, 0.45);
-        }
-
-        .reg-btn-submit:disabled {
-            opacity: 0.75;
-            cursor: not-allowed;
-        }
-
-        .spin-icon {
-            animation: spin 1s linear infinite;
-        }
-
-        @keyframes spin {
-            100% { transform: rotate(360deg); }
-        }
-
-        .reg-alert {
-            margin-top: 1.3rem;
-            padding: 1.1rem 1.3rem;
-            border-radius: 14px;
-            display: none;
-            align-items: flex-start;
-            gap: 12px;
-            font-size: 0.9rem;
-            line-height: 1.5;
-            animation: fadeIn 0.4s ease;
-        }
-
-        .reg-alert-success {
-            background: rgba(16, 185, 129, 0.12);
-            border: 1px solid rgba(16, 185, 129, 0.4);
-            color: #34d399;
-        }
-
-        .reg-alert-error {
-            background: rgba(244, 63, 94, 0.12);
-            border: 1px solid rgba(244, 63, 94, 0.4);
-            color: #fb7185;
-        }
-
-        @media (max-width: 992px) {
-            .reg-container {
-                grid-template-columns: 1fr;
-                gap: 3rem;
-            }
-            .reg-info-col {
-                text-align: center;
-                align-items: center;
-            }
-            .reg-info-col h2 {
-                font-size: 2.2rem;
-            }
-            .reg-features {
-                width: 100%;
-                max-width: 480px;
-            }
-            .reg-stats-mini {
-                width: 100%;
-                max-width: 480px;
-            }
-        }
-
-        @media (max-width: 640px) {
-            .reg-input-row {
-                grid-template-columns: 1fr;
-                gap: 1.15rem;
-            }
-            .reg-features {
-                grid-template-columns: 1fr;
-            }
-            .reg-card {
-                padding: 1.8rem 1.4rem;
-            }
-        }
-
-    </style>
-
-
+  }
+  </script>
 </head>
 <body>
 
-    <!-- ========================================== -->
-    <!-- BAR KONTROL ADMIN (MODE EDITING LOGGED-IN)  -->
-    <!-- ========================================== -->
-    <div class="admin-top-bar" id="adminTopBar" style="display:none;">
-        <div class="admin-bar-container">
-            <span>⚡ <strong>Mode Admin Aktif:</strong> Anda dapat mengedit nama pengurus secara langsung pada teks.</span>
-            <div class="admin-bar-actions">
-                <button class="btn-admin-save" onclick="saveStructureChanges()">💾 Simpan Perubahan</button>
-                <button class="btn-admin-logout" onclick="logoutAdmin()">🚪 Logout Admin</button>
-            </div>
-        </div>
+  <!-- Announcement Bar Dinamis (Diatur oleh Admin CMS) -->
+  <div id="announcementBar" class="announcement-bar" hidden>
+    <div class="announcement-bar-inner">
+      <span id="announcementText">Pengumuman Resmi ITC SMAN 1 Rengasdengklok</span>
+      <a id="announcementLink" href="#pendaftaran" class="announcement-link">Lihat Detail</a>
     </div>
+  </div>
 
-    <!-- ========================================== -->
-    <!-- NAVIGATION BAR                             -->
-    <!-- ========================================== -->
-    <header id="header">
-        <div class="nav-container">
-            <a href="#" class="nav-logo" aria-label="Beranda ITC">
-                <div class="logo-img-wrapper">
-                    <!-- Logo Resmi IT Club -->
-                    <img src="assets/itc_official_logo.svg" alt="Logo Resmi IT Club SMAN 1 Rengasdengklok" width="44" height="44" decoding="async">
-                </div>
-                <span>ITC <span style="color: var(--primary-accent)">SMAN 1 Rengasdengklok</span></span>
-            </a>
-            
-            <!-- [DIUBAH] Navigasi yang bersih tanpa duplikasi dan tanpa tombol admin publik -->
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#beranda" class="active">Beranda</a></li>
-                <li><a href="#tentang">Tentang Kami</a></li>
-                <li><a href="#pengurus">Kepengurusan</a></li>
-                <li><a href="#program">Divisi</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="#kegiatan">Kegiatan</a></li>
-                <li><a href="#faq">FAQ</a></li>
-                <li><a href="#pendaftaran" class="btn btn-primary" style="background: linear-gradient(135deg, #a855f7, #ec4899); border:none; color: #fff; padding: 0.6rem 1.4rem; border-radius: 50px; font-weight: 600; box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);">Daftar Online 🚀</a></li>
-                <li>
-                    <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Mode Gelap/Terang">
-                        <span id="themeIcon">🌙</span>
-                    </button>
-                </li>
-            </ul>
-
-            <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu Navigasi">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+  <!-- [A] Sticky Clean White Navbar (Opsi B: Tanpa #themeToggle) -->
+  <header id="header">
+    <nav class="nav-container" aria-label="Navigasi Utama">
+      <a href="#beranda" class="nav-logo">
+        <div class="logo-img-wrapper">
+          <img src="assets/itc_official_logo.svg" data-cms="itc-logo" alt="Logo Resmi ITC SMAN 1 Rengasdengklok" width="38" height="38">
         </div>
-    </header>
-
-    <!-- ========================================== -->
-    <!-- HERO SECTION                               -->
-    <!-- ========================================== -->
-    <section id="beranda" class="hero">
-        <div class="hero-container">
-            <div class="hero-text">
-                <div class="hero-badge">
-                    <span>⚡ Ekstrakurikuler Teknologi Terdepan</span>
-                </div>
-                <h1><span class="gradient-text">Eksplorasi Teknologi,</span><br>Wujudkan Generasi Digital</h1>
-                <p>Kembangkan keterampilan masa depan di Information Technology Club (ITC) SMA Negeri 1 Rengasdengklok. Belajar programming, desain grafis, dan administrasi digital secara hands-on.</p>
-                <div class="hero-actions">
-                    <a href="#pendaftaran" class="btn btn-primary" style="background: linear-gradient(135deg, #a855f7, #ec4899); border:none; box-shadow: 0 4px 20px rgba(168, 85, 247, 0.45); font-weight:700;">Daftar Sekarang 🚀</a>
-                    <a href="#program" class="btn btn-secondary">Lihat Divisi</a>
-                    <a href="#kontak" class="btn btn-secondary" style="border-color: rgba(255,255,255,0.2);">Hubungi Kami</a>
-                </div>
-            </div>
-
-            <!-- Tampilan Logo Resmi Utama Beranimasi Floating Subtle Glow -->
-            <div class="hero-logo-box">
-                <img src="assets/itc_official_logo.svg" alt="Logo Resmi IT Club SMAN 1 Rengasdengklok" class="hero-logo-display" width="330" height="330" fetchpriority="high" decoding="async" title="Logo Resmi IT Club SMAN 1 Rengasdengklok">
-            </div>
+        <div class="nav-brand-text">
+          <span class="nav-brand-title" id="cmsOrgName">IT CLUB</span>
+          <span class="nav-brand-sub">SMAN 1 RENGASDENGKLOK</span>
         </div>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#beranda" class="active">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#program">Divisi</a>
+        <a href="#pengurus">Kepengurusan</a>
+        <a href="#kegiatan">Kegiatan</a>
+        <a href="#faq">FAQ</a>
+        <a href="blog.html">Artikel</a>
+        <a href="#pendaftaran" class="nav-cta-mobile">Gabung Sekarang &rarr;</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="#pendaftaran" class="nav-cta-btn">Gabung Sekarang &rarr;</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka Menu Navigasi" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- [B] Hero Section: Dark Obsidian (#080A12) + Grid + Monochrome School Building -->
+    <section class="hero" id="beranda">
+      <div class="hero-container">
+        <div class="hero-text">
+          <div class="hero-badge-row">
+            <div class="hero-badge" id="cmsHeroBadge">IT CLUB SMAN 1 RENGASDENGKLOK</div>
+            <div class="period-pill" id="activePeriodBadge">Periode Kepengurusan 2026/2027</div>
+          </div>
+
+          <h1>
+            <span id="cmsHeroTitle1">EKSPLORASI TEKNOLOGI,</span><br>
+            <span class="hero-accent-line" id="cmsHeroTitle2">WUJUDKAN GENERASI DIGITAL</span>
+          </h1>
+
+          <p class="hero-lead" id="cmsHeroDesc">
+            Kembangkan keterampilan masa depan di Information Technology Club (ITC) SMA Negeri 1 Rengasdengklok. Belajar programming, desain grafis, dan administrasi digital secara hands-on.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#program" class="btn btn-primary">Mulai Jelajah &rarr;</a>
+            <a href="#tentang" class="btn btn-hero-secondary">Pelajari Lebih Lanjut</a>
+          </div>
+
+          <div class="stats-banner" id="statsBanner">
+            <div class="stat-item">
+              <span class="stat-icon-box" aria-hidden="true">&#8862;</span>
+              <div class="stat-meta">
+                <p class="stat-number counter" data-target="3">3</p>
+                <p class="stat-label">Divisi Spesialisasi</p>
+              </div>
+            </div>
+            <div class="stat-item">
+              <span class="stat-icon-box" aria-hidden="true">&#9673;</span>
+              <div class="stat-meta">
+                <p class="stat-number counter" data-target="150">150+</p>
+                <p class="stat-label">Alumni Aktif</p>
+              </div>
+            </div>
+            <div class="stat-item">
+              <span class="stat-icon-box" aria-hidden="true">&#10022;</span>
+              <div class="stat-meta">
+                <p class="stat-number counter" data-target="15">15+</p>
+                <p class="stat-label">Proyek &amp; Karya</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Gedung SMAN 1 Rengasdengklok Monokrom/Tint Indigo Halus -->
+        <div class="hero-visual-panel">
+          <div class="hero-facade-placeholder" role="region" aria-label="Area Visual Gedung SMAN 1 Rengasdengklok">
+            <svg class="hero-facade-svg" viewBox="0 0 560 440" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="560" height="440" fill="#0B1120"/>
+              <path d="M0 360H560V440H0V360Z" fill="#080A12"/>
+              <rect x="64" y="108" width="432" height="252" fill="#131B36" stroke="rgba(255,255,255,0.14)" stroke-width="1.5"/>
+              <rect x="44" y="92" width="472" height="22" rx="3" fill="#1E293B"/>
+              <rect x="190" y="136" width="180" height="46" rx="4" fill="#080A12" stroke="rgba(129,140,248,0.4)" stroke-width="1"/>
+              <text x="280" y="156" text-anchor="middle" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">SMAN 1</text>
+              <text x="280" y="173" text-anchor="middle" fill="#818CF8" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">RENGASDENGKLOK</text>
+              <g fill="#080A12" stroke="rgba(255,255,255,0.1)">
+                <rect x="88" y="140" width="38" height="46" rx="2"/><rect x="136" y="140" width="38" height="46" rx="2"/>
+                <rect x="386" y="140" width="38" height="46" rx="2"/><rect x="434" y="140" width="38" height="46" rx="2"/>
+                <rect x="88" y="212" width="38" height="52" rx="2"/><rect x="136" y="212" width="38" height="52" rx="2"/>
+                <rect x="200" y="212" width="72" height="52" rx="2"/><rect x="288" y="212" width="72" height="52" rx="2"/>
+                <rect x="386" y="212" width="38" height="52" rx="2"/><rect x="434" y="212" width="38" height="52" rx="2"/>
+                <rect x="88" y="286" width="86" height="54" rx="2"/><rect x="386" y="286" width="86" height="54" rx="2"/>
+              </g>
+              <rect x="224" y="284" width="112" height="76" fill="#080A12" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+              <rect x="252" y="298" width="56" height="62" fill="#131B36"/>
+              <line x1="280" y1="298" x2="280" y2="360" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+            </svg>
+            <div class="hero-facade-mask" aria-hidden="true"></div>
+            <div class="hero-facade-caption">
+              <div class="school-logo-chip" id="schoolLogoBadge">
+                <img src="assets/sman1_rengasdengklok_logo.jpg" data-cms="school-logo" id="schoolLogoImg" alt="Logo Resmi SMAN 1 Rengasdengklok" width="26" height="26">
+                <span>SMA Negeri 1 Rengasdengklok</span>
+              </div>
+              <span class="hero-placeholder-tag">Visual Monokrom Gedung Sekolah</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- ========================================== -->
-    <!-- STATISTIK BANNER                           -->
-    <!-- ========================================== -->
-    <div class="stats-banner">
-        <div class="stat-item">
-            <h3 class="counter" data-target="3">0</h3>
-            <p>Divisi Spesialisasi</p>
-        </div>
-        <div class="stat-item">
-            <h3 class="counter" data-target="150">0</h3>
-            <p>Alumni Sukses</p>
-        </div>
-        <div class="stat-item">
-            <h3 class="counter" data-target="15">0</h3>
-            <p>Penghargaan & Karya</p>
-        </div>
-    </div>
+    <!-- [C] Tentang ITC: Editorial Split 3 Kolom Asimetris (#F4F6FA) -->
+    <section id="tentang" class="section-band surface-slate">
+      <div class="section-container">
+        <div class="about-swiss-grid">
+          <!-- Kolom Kiri -->
+          <div class="about-intro-col">
+            <div>
+              <span class="section-eyebrow-pill">Tentang ITC</span>
+              <h2 class="section-title" id="cmsAboutSubtitle">Membangun Skill Teknologi Praktis Sejak Bangku Sekolah</h2>
+              <p class="section-subtitle" id="cmsAboutDesc">
+                ITC SMAN 1 Rengasdengklok adalah komunitas belajar yang dirancang khusus untuk memfasilitasi siswa-siswi mengeksplorasi dunia software development, desain grafis, dan produktivitas perkantoran profesional.
+              </p>
+            </div>
+            <div class="about-intro-actions">
+              <a href="#pengurus" class="btn btn-primary">Lihat Kepengurusan &rarr;</a>
+              <button type="button" id="openVideoBtn" class="btn btn-secondary">&#9654; Tonton Profil Lab</button>
+            </div>
+          </div>
 
-    <!-- ========================================== -->
-    <!-- TENTANG KAMI SECTION                       -->
-    <!-- ========================================== -->
-    <section id="tentang">
-        <div class="section-container">
-            <div class="about-grid">
-                <div class="about-text">
-                    <span style="font-weight: 700; color: var(--primary-accent); letter-spacing: 2px; text-transform: uppercase;">Pintu Gerbang Karir IT Anda</span>
-                    <h2 style="font-size: 2.2rem; margin: 0.5rem 0 1.5rem 0;">Membangun Skill Teknologi Praktis Sejak Bangku Sekolah</h2>
-                    <p style="color: var(--text-muted); margin-bottom: 1.5rem;">ITC SMAN 1 Rengasdengklok adalah komunitas belajar yang dirancang khusus untuk memfasilitasi siswa-siswi mengeksplorasi dunia software development, desain grafis, dan fungsionalitas perkantoran profesional.</p>
-                    
-                    <div class="about-tabs">
-                        <button class="tab-btn active" onclick="switchTab(event, 'visi')">Visi</button>
-                        <button class="tab-btn" onclick="switchTab(event, 'misi')">Misi</button>
-                        <button class="tab-btn" onclick="switchTab(event, 'sejarah')">Nilai Utama</button>
-                    </div>
-
-                    <div id="visi" class="tab-content active">
-                        <p>Menjadi pusat inovasi dan wadah terdepan bagi siswa dalam memahami, mengembangkan, dan memanfaatkan teknologi informasi untuk memberikan dampak positif bagi lingkungan sekolah dan masyarakat.</p>
-                    </div>
-                    
-                    <div id="misi" class="tab-content">
-                        <ul class="list-items">
-                            <li>Menyelenggarakan pelatihan IT terstruktur & up-to-date setiap minggu.</li>
-                            <li>Mengembangkan kreativitas melalui project-based learning yang nyata.</li>
-                            <li>Mempersiapkan anggota mengikuti kompetisi IT tingkat daerah maupun nasional.</li>
-                            <li>Menciptakan ekosistem kolaborasi yang asik dan supportif.</li>
-                        </ul>
-                    </div>
-
-                    <div id="sejarah" class="tab-content">
-                        <ul class="list-items">
-                            <li><strong>Kolaboratif:</strong> Belajar bersama tanpa membeda-bedakan kemampuan awal.</li>
-                            <li><strong>Praktis:</strong> Mengutamakan praktek langsung (Hands-on Lab) daripada sekadar teori.</li>
-                            <li><strong>Adaptif:</strong> Selalu memperbarui kurikulum belajar sesuai industri terkini.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Frame Video dengan Cover Thumbnail Logo Resmi -->
-                <div class="interactive-frame" id="videoFrame">
-                    <img src="assets/itc_official_logo.svg" alt="Cover Video Profil ITC SMAN 1 Rengasdengklok" class="video-cover-logo" width="600" height="600" loading="lazy" decoding="async">
-                    <div class="play-btn-wrapper">
-                        <div class="play-pulse"></div>
-                        <button class="play-btn" onclick="openVideoModal()" aria-label="Putar Video Profil ITC">▶</button>
-                    </div>
-                    <div class="video-label-badge">
-                        <span class="live-dot"></span>
-                        <span>Video Profil ITC SMAN 1 Rengasdengklok</span>
-                    </div>
-                </div>
+          <!-- Kolom Tengah: Kartu Putih Grid 2x2 + Visi/Misi Tabs -->
+          <div class="about-stats-card">
+            <div class="about-grid-2x2" aria-label="Ringkasan Data Organisasi">
+              <div class="about-cell-2x2">
+                <div class="about-cell-num">3 Divisi</div>
+                <div class="about-cell-label">Jalur Spesialisasi IT</div>
+              </div>
+              <div class="about-cell-2x2">
+                <div class="about-cell-num">150+</div>
+                <div class="about-cell-label">Alumni &amp; Anggota</div>
+              </div>
+              <div class="about-cell-2x2">
+                <div class="about-cell-num">20237379</div>
+                <div class="about-cell-label">NPSN Sekolah</div>
+              </div>
+              <div class="about-cell-2x2">
+                <div class="about-cell-num">Akreditasi A</div>
+                <div class="about-cell-label">SMAN 1 Rengasdengklok</div>
+              </div>
             </div>
 
-            <!-- Grid Informasi Resmi Ekstrakurikuler & Sekolah -->
-            <div class="official-info-grid">
-                <div class="official-info-card">
-                    <h4>👤 Pembina Ekstrakurikuler</h4>
-                    <p id="name-pembina" data-role="pembina">Yakub, S.Kom.</p>
-                </div>
-                <div class="official-info-card">
-                    <h4>🏫 Akreditasi Sekolah</h4>
-                    <p style="color: #00ff88;">Akreditasi A</p>
-                </div>
-                <div class="official-info-card">
-                    <h4>🔢 NPSN Sekolah</h4>
-                    <p>20237379</p>
-                </div>
-                <div class="official-info-card">
-                    <h4>🌐 Situs Resmi Sekolah</h4>
-                    <a href="http://sman1rengasdengklok.sch.id" target="_blank" rel="noopener noreferrer">sman1rengasdengklok.sch.id 🔗</a>
-                </div>
-            </div>
-        </div>
-    </section>
+            <div>
+              <div class="about-tabs" role="tablist" aria-label="Informasi Organisasi">
+                <button class="tab-btn active" type="button" data-tab="visi" role="tab" aria-selected="true">Visi Kami</button>
+                <button class="tab-btn" type="button" data-tab="misi" role="tab" aria-selected="false">Misi</button>
+                <button class="tab-btn" type="button" data-tab="sejarah" role="tab" aria-selected="false">Nilai Budaya</button>
+              </div>
 
-    <!-- ========================================== -->
-    <!-- STRUKTUR KEPENGURUSAN SECTION              -->
-    <!-- ========================================== -->
-    <section id="pengurus" class="structure-section">
-        <div class="section-container">
-            <div class="section-header">
-                <h2>Struktur Kepengurusan ITC</h2>
-                <p>Mengenal jajaran pimpinan dan tim pengurus Information Technology Club (ITC) SMA Negeri 1 Rengasdengklok.</p>
-            </div>
+              <div class="tab-content active" id="visi" style="margin-top: 0.9rem;">
+                <p id="cmsVisionText">Menjadi pusat inovasi dan wadah terdepan bagi siswa dalam memahami, mengembangkan, dan memanfaatkan teknologi informasi untuk memberikan dampak positif bagi lingkungan sekolah dan masyarakat.</p>
+              </div>
 
-            <!-- BPH (Badan Pengurus Harian) -->
-            <div class="structure-group-title">
-                <h3>👑 Badan Pengurus Harian (BPH)</h3>
-            </div>
-            
-            <div class="structure-grid bph-grid">
-                <div class="structure-card">
-                    <div class="struct-role-tag">Ketua ITC</div>
-                    <div class="struct-avatar">👑</div>
-                    <h4 id="name-ketua-itc" data-role="ketua_itc">JIDAN HAIKAL AKBAR</h4>
-                    <p>Ketua Umum ITC SMAN 1 Rengasdengklok</p>
-                </div>
-                
-                <div class="structure-card">
-                    <div class="struct-role-tag">Wakil Ketua ITC</div>
-                    <div class="struct-avatar">🎖️</div>
-                    <h4 id="name-wakil-itc" data-role="wakil_itc">DAVINA AGNI ALIYANTI DARMAWAN</h4>
-                    <p>Wakil Ketua Umum ITC</p>
-                </div>
-
-                <div class="structure-card">
-                    <div class="struct-role-tag">Sekretaris</div>
-                    <div class="struct-avatar">📝</div>
-                    <h4 id="name-sekretaris" data-role="sekretaris">REIVANO</h4>
-                    <p>Sekretaris Eksekutif</p>
-                </div>
-
-                <div class="structure-card">
-                    <div class="struct-role-tag">Bendahara</div>
-                    <div class="struct-avatar">💰</div>
-                    <h4 id="name-bendahara" data-role="bendahara">DAVINA AGNI ALIYANTI DARMAWAN</h4>
-                    <p>Bendahara Keuangan</p>
-                </div>
-            </div>
-
-            <!-- Kepala & Wakil Divisi -->
-            <div class="structure-group-title" style="margin-top: 3.5rem;">
-                <h3>🚀 Pimpinan Divisi Spesialisasi</h3>
-            </div>
-
-            <div class="structure-grid div-leads-grid">
-                <!-- Divisi Programming -->
-                <div class="structure-card div-lead-card">
-                    <div class="struct-div-badge">💻 Divisi Programming</div>
-                    <div class="div-lead-pair">
-                        <div class="lead-item">
-                            <h5>Ketua Divisi</h5>
-                            <h4 id="name-ketua-prog" data-role="ketua_prog">AISYA SOPIYA RANI</h4>
-                        </div>
-                        <div class="lead-divider"></div>
-                        <div class="lead-item">
-                            <h5>Wakil Ketua</h5>
-                            <h4 id="name-wakil-prog" data-role="wakil_prog">-</h4>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Divisi Office -->
-                <div class="structure-card div-lead-card">
-                    <div class="struct-div-badge">📊 Divisi Office Professional</div>
-                    <div class="div-lead-pair">
-                        <div class="lead-item">
-                            <h5>Ketua Divisi</h5>
-                            <h4 id="name-ketua-office" data-role="ketua_office">KARINA DETIA RAHMAN</h4>
-                        </div>
-                        <div class="lead-divider"></div>
-                        <div class="lead-item">
-                            <h5>Wakil Ketua</h5>
-                            <h4 id="name-wakil-office" data-role="wakil_office">RESA APRILIA</h4>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Divisi Desain Grafis -->
-                <div class="structure-card div-lead-card">
-                    <div class="struct-div-badge">🎨 Divisi Desain Grafis & UI/UX</div>
-                    <div class="div-lead-pair">
-                        <div class="lead-item">
-                            <h5>Ketua Divisi</h5>
-                            <h4 id="name-ketua-desain" data-role="ketua_desain">REIVANO FERNALTA</h4>
-                        </div>
-                        <div class="lead-divider"></div>
-                        <div class="lead-item">
-                            <h5>Wakil Ketua</h5>
-                            <h4 id="name-wakil-desain" data-role="wakil_desain">-</h4>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- MODAL OVERLAY LOGIN ADMIN                  -->
-    <!-- ========================================== -->
-    <div class="video-modal-backdrop" id="adminModal">
-        <div class="video-modal-content" style="max-width: 440px; padding: 2.2rem;">
-            <div class="video-modal-header" style="border:none; padding:0 0 1rem 0; background:transparent;">
-                <h3 style="font-size: 1.3rem;">🔐 Login Admin Pengurus</h3>
-                <button class="close-modal-btn" onclick="closeAdminModal()" aria-label="Tutup Login Modal">✕</button>
-            </div>
-            <p style="color: var(--text-muted); font-size: 0.88rem; margin-bottom: 1.5rem;">Silakan masuk menggunakan akun resmi pengurus untuk mengubah nama kepengurusan secara langsung.</p>
-            <form id="adminLoginForm" onsubmit="handleAdminLogin(event)">
-                <div style="margin-bottom: 1.2rem;">
-                    <label style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Email Admin</label>
-                    <input type="email" id="adminEmailInput" required placeholder="admin@itc-sman1rdk.sch.id" style="width:100%; padding:0.85rem 1rem; border-radius:12px; border:1px solid var(--border-color); background:var(--bg-body); color:var(--text-main); outline:none;">
-                </div>
-                <div style="margin-bottom: 1.8rem;">
-                    <label style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem;">Password</label>
-                    <input type="password" id="adminPasswordInput" required placeholder="••••••••" style="width:100%; padding:0.85rem 1rem; border-radius:12px; border:1px solid var(--border-color); background:var(--bg-body); color:var(--text-main); outline:none;">
-                </div>
-                <button type="submit" class="btn btn-primary" style="width:100%; border-radius:12px;">Masuk Mode Edit Admin 🔑</button>
-            </form>
-        </div>
-    </div>
-
-    <!-- ========================================== -->
-    <!-- MODAL OVERLAY PLAYER VIDEO PROFIL          -->
-    <!-- ========================================== -->
-    <div class="video-modal-backdrop" id="videoModal">
-        <div class="video-modal-content">
-            <div class="video-modal-header">
-                <h3><span>🎥</span> Video Profil ITC SMAN 1 Rengasdengklok</h3>
-                <button class="close-modal-btn" onclick="closeVideoModal()" aria-label="Tutup Video">✕</button>
-            </div>
-            <div class="video-player-container" id="videoPlayerBox">
-                <!-- Video player dimuat secara dinamis -->
-            </div>
-        </div>
-    </div>
-
-    <!-- ========================================== -->
-    <!-- PROGRAM & DIVISI SECTION                   -->
-    <!-- ========================================== -->
-    <section id="program" class="programs">
-        <div class="section-container">
-            <div class="section-header">
-                <h2>Fokus Pembelajaran 3 Divisi</h2>
-                <p>Pilih jalur minat Anda. Kami menyediakan materi terstruktur dari dasar hingga tingkat lanjut untuk menunjang kreativitas Anda.</p>
-            </div>
-
-            <div class="division-grid">
-                <!-- Divisi 1: Programming -->
-                <div class="division-card">
-                    <div>
-                        <span class="div-icon">💻</span>
-                        <h3>Programming</h3>
-                        <p>Mempelajari dasar logika komputer, pembuatan website dinamis (HTML, CSS, JS), pengembangan database, dan pembuatan aplikasi interaktif.</p>
-                    </div>
-                    <div style="display:flex; flex-direction:column; gap:8px; margin-top:1rem;">
-                        <a href="programming.html" class="btn-div-detail">
-                            <span>Pelajari Kurikulum & Proyek</span> &rarr;
-                        </a>
-                        <a href="https://chat.whatsapp.com/E7uLdcaaXvP9DrygL6bOog?s=cl&p=a&ilr=0" target="_blank" rel="noopener noreferrer" class="btn-wa-group">
-                            <span>💬</span> Gabung Grup Programming
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Divisi 2: Office Professional -->
-                <div class="division-card">
-                    <div>
-                        <span class="div-icon">📊</span>
-                        <h3>Office Professional</h3>
-                        <p>Menguasai optimalisasi tool produktivitas kerja (Word, Excel, PowerPoint) untuk administrasi, olah data, hingga pemrosesan visual bisnis.</p>
-                    </div>
-                    <div style="display:flex; flex-direction:column; gap:8px; margin-top:1rem;">
-                        <a href="office.html" class="btn-div-detail">
-                            <span>Pelajari Kurikulum & Praktikum</span> &rarr;
-                        </a>
-                        <a href="https://chat.whatsapp.com/JYUbUYHmOCMDsbPFCXxwRq?s=cl&p=a&ilr=0" target="_blank" rel="noopener noreferrer" class="btn-wa-group">
-                            <span>💬</span> Gabung Grup Office
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Divisi 3: Desain Grafis -->
-                <div class="division-card">
-                    <div>
-                        <span class="div-icon">🎨</span>
-                        <h3>Desain Grafis & UI/UX</h3>
-                        <p>Mengasah estetika visual, tata letak, teori warna, branding desain menggunakan Illustrator/Figma untuk UI aplikasi maupun aset sosial media.</p>
-                    </div>
-                    <div style="display:flex; flex-direction:column; gap:8px; margin-top:1rem;">
-                        <a href="design.html" class="btn-div-detail">
-                            <span>Pelajari Kurikulum & Desain</span> &rarr;
-                        </a>
-                        <a href="https://chat.whatsapp.com/E4e7mAHr1EkDv8hDcljDxx?s=cl&p=a&ilr=0" target="_blank" rel="noopener noreferrer" class="btn-wa-group">
-                            <span>💬</span> Gabung Grup Desain
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- ========================================== -->
-    <!-- PENDAFTARAN ONLINE SECTION                 -->
-    <!-- ========================================== -->
-    <section id="pendaftaran" class="registration-section">
-        <div class="reg-container">
-            <!-- Kolom Kiri: Hero Info Pendaftaran -->
-            <div class="reg-info-col">
-                <div class="reg-badge">
-                    <span class="reg-badge-dot"></span>
-                    <span>OPEN RECRUITMENT 2026/2027</span>
-                </div>
-                <h2>
-                    Wujudkan Potensi <br>
-                    <span style="background: linear-gradient(135deg, #a855f7 0%, #ec4899 50%, #00f0ff 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Generasi Digital</span>
-                </h2>
-                <p class="reg-lead">
-                    Bergabunglah bersama <strong>Information Technology Club (ITC)</strong> SMA Negeri 1 Rengasdengklok. Asah keahlian koding, cyber security, dan desain grafis Anda bersama komunitas teknologi terdepan di sekolah.
-                </p>
-
-                <!-- Fitur Keunggulan -->
-                <div class="reg-features">
-                    <div class="reg-feature-item">
-                        <div class="reg-feature-icon">
-                            <i data-lucide="terminal" style="width:20px; height:20px;"></i>
-                        </div>
-                        <span class="reg-feature-text">Praktik Koding & Tech Pro</span>
-                    </div>
-                    <div class="reg-feature-item">
-                        <div class="reg-feature-icon" style="background:rgba(6, 182, 212, 0.15); color:#22d3ee;">
-                            <i data-lucide="award" style="width:20px; height:20px;"></i>
-                        </div>
-                        <span class="reg-feature-text">Persiapan Lomba & Portofolio</span>
-                    </div>
-                    <div class="reg-feature-item">
-                        <div class="reg-feature-icon" style="background:rgba(236, 72, 153, 0.15); color:#f472b6;">
-                            <i data-lucide="palette" style="width:20px; height:20px;"></i>
-                        </div>
-                        <span class="reg-feature-text">Kreativitas Desain & UI/UX</span>
-                    </div>
-                    <div class="reg-feature-item">
-                        <div class="reg-feature-icon" style="background:rgba(168, 85, 247, 0.15); color:#c084fc;">
-                            <i data-lucide="users" style="width:20px; height:20px;"></i>
-                        </div>
-                        <span class="reg-feature-text">Relasi Komunitas Positif</span>
-                    </div>
-                </div>
-
-                <!-- Statistik Mini -->
-                <div class="reg-stats-mini">
-                    <div class="reg-stat-mini">
-                        <h4>150+</h4>
-                        <p>Anggota Aktif</p>
-                    </div>
-                    <div class="reg-stat-mini">
-                        <h4 style="color:#a855f7;">3</h4>
-                        <p>Divisi Spesialis</p>
-                    </div>
-                    <div class="reg-stat-mini">
-                        <h4 style="color:#00f0ff;">20+</h4>
-                        <p>Proyek & Event</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Kolom Kanan: Formulir Glassmorphism -->
-            <div class="reg-card">
-                <div class="reg-card-glow"></div>
-                <div class="reg-card-header">
-                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.3rem;">
-                        <h3>Formulir Pendaftaran</h3>
-                        <span style="font-size:0.75rem; padding:0.25rem 0.75rem; border-radius:50px; background:rgba(168,85,247,0.18); color:#c084fc; border:1px solid rgba(168,85,247,0.3); font-weight:600;">Reguler</span>
-                    </div>
-                    <p>Isi data diri Anda dengan lengkap dan benar.</p>
-                </div>
-
-                <form id="registrationForm" class="reg-form">
-                    <!-- 1. Nama Lengkap -->
-                    <div class="reg-input-group">
-                        <label for="inputNama" class="reg-label">Nama Lengkap <span class="reg-req">*</span></label>
-                        <div class="reg-input-wrapper">
-                            <i data-lucide="user" class="reg-input-icon"></i>
-                            <input type="text" id="inputNama" name="Nama" required placeholder="Contoh: Muhammad Rizky" class="reg-input">
-                        </div>
-                    </div>
-
-                    <!-- 2. NIS/NISN & 3. Kelas (Grid 2 Kolom) -->
-                    <div class="reg-input-row">
-                        <div class="reg-input-group">
-                            <label for="inputNIS" class="reg-label">NIS / NISN <span class="reg-req">*</span></label>
-                            <div class="reg-input-wrapper">
-                                <i data-lucide="hash" class="reg-input-icon"></i>
-                                <input type="number" id="inputNIS" name="NIS" required placeholder="123456" class="reg-input">
-                            </div>
-                        </div>
-                        <div class="reg-input-group">
-                            <label for="selectKelas" class="reg-label">Kelas <span class="reg-req">*</span></label>
-                            <div class="reg-input-wrapper">
-                                <i data-lucide="graduation-cap" class="reg-input-icon"></i>
-                                <select id="selectKelas" name="Kelas" required class="reg-input reg-select">
-                                    <option value="" disabled selected>Pilih Kelas</option>
-                                    <option value="Kelas X">Kelas X</option>
-                                    <option value="Kelas XI">Kelas XI</option>
-                                    <option value="Kelas XII">Kelas XII</option>
-                                </select>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 4. Email & 5. WhatsApp (Grid 2 Kolom) -->
-                    <div class="reg-input-row">
-                        <div class="reg-input-group">
-                            <label for="inputEmail" class="reg-label">Email Aktif <span class="reg-req">*</span></label>
-                            <div class="reg-input-wrapper">
-                                <i data-lucide="mail" class="reg-input-icon"></i>
-                                <input type="email" id="inputEmail" name="Email" required placeholder="nama@gmail.com" class="reg-input">
-                            </div>
-                        </div>
-                        <div class="reg-input-group">
-                            <label for="inputWA" class="reg-label">Nomor WhatsApp <span class="reg-req">*</span></label>
-                            <div class="reg-input-wrapper">
-                                <i data-lucide="phone" class="reg-input-icon"></i>
-                                <input type="number" id="inputWA" name="WA" required placeholder="0812xxxx" class="reg-input">
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 6. Peminatan Divisi -->
-                    <div class="reg-input-group">
-                        <label for="selectDivisi" class="reg-label">Peminatan Divisi <span class="reg-req">*</span></label>
-                        <div class="reg-input-wrapper">
-                            <i data-lucide="layers" class="reg-input-icon"></i>
-                            <select id="selectDivisi" name="Divisi" required class="reg-input reg-select">
-                                <option value="" disabled selected>Pilih Peminatan Divisi...</option>
-                                <option value="Programming">Programming (Software Engineering)</option>
-                                <option value="Office">Office & Cyber Security</option>
-                                <option value="Desain Grafis">Desain Grafis & Multimedia</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <!-- 7. Alasan Bergabung -->
-                    <div class="reg-input-group">
-                        <label for="textareaAlasan" class="reg-label">Alasan Bergabung <span class="reg-req">*</span></label>
-                        <textarea id="textareaAlasan" name="Alasan" rows="3" required placeholder="Ceritakan motivasi singkat Anda bergabung dengan ITC SMAN 1 Rengasdengklok..." class="reg-textarea"></textarea>
-                    </div>
-
-                    <!-- Tombol Submit -->
-                    <button type="submit" id="submitBtn" class="reg-btn-submit">
-                        <span id="btnText" style="display:inline-flex; align-items:center; gap:8px;">
-                            <span>Kirim Pendaftaran</span>
-                            <i data-lucide="rocket" style="width:18px; height:18px;"></i>
-                        </span>
-                        <span id="btnLoading" style="display:none; align-items:center; gap:8px;">
-                            <i data-lucide="loader-2" class="spin-icon" style="width:18px; height:18px;"></i>
-                            <span>Memproses...</span>
-                        </span>
-                    </button>
-                </form>
-
-                <!-- Notifikasi Berhasil -->
-                <div id="alertSuccess" class="reg-alert reg-alert-success">
-                    <i data-lucide="check-circle-2" style="width:24px; height:24px; flex-shrink:0;"></i>
-                    <div>
-                        <strong style="display:block; margin-bottom:2px;">Pendaftaran Berhasil!</strong>
-                        <span>Data pendaftaran Anda telah tersimpan. Silakan cek WhatsApp atau Email Anda secara berkala untuk informasi tahapan selanjutnya.</span>
-                    </div>
-                </div>
-
-                <!-- Notifikasi Gagal -->
-                <div id="alertError" class="reg-alert reg-alert-error">
-                    <i data-lucide="alert-triangle" style="width:24px; height:24px; flex-shrink:0;"></i>
-                    <div>
-                        <strong style="display:block; margin-bottom:2px;">Gagal Mengirim!</strong>
-                        <span>Terjadi kesalahan saat menghubungkan ke server Google Sheets. Periksa koneksi internet Anda dan coba lagi beberapa saat lagi.</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- GALERI KEGIATAN & KARYA                    -->
-    <!-- ========================================== -->
-    <section id="kegiatan">
-        <div class="section-container">
-            <div class="section-header">
-                <h2>Galeri Karya & Kegiatan</h2>
-                <p>Eksplorasi dokumentasi keseruan belajar, kompetisi, dan proyek yang dikembangkan oleh siswa-siswi ITC.</p>
-            </div>
-
-            <div class="gallery-filter">
-                <button class="filter-btn active" onclick="filterGallery(event, 'semua')">Semua</button>
-                <button class="filter-btn" onclick="filterGallery(event, 'programming')">Programming</button>
-                <button class="filter-btn" onclick="filterGallery(event, 'office')">Office</button>
-                <button class="filter-btn" onclick="filterGallery(event, 'desain')">Desain Grafis</button>
-            </div>
-
-            <div class="gallery-grid" id="galleryGrid">
-                <!-- Item 1 -->
-                <div class="gallery-item" data-category="programming">
-                    <div class="gallery-img-box">
-                        <span class="gallery-tag">Programming</span>
-                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80" alt="Praktik penulisan kode website interaktif menggunakan HTML, CSS, dan JavaScript di sesi lab" width="600" height="450" loading="lazy" decoding="async">
-                    </div>
-                    <div class="gallery-info">
-                        <h4>Pembuatan Landing Page Modern</h4>
-                        <p>Latihan kolaboratif membuat situs web profil interaktif dari nol menggunakan HTML5, CSS3 & JavaScript.</p>
-                    </div>
-                </div>
-
-                <!-- Item 2 -->
-                <div class="gallery-item" data-category="desain">
-                    <div class="gallery-img-box">
-                        <span class="gallery-tag">Desain Grafis</span>
-                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=600&q=80" alt="Sesi praktik desain antarmuka dan wireframe aplikasi menggunakan Figma" width="600" height="450" loading="lazy" decoding="async">
-                    </div>
-                    <div class="gallery-info">
-                        <h4>Workshop UI/UX Figma</h4>
-                        <p>Mengulik cara membuat mockup wireframe aplikasi mobile dan desain antarmuka yang user-friendly.</p>
-                    </div>
-                </div>
-
-                <!-- Item 3 -->
-                <div class="gallery-item" data-category="office">
-                    <div class="gallery-img-box">
-                        <span class="gallery-tag">Office</span>
-                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Pengolahan data laporan dan formula spreadsheet Excel pada komputer lab" width="600" height="450" loading="lazy" decoding="async">
-                    </div>
-                    <div class="gallery-info">
-                        <h4>Simulasi Spreadsheet & Analisis Data</h4>
-                        <p>Pengolahan rumus data kompleks (VLOOKUP, INDEX MATCH, IF Nested) untuk laporan efisien.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- FAQ SECTION                                -->
-    <!-- ========================================== -->
-    <section id="faq">
-        <div class="section-container">
-            <div class="section-header">
-                <h2>Pertanyaan Sering Diajukan (FAQ)</h2>
-                <p>Punya pertanyaan? Cari tahu jawabannya dengan cepat di bawah ini.</p>
-            </div>
-
-            <div class="faq-grid">
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>Apakah harus punya laptop pribadi untuk bergabung?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Tidak harus. SMAN 1 Rengasdengklok memiliki fasilitas Lab Komputer yang dapat kita gunakan saat sesi ekstrakurikuler berlangsung secara bergantian. Namun, memiliki laptop pribadi tentu sangat disarankan untuk latihan mandiri di rumah.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>Saya pemula sekali, apakah bisa ikut?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Sangat bisa! Kurikulum pembelajaran kami rancang khusus dari nol (dasar). Kami akan membimbing Anda mengenal tools dasar hingga siap mengerjakan proyek mandiri.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>Kapan jadwal kumpul ekstrakurikuler ITC?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Jadwal rutin kumpul dilaksanakan seminggu sekali pada hari Rabu dan Kamis setelah jam pulang sekolah, bertempat di Lab Komputer SMAN 1 Rengasdengklok.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- FOOTER & KONTAK                            -->
-    <!-- ========================================== -->
-    <footer id="kontak">
-        <div class="footer-grid">
-            <div class="footer-brand">
-                <h3><img src="assets/itc_official_logo.svg" alt="Logo ITC Footer" width="40" height="40" loading="lazy" decoding="async" style="height:40px; vertical-align:middle; border-radius:8px;"> IT CLUB</h3>
-                <p>Information Technology Club (ITC) SMA Negeri 1 Rengasdengklok. Komunitas inovasi digital dan wadah bakat generasi muda.</p>
-                <div class="social-links">
-                    <!-- Link Official Instagram ITC -->
-                    <a href="https://www.instagram.com/itclub_sman1rdk?igsh=MXNwNmxua2IxeGluMw==" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram Official ITC">
-                        <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
-
-            <div class="footer-links">
-                <h4>Navigasi</h4>
-                <ul>
-                    <li><a href="#beranda">Beranda</a></li>
-                    <li><a href="#tentang">Tentang Kami</a></li>
-                    <li><a href="#pengurus">Kepengurusan</a></li>
-                    <li><a href="#program">Program & Divisi</a></li>
-                    <li><a href="blog.html">Blog Edukasi</a></li>
-                    <li><a href="#faq">FAQ</a></li>
+              <div class="tab-content" id="misi" style="margin-top: 0.9rem;">
+                <ul class="list-items" id="cmsMissionList">
+                  <li>Menyelenggarakan pelatihan IT terstruktur &amp; up-to-date setiap minggu.</li>
+                  <li>Mengembangkan kreativitas melalui project-based learning yang nyata.</li>
+                  <li>Mempersiapkan anggota mengikuti kompetisi IT tingkat daerah maupun nasional.</li>
+                  <li>Menciptakan ekosistem kolaborasi yang suportif dan inklusif.</li>
                 </ul>
-            </div>
+              </div>
 
-            <div class="footer-links">
-                <h4>Kontak & Informasi Resmi</h4>
-                <p style="color: rgba(255, 255, 255, 0.82); font-size: 0.9rem; margin-bottom: 0.6rem;">
-                    📍 <strong>Alamat:</strong> Jl. Raya Kutagandok, Kecamatan Kutawaluya, Kabupaten Karawang, Jawa Barat 41358.
-                </p>
-                <p style="color: rgba(255, 255, 255, 0.82); font-size: 0.9rem; margin-bottom: 0.6rem;">
-                    👤 <strong>Pembina:</strong> Yakub, S.Kom.
-                </p>
-                <p style="color: rgba(255, 255, 255, 0.82); font-size: 0.9rem; margin-bottom: 0.6rem;">
-                    🏫 <strong>NPSN:</strong> 20237379 | <strong>Akreditasi:</strong> A
-                </p>
-                <p style="color: rgba(255, 255, 255, 0.82); font-size: 0.9rem; margin-bottom: 0.6rem;">
-                    ✉️ <strong>Email:</strong> itclub.sman1rdk@gmail.com
-                </p>
-                <p style="color: rgba(255, 255, 255, 0.82); font-size: 0.9rem; margin-bottom: 0.6rem;">
-                    📸 <strong>Instagram:</strong> <a href="https://www.instagram.com/itclub_sman1rdk?igsh=MXNwNmxua2IxeGluMw==" target="_blank" rel="noopener noreferrer" style="color: var(--cyan-accent); text-decoration: underline;">@itclub_sman1rdk</a>
-                </p>
-                <p style="color: rgba(255, 255, 255, 0.82); font-size: 0.9rem;">
-                    🌐 <strong>Situs Resmi:</strong> <a href="http://sman1rengasdengklok.sch.id" target="_blank" rel="noopener noreferrer" style="color: var(--cyan-accent); text-decoration: underline;">sman1rengasdengklok.sch.id</a>
-                </p>
+              <div class="tab-content" id="sejarah" style="margin-top: 0.9rem;">
+                <ul class="list-items" id="cmsValuesList">
+                  <li><strong>Kolaboratif:</strong> Belajar bersama tanpa membeda-bedakan kemampuan awal.</li>
+                  <li><strong>Praktis:</strong> Mengutamakan praktik langsung (Hands-on Lab) daripada sekadar teori.</li>
+                  <li><strong>Adaptif:</strong> Selalu memperbarui kurikulum belajar sesuai perkembangan industri.</li>
+                </ul>
+              </div>
             </div>
+          </div>
+
+          <!-- Kolom Kanan: Dark Charcoal-Slate Quote Card (#1E2436) -->
+          <aside class="editorial-quote-card" aria-label="Kutipan Visi Organisasi">
+            <div>
+              <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+              <blockquote>
+                Teknologi bukan hanya alat, tetapi jembatan untuk menciptakan karya, kolaborasi, dan solusi nyata bagi lingkungan sekolah.
+              </blockquote>
+            </div>
+            <p class="quote-attribution">&mdash; Information Technology Club SMAN 1 Rengasdengklok</p>
+          </aside>
         </div>
 
-        <!-- [DIUBAH] Footer bottom dengan tautan terproteksi ke portal pengurus -->
-        <div class="footer-bottom">
-            <p>&copy; 2026 Information Technology Club - SMAN 1 Rengasdengklok. All rights reserved. &bull; <a href="#admin" onclick="openAdminModal(); return false;" style="color: rgba(255, 255, 255, 0.45); font-size: 0.8rem; text-decoration: none;">Portal Pengurus 🔒</a></p>
+        <!-- Baris Pihak Sekolah & Tautan Resmi (Tetap Terhubung CMS) -->
+        <div class="leadership-compact-strip" aria-label="Pihak Sekolah dan Data Resmi">
+          <article class="leader-portrait-card is-placeholder" id="principalProfileCard">
+            <div id="avatar-kepsek">
+              <div class="school-person-avatar">KS</div>
+            </div>
+            <div class="leader-meta">
+              <span class="role-chip">Kepala Sekolah</span>
+              <h3 id="name-kepsek">Diatur oleh Admin</h3>
+              <p id="role-kepsek">Kepala Sekolah SMAN 1 Rengasdengklok</p>
+            </div>
+          </article>
+
+          <article class="leader-portrait-card">
+            <div id="avatar-pembina">
+              <div class="school-person-avatar">YK</div>
+            </div>
+            <div class="leader-meta">
+              <span class="role-chip">Pembina ITC</span>
+              <h3 id="name-pembina">Yakub, S.Kom.</h3>
+              <p id="role-pembina">Pembina Ekstrakurikuler ITC</p>
+            </div>
+          </article>
+
+          <div class="official-info-card">
+            <h3>Portal Resmi Sekolah</h3>
+            <p>SMA Negeri 1 Rengasdengklok (Akreditasi A)</p>
+            <a href="http://sman1rengasdengklok.sch.id" target="_blank" rel="noopener noreferrer">sman1rengasdengklok.sch.id &rarr;</a>
+          </div>
         </div>
-    </footer>
+      </div>
+    </section>
 
-    <!-- ========================================== -->
-    <!-- JAVASCRIPT LOGIC                           -->
-    <!-- ========================================== -->
-    <script>
-        // [DIUBAH] Keamanan: Hashing SHA-256 untuk verifikasi login admin tanpa membocorkan plain-text password
-        async function sha256Hash(str) {
-            const buffer = new TextEncoder().encode(str);
-            const digest = await crypto.subtle.digest('SHA-256', buffer);
-            return Array.from(new Uint8Array(digest)).map(b => b.toString(16).padStart(2, '0')).join('');
-        }
+    <!-- [D] Divisi Kami — Tiga Pilar, Satu Tujuan (3 Blok Biru Gelap ke Ungu Royal) -->
+    <section id="program" class="section-band surface-white">
+      <div class="section-container">
+        <div class="divisions-header-block">
+          <span class="section-eyebrow-pill">Divisi Kami</span>
+          <h2 class="section-title">Tiga Pilar, Satu Tujuan</h2>
+          <p class="section-subtitle">
+            Setiap anggota memilih fokus spesialisasi dengan pembelajaran berbasis praktik setiap minggu di Lab Komputer SMAN 1 Rengasdengklok.
+          </p>
+        </div>
 
-        // Hash SHA-256 kredensial resmi
-        const ADMIN_EMAIL_HASH = "e5e5674323de2a1381adccad1828b262938a4b85aac79e2c564a82fcd8404428";
-        const ADMIN_PASS_HASH = "54353478794ea72b554580e2cfc34982590e50fb9d7f94abe690cfd5337fa7e7";
+        <div class="division-tonal-grid">
+          <!-- 01 Divisi Programming -->
+          <article class="division-card div-programming">
+            <div class="div-card-top">
+              <div class="div-vector-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <span class="div-num-badge">01</span>
+            </div>
 
-        const editableRoles = [
-            'ketua_itc', 'wakil_itc', 'sekretaris', 'bendahara',
-            'ketua_prog', 'wakil_prog', 'ketua_office', 'wakil_office',
-            'ketua_desain', 'wakil_desain', 'pembina'
-        ];
+            <div class="div-card-body">
+              <h3>Divisi Programming</h3>
+              <p>Membangun aplikasi web modern dari nol menggunakan HTML5, CSS3, JavaScript, serta dasar logika algoritma pemrograman.</p>
+            </div>
 
-        const defaultStructureData = {
-            ketua_itc: 'JIDAN HAIKAL AKBAR',
-            wakil_itc: 'DAVINA AGNI ALIYANTI DARMAWAN',
-            sekretaris: 'REIVANO',
-            bendahara: 'DAVINA AGNI ALIYANTI DARMAWAN',
-            ketua_prog: 'AISYA SOPIYA RANI',
-            wakil_prog: '-',
-            ketua_office: 'KARINA DETIA RAHMAN',
-            wakil_office: 'RESA APRILIA',
-            ketua_desain: 'REIVANO FERNALTA',
-            wakil_desain: '-',
-            pembina: 'Yakub, S.Kom.'
-        };
+            <div class="division-actions">
+              <a href="programming.html" class="btn-div-detail">Pelajari Lebih Lanjut &rarr;</a>
+              <a id="waLinkProgramming" href="https://chat.whatsapp.com/E7uLdcaaXvP9DrygL6bOog?s=cl&p=a&ilr=0" target="_blank" rel="noopener noreferrer" class="btn-wa-group">Grup WhatsApp</a>
+            </div>
 
-        // Inisialisasi Data Kepengurusan dari LocalStorage atau Default
-        function loadStructureData() {
-            const savedData = localStorage.getItem('itc_structure_data');
-            let data = savedData ? JSON.parse(savedData) : defaultStructureData;
+            <svg class="div-watermark" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="14" y="20" width="92" height="80" rx="10"/><line x1="14" y1="42" x2="106" y2="42"/><polyline points="42 62 32 72 42 82"/><polyline points="78 62 88 72 78 82"/><line x1="65" y1="58" x2="55" y2="86"/>
+            </svg>
+          </article>
 
-            editableRoles.forEach(role => {
-                const el = document.querySelector(`[data-role="${role}"]`);
-                if (el) {
-                    el.innerText = data[role] || defaultStructureData[role] || el.innerText;
-                }
-            });
-        }
+          <!-- 02 Divisi Office -->
+          <article class="division-card div-office">
+            <div class="div-card-top">
+              <div class="div-vector-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+              </div>
+              <span class="div-num-badge">02</span>
+            </div>
 
-        function checkAdminSession() {
-            const isAdminLoggedIn = localStorage.getItem('itc_admin_auth') === 'true';
-            const adminTopBar = document.getElementById('adminTopBar');
-            const adminNavBtn = document.getElementById('adminNavBtn');
+            <div class="div-card-body">
+              <h3>Divisi Office Professional</h3>
+              <p>Menguasai manajemen dokumen resmi, automasi rumus kompleks spreadsheet Excel, serta presentasi eksekutif terstruktur.</p>
+            </div>
 
-            if (isAdminLoggedIn) {
-                document.body.classList.add('admin-active');
-                if (adminTopBar) adminTopBar.style.display = 'block';
-                if (adminNavBtn) {
-                    adminNavBtn.innerText = '⚙️ Panel Admin';
-                    adminNavBtn.onclick = () => window.location.hash = '#pengurus';
-                }
-                enableInlineEditing(true);
-            } else {
-                document.body.classList.remove('admin-active');
-                if (adminTopBar) adminTopBar.style.display = 'none';
-                if (adminNavBtn) {
-                    adminNavBtn.innerText = '🔐 Login Admin';
-                    adminNavBtn.onclick = openAdminModal;
-                }
-                enableInlineEditing(false);
-            }
-        }
+            <div class="division-actions">
+              <a href="office.html" class="btn-div-detail">Pelajari Lebih Lanjut &rarr;</a>
+              <a id="waLinkOffice" href="https://chat.whatsapp.com/JYUbUYHmOCMDsbPFCXxwRq?s=cl&p=a&ilr=0" target="_blank" rel="noopener noreferrer" class="btn-wa-group">Grup WhatsApp</a>
+            </div>
 
-        function enableInlineEditing(enable) {
-            editableRoles.forEach(role => {
-                const el = document.querySelector(`[data-role="${role}"]`);
-                if (el) {
-                    if (enable) {
-                        el.contentEditable = "true";
-                        el.classList.add('editable-active');
-                        el.title = "Klik di sini untuk langsung mengedit nama";
-                    } else {
-                        el.contentEditable = "false";
-                        el.classList.remove('editable-active');
-                        el.removeAttribute('title');
-                    }
-                }
-            });
-        }
+            <svg class="div-watermark" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="18" y="16" width="84" height="88" rx="8"/><line x1="34" y1="42" x2="86" y2="42"/><line x1="34" y1="60" x2="86" y2="60"/><line x1="34" y1="78" x2="68" y2="78"/><line x1="56" y1="42" x2="56" y2="88"/>
+            </svg>
+          </article>
 
-        function openAdminModal() {
-            document.getElementById('adminModal').classList.add('active');
-            document.body.style.overflow = 'hidden';
-        }
+          <!-- 03 Divisi Desain Grafis & UI/UX -->
+          <article class="division-card div-desain">
+            <div class="div-card-top">
+              <div class="div-vector-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+              </div>
+              <span class="div-num-badge">03</span>
+            </div>
 
-        function closeAdminModal() {
-            document.getElementById('adminModal').classList.remove('active');
-            document.body.style.overflow = 'auto';
-        }
+            <div class="div-card-body">
+              <h3>Divisi Desain Grafis &amp; UI/UX</h3>
+              <p>Mengeksplorasi tipografi, identitas visual, desain publikasi sekolah, serta perancangan wireframe &amp; antarmuka aplikasi di Figma.</p>
+            </div>
 
-        // [DIUBAH] Autentikasi asinkron dengan hash SHA-256
-        async function handleAdminLogin(e) {
-            e.preventDefault();
-            const email = document.getElementById('adminEmailInput').value.trim().toLowerCase();
-            const password = document.getElementById('adminPasswordInput').value;
+            <div class="division-actions">
+              <a href="design.html" class="btn-div-detail">Pelajari Lebih Lanjut &rarr;</a>
+              <a id="waLinkDesain" href="https://chat.whatsapp.com/E4e7mAHr1EkDv8hDcljDxx?s=cl&p=a&ilr=0" target="_blank" rel="noopener noreferrer" class="btn-wa-group">Grup WhatsApp</a>
+            </div>
 
-            const inputEmailHash = await sha256Hash(email);
-            const inputPassHash = await sha256Hash(password);
+            <svg class="div-watermark" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <circle cx="48" cy="48" r="24"/><rect x="50" y="50" width="48" height="48" rx="8"/><line x1="20" y1="96" x2="96" y2="20"/>
+            </svg>
+          </article>
+        </div>
+      </div>
+    </section>
 
-            if (inputEmailHash === ADMIN_EMAIL_HASH && inputPassHash === ADMIN_PASS_HASH) {
-                localStorage.setItem('itc_admin_auth', 'true');
-                closeAdminModal();
-                checkAdminSession();
-                alert('✅ Login Berhasil! Anda sekarang berada dalam Mode Admin. Silakan klik teks nama pengurus di seksi Kepengurusan untuk mengedit secara langsung, lalu klik tombol "💾 Simpan Perubahan" di bagian atas.');
-            } else {
-                alert('❌ Email atau Password Admin salah! Mohon periksa kembali kredensial Anda.');
-            }
-        }
+    <!-- [E] Kepengurusan Aktif ITC — Jangkar Deep Midnight Blue & Royal Purple -->
+    <section id="pengurus" class="structure-anchor-band">
+      <div class="section-container">
+        <div class="structure-layout">
+          <div>
+            <span class="structure-intro-pill">Kepengurusan Aktif</span>
+            <h2 class="section-title">Kepengurusan Aktif ITC</h2>
+            <p class="section-subtitle">
+              Tim pengurus inti dan koordinator divisi periode aktif yang menggerakkan kegiatan, kurikulum, serta kolaborasi anggota ITC SMAN 1 Rengasdengklok.
+            </p>
+            <div id="publicPeriodSelectorWrap" class="period-selector-wrap" hidden>
+              <label for="publicPeriodSelect" class="sr-only">Pilih Periode Kepengurusan</label>
+              <select id="publicPeriodSelect" class="period-select-input" aria-label="Pilih Periode Kepengurusan"></select>
+            </div>
+            <a href="#pendaftaran" class="structure-link-light">Lihat Struktur Lengkap &rarr;</a>
+          </div>
 
-        function logoutAdmin() {
-            if (confirm('Apakah Anda yakin ingin keluar dari Mode Admin?')) {
-                localStorage.removeItem('itc_admin_auth');
-                checkAdminSession();
-                alert('🚪 Anda telah keluar dari Mode Admin.');
-            }
-        }
+          <div class="structure-groups-container">
+            <div>
+              <h3 class="structure-tier-heading">Pengurus Inti (BPH)</h3>
+              <!-- Baris Atas (Ketua & Wakil Royal Sapphire) + Baris Tengah (Sekretaris & Bendahara Steel Blue) -->
+              <div class="bph-grid" id="bphStructureGrid">
+              <article class="structure-card">
+                <div class="struct-avatar">JH</div>
+                <div class="struct-card-body">
+                  <span class="struct-role-tag">Ketua Umum</span>
+                  <h4>JIDAN HAIKAL AKBAR</h4>
+                  <p>Koordinator Utama Organisasi</p>
+                </div>
+              </article>
+              <article class="structure-card">
+                <div class="struct-avatar">DA</div>
+                <div class="struct-card-body">
+                  <span class="struct-role-tag">Wakil Ketua</span>
+                  <h4>DAVINA AGNI ALIYANTI DARMAWAN</h4>
+                  <p>Koordinator Operasional &amp; Program</p>
+                </div>
+              </article>
+              <article class="structure-card">
+                <div class="struct-avatar">RV</div>
+                <div class="struct-card-body">
+                  <span class="struct-role-tag">Sekretaris</span>
+                  <h4>REIVANO</h4>
+                  <p>Administrasi &amp; Dokumentasi</p>
+                </div>
+              </article>
+              <article class="structure-card">
+                <div class="struct-avatar">DA</div>
+                <div class="struct-card-body">
+                  <span class="struct-role-tag">Bendahara</span>
+                  <h4>DAVINA AGNI ALIYANTI DARMAWAN</h4>
+                  <p>Manajemen Keuangan Organisasi</p>
+                </div>
+              </article>
+            </div>
+            </div>
 
-        function saveStructureChanges() {
-            let data = {};
-            editableRoles.forEach(role => {
-                const el = document.querySelector(`[data-role="${role}"]`);
-                if (el) {
-                    data[role] = el.innerText.trim();
-                }
-            });
+            <div>
+              <h3 class="structure-tier-heading">Ketua &amp; Wakil Ketua Divisi</h3>
+              <!-- Baris Bawah 3 Kolom: Ketua Divisi (Steel Royal Blue) -->
+              <div class="div-leads-grid" id="divLeadsStructureGrid">
+              <article class="structure-card div-lead-card">
+                <span class="struct-div-badge">Divisi Programming</span>
+                <div class="div-lead-list">
+                  <div class="lead-member-row">
+                    <div class="lead-mini-avatar">AS</div>
+                    <div class="lead-member-info">
+                      <span class="lead-role-label">Ketua Divisi</span>
+                      <h4>AISYA SOPIYA RANI</h4>
+                    </div>
+                  </div>
+                </div>
+              </article>
 
-            localStorage.setItem('itc_structure_data', JSON.stringify(data));
-            alert('🎉 Perubahan nama pengurus berhasil disimpan!');
-        }
+              <article class="structure-card div-lead-card">
+                <span class="struct-div-badge">Divisi Office Professional</span>
+                <div class="div-lead-list">
+                  <div class="lead-member-row">
+                    <div class="lead-mini-avatar">KD</div>
+                    <div class="lead-member-info">
+                      <span class="lead-role-label">Ketua Divisi</span>
+                      <h4>KARINA DETIA RAHMAN</h4>
+                    </div>
+                  </div>
+                  <div class="lead-member-row">
+                    <div class="lead-mini-avatar">RA</div>
+                    <div class="lead-member-info">
+                      <span class="lead-role-label">Wakil Ketua Divisi</span>
+                      <h4>RESA APRILIA</h4>
+                    </div>
+                  </div>
+                </div>
+              </article>
 
-        // [BARU] Handler routing hash untuk mendukung navigasi internal dan tautan langsung
-        function handleHashRouting() {
-            const hash = window.location.hash;
-            if (hash === '#admin' || hash === '#login-admin') {
-                openAdminModal();
-            } else if (hash === '#divisi') {
-                const programSec = document.getElementById('program');
-                if (programSec) {
-                    programSec.scrollIntoView({ behavior: 'smooth' });
-                }
-            }
-        }
-        window.addEventListener('hashchange', handleHashRouting);
+              <article class="structure-card div-lead-card">
+                <span class="struct-div-badge">Divisi Desain Grafis &amp; UI/UX</span>
+                <div class="div-lead-list">
+                  <div class="lead-member-row">
+                    <div class="lead-mini-avatar">RF</div>
+                    <div class="lead-member-info">
+                      <span class="lead-role-label">Ketua Divisi</span>
+                      <h4>REIVANO FERNALTA</h4>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        // Jalankan saat dokumen dimuat
-        document.addEventListener('DOMContentLoaded', () => {
-            loadStructureData();
-            checkAdminSession();
-            handleHashRouting();
-        });
+    <!-- [F] Dokumentasi Kegiatan & Karya Anggota (#F4F6FA + Dark Navy/Indigo Captions) -->
+    <section id="kegiatan" class="section-band surface-slate">
+      <div class="section-container">
+        <div class="section-header-split">
+          <div>
+            <span class="section-eyebrow-pill">Kegiatan &amp; Karya</span>
+            <h2 class="section-title">Dokumentasi Kegiatan &amp; Karya Anggota</h2>
+            <p class="section-subtitle">
+              Cuplikan sesi praktikum mingguan serta karya digital anggota di Lab Komputer SMAN 1 Rengasdengklok.
+            </p>
+          </div>
 
-        // --- 1. Navigasi & Mobile Hamburger Menu ---
-        const menuToggle = document.getElementById('menuToggle');
-        const navLinks = document.getElementById('navLinks');
-        const allNavLinks = document.querySelectorAll('.nav-links a');
+          <div class="gallery-filter" role="group" aria-label="Filter kategori galeri">
+            <button class="filter-btn active" type="button" data-filter="all">Semua</button>
+            <button class="filter-btn" type="button" data-filter="programming">Programming</button>
+            <button class="filter-btn" type="button" data-filter="desain">Desain Grafis</button>
+            <button class="filter-btn" type="button" data-filter="office">Office</button>
+          </div>
+        </div>
 
-        menuToggle.addEventListener('click', () => {
-            menuToggle.classList.toggle('active');
-            navLinks.classList.toggle('active');
-        });
+        <div class="gallery-grid" id="galleryGrid">
+          <article class="gallery-item" data-category="programming">
+            <div class="gallery-img-box">
+              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80" alt="Praktik penulisan kode website interaktif menggunakan HTML, CSS, dan JavaScript di sesi lab" loading="lazy">
+              <span class="gallery-tag">Programming</span>
+            </div>
+            <div class="gallery-info">
+              <h3>Pembuatan Landing Page Modern</h3>
+              <p>Latihan kolaboratif membuat situs web profil interaktif dari nol menggunakan HTML5, CSS3 &amp; JavaScript.</p>
+            </div>
+          </article>
 
-        allNavLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                menuToggle.classList.remove('active');
-                navLinks.classList.remove('active');
-                allNavLinks.forEach(l => l.classList.remove('active'));
-                link.classList.add('active');
-            });
-        });
+          <article class="gallery-item" data-category="desain">
+            <div class="gallery-img-box">
+              <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=600&q=80" alt="Sesi praktik desain antarmuka dan wireframe aplikasi menggunakan Figma" loading="lazy">
+              <span class="gallery-tag">Desain Grafis</span>
+            </div>
+            <div class="gallery-info">
+              <h3>Workshop UI/UX Figma</h3>
+              <p>Mengulik cara membuat mockup wireframe aplikasi mobile dan desain antarmuka yang user-friendly.</p>
+            </div>
+          </article>
 
-        // [DIUBAH] Efek Bayangan Navbar saat Scroll & ScrollSpy Navigasi Aktif
-        window.addEventListener('scroll', () => {
-            const header = document.getElementById('header');
-            if (window.scrollY > 50) {
-                header.style.boxShadow = 'var(--shadow-md)';
-                header.style.padding = '0.3rem 0';
-            } else {
-                header.style.boxShadow = 'var(--shadow-sm)';
-                header.style.padding = '0.8rem 0';
-            }
+          <article class="gallery-item" data-category="office">
+            <div class="gallery-img-box">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Pengolahan data laporan dan formula spreadsheet Excel pada komputer lab" loading="lazy">
+              <span class="gallery-tag">Office</span>
+            </div>
+            <div class="gallery-info">
+              <h3>Simulasi Spreadsheet &amp; Analisis Data</h3>
+              <p>Pengolahan rumus data kompleks (VLOOKUP, INDEX MATCH, IF Nested) untuk laporan efisien.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-            // Scrollspy otomatis untuk rute section yang sedang terlihat
-            const sections = document.querySelectorAll('section[id], header[id]');
-            let currentSec = '';
-            sections.forEach(sec => {
-                const secTop = sec.offsetTop - 120;
-                if (window.scrollY >= secTop) {
-                    currentSec = sec.getAttribute('id');
-                }
-            });
+    <!-- [G] FAQ Section: Layout 2 Kolom -->
+    <section id="faq" class="section-band surface-white">
+      <div class="section-container">
+        <div class="faq-two-col">
+          <div>
+            <span class="section-eyebrow-pill">Tanya Jawab</span>
+            <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+            <p class="section-subtitle">
+              Informasi seputar persyaratan, perlengkapan belajar, dan jadwal pertemuan rutin ekstrakurikuler ITC di SMAN 1 Rengasdengklok.
+            </p>
+            <div style="margin-top: 1.5rem;">
+              <a href="#pendaftaran" class="btn btn-primary">Daftar Sekarang &rarr;</a>
+            </div>
+          </div>
 
-            if (currentSec) {
-                allNavLinks.forEach(link => {
-                    const href = link.getAttribute('href');
-                    if (href === '#' + currentSec) {
-                        allNavLinks.forEach(l => l.classList.remove('active'));
-                        link.classList.add('active');
-                    }
-                });
-            }
-        });
+          <div class="faq-grid" id="faqGrid">
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>Apakah harus punya laptop pribadi untuk bergabung?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Tidak harus. SMAN 1 Rengasdengklok memiliki fasilitas Lab Komputer yang dapat kita gunakan saat sesi ekstrakurikuler berlangsung secara bergantian. Namun, memiliki laptop pribadi tentu sangat disarankan untuk latihan mandiri di rumah.</p>
+              </div>
+            </div>
 
-        // --- 2. Switchable Tabs (Visi, Misi, Nilai Utama) ---
-        function switchTab(event, tabId) {
-            const tabs = document.querySelectorAll('.tab-content');
-            const tabBtns = document.querySelectorAll('.tab-btn');
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>Saya pemula sekali, apakah bisa ikut?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Sangat bisa! Kurikulum pembelajaran kami rancang khusus dari nol (dasar). Kami akan membimbing Anda mengenal tools dasar hingga siap mengerjakan proyek mandiri.</p>
+              </div>
+            </div>
 
-            tabs.forEach(tab => tab.classList.remove('active'));
-            tabBtns.forEach(btn => btn.classList.remove('active'));
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>Kapan jadwal kumpul ekstrakurikuler ITC?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Jadwal rutin kumpul dilaksanakan seminggu sekali pada hari Rabu dan Kamis setelah jam pulang sekolah, bertempat di Lab Komputer SMAN 1 Rengasdengklok.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            document.getElementById(tabId).classList.add('active');
-            event.currentTarget.classList.add('active');
-        }
+    <!-- [H1] Banner CTA Full-Width Ungu Royal (#3B2BA8) -->
+    <section class="cta-join-banner" aria-label="Ajakan Bergabung">
+      <div class="cta-join-inner">
+        <div>
+          <h2>Siap Memulai Perjalanan Teknologimu di SMANSAR?</h2>
+          <p>Pilih divisi peminatanmu dan bergabunglah bersama komunitas IT Club periode 2026/2027.</p>
+        </div>
+        <a href="#pendaftaran" class="btn btn-cta-white">Daftar Sekarang &rarr;</a>
+      </div>
+    </section>
 
-        // --- 3. Modal & Player Video Profil ITC ---
-        const videoModal = document.getElementById('videoModal');
-        const videoPlayerBox = document.getElementById('videoPlayerBox');
+    <!-- [H2] Formulir Pendaftaran Anggota (#EEF2F8 + White Card + Obsidian Header) -->
+    <section class="registration-section" id="pendaftaran">
+      <div class="reg-container">
+        <div class="reg-info-col">
+          <div class="reg-badge">
+            <span class="reg-badge-dot" aria-hidden="true"></span>
+            <span id="regBadgeText">OPEN RECRUITMENT 2026/2027</span>
+          </div>
+          <h2>Mulai Langkahmu Di Sini</h2>
+          <p class="reg-lead">
+            Ikuti alur pendaftaran resmi di bawah ini. Data Anda langsung tercatat di sistem pengurus dengan konfirmasi otomatis ke email aktif.
+          </p>
 
-        function openVideoModal() {
-            videoPlayerBox.innerHTML = `
-                <iframe width="100%" height="100%" src="https://www.youtube.com/embed/3vJFCgbov8s?autoplay=1&rel=0" title="Video Profil ITC SMAN 1 Rengasdengklok" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="border:none;"></iframe>
-            `;
-            videoModal.classList.add('active');
-            document.body.style.overflow = 'hidden';
-        }
+          <div class="reg-features">
+            <div class="reg-feature-item">
+              <div class="reg-feature-icon" aria-hidden="true">1</div>
+              <div>
+                <h3>Isi Formulir Resmi</h3>
+                <p>Lengkapi nama, NIS, kelas, kontak WhatsApp, serta email aktif untuk bukti registrasi.</p>
+              </div>
+            </div>
+            <div class="reg-feature-item">
+              <div class="reg-feature-icon" aria-hidden="true">2</div>
+              <div>
+                <h3>Pilih Divisi Peminatan</h3>
+                <p>Tentukan satu fokus utama antara Programming, Office Professional, atau Desain Grafis &amp; UI/UX.</p>
+              </div>
+            </div>
+            <div class="reg-feature-item">
+              <div class="reg-feature-icon" aria-hidden="true">3</div>
+              <div>
+                <h3>Terima Konfirmasi Email</h3>
+                <p>Pendaftaran diproses dan bukti konfirmasi dikirim melalui email resmi itclub.smansar@gmail.com.</p>
+              </div>
+            </div>
+          </div>
+        </div>
 
-        function closeVideoModal() {
-            videoModal.classList.remove('active');
-            videoPlayerBox.innerHTML = '';
-            document.body.style.overflow = 'auto';
-        }
+        <div class="reg-card">
+          <div class="reg-card-header">
+            <span class="reg-status-pill">Pendaftaran Online Resmi</span>
+            <h3>Formulir Pendaftaran Anggota</h3>
+            <p>Pastikan seluruh kolom terisi dengan data siswa yang valid.</p>
+          </div>
 
-        videoModal.addEventListener('click', (e) => {
-            if (e.target === videoModal || e.target === document.getElementById('adminModal')) {
-                closeVideoModal();
-                closeAdminModal();
-            }
-        });
+          <div class="reg-card-body">
+            <div id="regClosedNotice" class="reg-closed-box" hidden>
+              Pendaftaran anggota baru ITC saat ini sedang ditutup oleh pengurus. Silakan hubungi Pembina atau pantau pengumuman di halaman ini.
+            </div>
 
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') {
-                if (videoModal.classList.contains('active')) closeVideoModal();
-                if (document.getElementById('adminModal').classList.contains('active')) closeAdminModal();
-            }
-        });
+            <form id="registrationForm" class="reg-form" novalidate>
+              <!-- Honeypot field untuk proteksi anti-bot -->
+              <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
+                <label for="website_url_confirm">Jangan isi kolom ini</label>
+                <input type="text" id="website_url_confirm" name="website_url_confirm" tabindex="-1" autocomplete="off">
+              </div>
 
-        // --- 4. Filter Galeri Kegiatan ---
-        function filterGallery(e, category) {
-            const items = document.querySelectorAll('.gallery-item');
-            const btns = document.querySelectorAll('.filter-btn');
+              <div class="reg-input-group">
+                <label for="inputNama" class="reg-label">Nama Lengkap <span class="reg-req">*</span></label>
+                <input type="text" id="inputNama" name="nama" class="reg-input" placeholder="Contoh: Rizky Pratama" required>
+              </div>
 
-            btns.forEach(btn => btn.classList.remove('active'));
-            e.currentTarget.classList.add('active');
+              <div class="reg-input-row">
+                <div class="reg-input-group">
+                  <label for="inputNIS" class="reg-label">NIS <span class="reg-req">*</span></label>
+                  <input type="text" id="inputNIS" name="nis" class="reg-input" placeholder="Nomor Induk Siswa" required>
+                </div>
+                <div class="reg-input-group">
+                  <label for="selectKelas" class="reg-label">Kelas <span class="reg-req">*</span></label>
+                  <select id="selectKelas" name="kelas" class="reg-input" required>
+                    <option value="" disabled selected>Pilih Kelas</option>
+                    <option value="X">Kelas X</option>
+                    <option value="XI">Kelas XI</option>
+                  </select>
+                </div>
+              </div>
 
-            items.forEach(item => {
-                const itemCat = item.getAttribute('data-category');
-                if (category === 'semua' || itemCat === category) {
-                    item.style.display = 'block';
-                    item.style.animation = 'fadeIn 0.4s ease';
-                } else {
-                    item.style.display = 'none';
-                }
-            });
-        }
+              <div class="reg-input-row">
+                <div class="reg-input-group">
+                  <label for="inputEmail" class="reg-label">Email Aktif <span class="reg-req">*</span></label>
+                  <input type="email" id="inputEmail" name="email" class="reg-input" placeholder="nama@gmail.com" required>
+                </div>
+                <div class="reg-input-group">
+                  <label for="inputWA" class="reg-label">Nomor WhatsApp <span class="reg-req">*</span></label>
+                  <input type="tel" id="inputWA" name="whatsapp" class="reg-input" placeholder="0812xxxxxxxx" required>
+                </div>
+              </div>
 
-        // --- 5. Animasi Counter Angka Statistik ---
-        const counters = document.querySelectorAll('.counter');
-        let counterAnimated = false;
+              <div class="reg-input-group">
+                <label for="selectDivisi" class="reg-label">Divisi Pilihan <span class="reg-req">*</span></label>
+                <select id="selectDivisi" name="divisi" class="reg-input" required>
+                  <option value="" disabled selected>Pilih Satu Divisi Utama</option>
+                  <option value="Programming">Programming (Web &amp; Logika)</option>
+                  <option value="Office Professional">Office Professional (Dokumen &amp; Data)</option>
+                  <option value="Desain Grafis & UI/UX">Desain Grafis &amp; UI/UX (Figma &amp; Visual)</option>
+                </select>
+              </div>
 
-        const startCounters = () => {
-            if (counterAnimated) return;
-            counterAnimated = true;
+              <div class="reg-input-group">
+                <label for="textareaAlasan" class="reg-label">Alasan Bergabung <span class="reg-req">*</span></label>
+                <textarea id="textareaAlasan" name="alasan" class="reg-textarea" placeholder="Ceritakan singkat ketertarikanmu di bidang teknologi..." required></textarea>
+              </div>
 
-            counters.forEach(counter => {
-                const target = parseInt(counter.getAttribute('data-target'));
-                let current = 0;
-                const duration = 1200;
-                const steps = 40;
-                const increment = target / steps;
-                const stepTime = duration / steps;
+              <button type="submit" id="submitBtn" class="reg-btn-submit">
+                <span id="btnText">Kirim Formulir</span>
+                <span id="btnLoading" style="display: none;">
+                  <span class="spin-icon" aria-hidden="true"></span> Mengirim Data...
+                </span>
+              </button>
 
-                const timer = setInterval(() => {
-                    current += increment;
-                    if (current >= target) {
-                        counter.innerText = target + "+";
-                        clearInterval(timer);
-                    } else {
-                        counter.innerText = Math.floor(current);
-                    }
-                }, stepTime);
-            });
-        };
+              <div id="alertSuccess" class="reg-alert reg-alert-success" style="display: none;" role="status">
+                <div>
+                  <strong>Pendaftaran Berhasil!</strong>
+                  <span>Data pendaftaran berhasil dikirim. Cek kotak masuk email Anda untuk konfirmasi resmi.</span>
+                </div>
+              </div>
+              <div id="alertError" class="reg-alert reg-alert-error" style="display: none;" role="alert">
+                <div>
+                  <strong>Gagal Mengirim Pendaftaran</strong>
+                  <span>Pastikan seluruh data terisi lengkap dengan format yang benar.</span>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-        const observerOptions = { threshold: 0.4 };
-        const observer = new IntersectionObserver((entries, obs) => {
-            entries.forEach(entry => {
-                if(entry.isIntersecting) {
-                    startCounters();
-                    obs.unobserve(entry.target);
-                }
-            });
-        }, observerOptions);
+  <!-- Modal Video Profil Lab -->
+  <div id="videoModal" class="video-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="video-modal-content">
+      <div class="video-modal-header">
+        <span id="videoModalTitle" style="font-weight: 700; color: #FFFFFF;">Video Profil ITC SMAN 1 Rengasdengklok</span>
+        <button id="closeVideoBtn" class="close-modal-btn" type="button" aria-label="Tutup pemutar video">&times;</button>
+      </div>
+      <div class="video-player-container" id="videoPlayerBox"></div>
+    </div>
+  </div>
 
-        const statsSection = document.querySelector('.stats-banner');
-        if (statsSection) {
-            observer.observe(statsSection);
-        }
+  <!-- [I] Footer Obsidian Black (#080A12) 4 Kolom -->
+  <footer id="kontak">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom: 0.5rem;">
+          <div class="logo-img-wrapper">
+            <img src="assets/itc_official_logo.svg" data-cms="itc-logo" alt="Logo ITC SMAN 1 Rengasdengklok" width="38" height="38" loading="lazy">
+          </div>
+          <div class="nav-brand-text">
+            <span class="nav-brand-title">IT CLUB</span>
+            <span class="nav-brand-sub">SMAN 1 RENGASDENGKLOK</span>
+          </div>
+        </div>
+        <p>Jl. Raya Kutagandok, Kec. Kutawaluya, Kab. Karawang, Jawa Barat. Wadah pengembangan talenta digital pelajar.</p>
+        <div class="social-links" aria-label="Tautan Media Sosial dan Kontak">
+          <a href="https://youtube.com/@itechsmansar6502?si=1pJulY923-2aVGU4" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube IT Club SMAN 1 Rengasdengklok">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+          </a>
+          <a href="https://instagram.com/itc_smansar" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram ITC SMANSAR">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          </a>
+          <a href="mailto:itclub.smansar@gmail.com" class="social-icon" aria-label="Email Resmi ITC">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+          </a>
+        </div>
+      </div>
 
-        // --- 6. FAQ Accordion Fungsional ---
-        const faqItems = document.querySelectorAll('.faq-item');
-        faqItems.forEach(item => {
-            const question = item.querySelector('.faq-question');
-            question.addEventListener('click', () => {
-                const activeItem = document.querySelector('.faq-item.active');
-                if (activeItem && activeItem !== item) {
-                    activeItem.classList.remove('active');
-                    activeItem.querySelector('.faq-answer').style.maxHeight = '0';
-                }
+      <div class="footer-links">
+        <h3>Navigasi</h3>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#tentang">Tentang ITC</a></li>
+          <li><a href="#pengurus">Kepengurusan</a></li>
+          <li><a href="#kegiatan">Kegiatan</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
 
-                item.classList.toggle('active');
-                const answer = item.querySelector('.faq-answer');
-                if (item.classList.contains('active')) {
-                    answer.style.maxHeight = answer.scrollHeight + 'px';
-                } else {
-                    answer.style.maxHeight = '0';
-                }
-            });
-        });
+      <div class="footer-links">
+        <h3>Informasi</h3>
+        <ul>
+          <li><a href="#pendaftaran">Pendaftaran Anggota</a></li>
+          <li><a href="blog.html">Artikel &amp; Edukasi</a></li>
+          <li><a href="http://sman1rengasdengklok.sch.id" target="_blank" rel="noopener noreferrer">Website Sekolah</a></li>
+          <li><a href="mailto:itclub.smansar@gmail.com">itclub.smansar@gmail.com</a></li>
+          <li><span>Pembina: <strong id="footerPembinaName" style="color: #F8FAFC;">Yakub, S.Kom.</strong></span></li>
+        </ul>
+      </div>
 
-        // --- 7. Dark Mode & Light Mode Switcher ---
-        const themeToggleBtn = document.getElementById('themeToggle');
-        const themeIcon = document.getElementById('themeIcon');
+      <div class="footer-links">
+        <h3>Divisi Utama</h3>
+        <ul>
+          <li><a href="programming.html">Divisi Programming</a></li>
+          <li><a href="office.html">Divisi Office Professional</a></li>
+          <li><a href="design.html">Divisi Desain Grafis &amp; UI/UX</a></li>
+          <li><span>Lab Komputer (Rabu &amp; Kamis)</span></li>
+        </ul>
+      </div>
+    </div>
 
-        const currentTheme = localStorage.getItem('theme') || 
-            (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-            
-        document.documentElement.setAttribute('data-theme', currentTheme);
-        themeIcon.innerText = currentTheme === 'dark' ? '☀️' : '🌙';
+    <div class="footer-bottom">
+      <p>&copy; 2026 Information Technology Club (ITC) SMAN 1 Rengasdengklok. All rights reserved.</p>
+      <a href="admin.html" class="footer-admin-link">Portal Admin Pengurus</a>
+    </div>
+  </footer>
 
-        themeToggleBtn.addEventListener('click', () => {
-            let theme = document.documentElement.getAttribute('data-theme');
-            if (theme === 'dark') {
-                document.documentElement.setAttribute('data-theme', 'light');
-                localStorage.setItem('theme', 'light');
-                themeIcon.innerText = '🌙';
-            } else {
-                document.documentElement.setAttribute('data-theme', 'dark');
-                localStorage.setItem('theme', 'dark');
-                themeIcon.innerText = '☀️';
-            }
-        });
-    
-        // ==============================================================
-        // --- 8. LOGIKA PENDAFTARAN ONLINE (GOOGLE APPS SCRIPT BACKEND) -
-        // ==============================================================
-        const scriptURL = 'PASTE_URL_GOOGLE_APPS_SCRIPT_DISINI';
-
-        const regForm = document.getElementById('registrationForm');
-        const regSubmitBtn = document.getElementById('submitBtn');
-        const regBtnText = document.getElementById('btnText');
-        const regBtnLoading = document.getElementById('btnLoading');
-        const regAlertSuccess = document.getElementById('alertSuccess');
-        const regAlertError = document.getElementById('alertError');
-
-        if (regForm) {
-            regForm.addEventListener('submit', function (e) {
-                e.preventDefault();
-
-                // Sembunyikan alert sebelumnya
-                regAlertSuccess.style.display = 'none';
-                regAlertError.style.display = 'none';
-
-                // Tampilkan loading state pada tombol
-                regSubmitBtn.disabled = true;
-                regBtnText.style.display = 'none';
-                regBtnLoading.style.display = 'inline-flex';
-
-                // Siapkan data formulir
-                const formData = new FormData(regForm);
-                formData.append('SubmittedAt', new Date().toLocaleString('id-ID'));
-
-                // Kirim request POST ke Web App Google Apps Script
-                fetch(scriptURL, { 
-                    method: 'POST', 
-                    mode: 'no-cors',
-                    body: formData 
-                })
-                .then(() => {
-                    regForm.reset();
-                    regAlertSuccess.style.display = 'flex';
-                    regAlertSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                })
-                .catch(error => {
-                    console.error('Submission error:', error);
-                    regAlertError.style.display = 'flex';
-                    regAlertError.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                })
-                .finally(() => {
-                    regSubmitBtn.disabled = false;
-                    regBtnText.style.display = 'inline-flex';
-                    regBtnLoading.style.display = 'none';
-                    if (window.lucide) {
-                        setTimeout(() => lucide.createIcons(), 100);
-                    }
-                });
-            });
-        }
-
-        // Inisialisasi Lucide Icons (lucide dimuat dengan defer, jalan sebelum DOMContentLoaded)
-        document.addEventListener('DOMContentLoaded', () => {
-            if (window.lucide) {
-                lucide.createIcons();
-            }
-        });
-
-    </script>
+  <script type="module" src="js/site-common.js"></script>
 </body>
 </html>

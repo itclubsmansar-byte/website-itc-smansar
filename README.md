@@ -1,19 +1,25 @@
-# ITC SMAN 1 Rengasdengklok - Official Source Code
+# ITC SMAN 1 Rengasdengklok — Official Website & Admin CMS
 
-Website Resmi Information Technology Club (ITC) SMA Negeri 1 Rengasdengklok.
+Website resmi **Information Technology Club (ITC)** SMA Negeri 1 Rengasdengklok dengan sistem **Dynamic CMS** berbasis **Firebase (Authentication, Cloud Firestore, Storage, Hosting)** dan integrasi formulir pendaftaran **Google Apps Script**.
 
-## 📁 Berkas & Struktur Kode
-- `index.html` : Halaman utama (HTML5, Sistem Desain CSS Cyber-Tech, & Logika JavaScript).
-- `assets/itc_official_logo.svg` : Logo Vektor Resmi IT Club SMAN 1 Rengasdengklok.
-- `sitemap.xml` : Berkas peta situs untuk Google Search Console.
-- `robots.txt` : Berkas aturan crawler mesin pencari.
-- `firebase.json` : Konfigurasi publikasi Firebase Hosting.
-- `.firebaserc` : Konfigurasi target project Firebase (`itc-project-50691clr`).
-- `package.json` : Skrip build dan dependensi proyek.
+## Struktur Proyek
+- `index.html`, `programming.html`, `office.html`, `design.html`, `blog.html`, `panduan-belajar-web-dasar.html`, `404.html`: Halaman publik (Minimalist Editorial Design).
+- `admin.html`: Dashboard Admin Terpusat (terproteksi Firebase Auth & Custom Claims).
+- `styles.css` & `css/admin.css`: Sistem desain terpadu (Light/Dark Mode).
+- `js/app-config.js`: Konfigurasi terpusat Firebase & Google Apps Script + fallback data.
+- `js/firebase-service.js`: Inisialisasi Firebase SDK & listener real-time `onSnapshot`.
+- `js/site-common.js`: Logika UI publik, form pendaftaran tervalidasi, galeri, FAQ, dan hidrasi DOM aman.
+- `js/admin-dashboard.js`: Logika 7 menu Dashboard Admin (Kepengurusan, Identitas, Storage Foto, Periode & Arsip, Konten/FAQ, Akun).
+- `firestore.rules` & `storage.rules`: Aturan keamanan akses publik read-only & admin write berbasis Custom Claims.
+- `google-apps-script/`: Kode backend Google Sheets & Email Otomatis (`Code.gs`, `EmailTemplates.gs`, `BroadcastEngine.gs`, `EmailAutoBot.gs`).
+- `scripts/`: `build.js`, `validate.js`, `update-sitemap.js`, dan `set-admin-claim.js`.
 
-<!-- [DIUBAH] Menghapus kredensial plain-text sesuai standar Web Security -->
-## 🔐 Akses Admin Website
-Akses administrasi kepengurusan dilindungi. Kredensial tidak disimpan dalam repositori publik. Silakan hubungi Pembina atau Koordinator IT ITC untuk akses administratif.
+## Perintah Penting
+```bash
+npm run build
+node scripts/validate.js
+npm run serve
+```
 
-## 🌐 URL Live Website
-- **URL Utama:** https://itc-sman1-rengasdengklok.web.app
+## Dokumentasi Lengkap
+Lihat [DOKUMENTASI_SISTEM.md](DOKUMENTASI_SISTEM.md) dan [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) untuk panduan konfigurasi Firebase, Custom Claims, penggunaan Dashboard Admin, serta daftar tindakan pemilik proyek sebelum deploy produksi.
